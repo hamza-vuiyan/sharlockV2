@@ -1,0 +1,7 @@
+| What you count     | Full dataset | What it means |
+|--------------------|--------------|---------------|
+| Patients           | **64,725**   | One person can have several chest exams. 
+| Studies            | **187,711**  | One chest exam can include several images, such as frontal and lateral views. 
+| Radiology reports  | **187,711**  | One report describes the study. 
+| Image–report pairs | **223,462**  | Multiple images from one study can share the same report. 
+| Observation labels | **14**       | A study can have several findings at once. 

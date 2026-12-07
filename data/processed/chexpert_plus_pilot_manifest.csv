@@ -1,0 +1,601 @@
+patient_id,study_id,path_to_image,finding,raw_label,split
+patient25595,study7,train/patient25595/study7/view1_frontal.jpg,Pleural Effusion,1.0,train
+patient30889,study2,train/patient30889/study2/view1_frontal.jpg,Pleural Effusion,1.0,train
+patient30388,study4,train/patient30388/study4/view1_frontal.jpg,Pleural Effusion,1.0,train
+patient35909,study1,train/patient35909/study1/view1_frontal.jpg,Pleural Effusion,1.0,train
+patient38715,study2,train/patient38715/study2/view1_frontal.jpg,Pleural Effusion,1.0,train
+patient53457,study2,train/patient53457/study2/view1_frontal.jpg,Pleural Effusion,1.0,train
+patient42043,study1,train/patient42043/study1/view1_frontal.jpg,Pleural Effusion,1.0,train
+patient41869,study3,train/patient41869/study3/view1_frontal.jpg,Pleural Effusion,1.0,train
+patient18186,study22,train/patient18186/study22/view1_frontal.jpg,Pleural Effusion,1.0,train
+patient37597,study3,train/patient37597/study3/view1_frontal.jpg,Pleural Effusion,1.0,train
+patient14949,study11,train/patient14949/study11/view1_frontal.jpg,Pleural Effusion,1.0,train
+patient28603,study1,train/patient28603/study1/view1_frontal.jpg,Pleural Effusion,1.0,train
+patient34982,study3,train/patient34982/study3/view1_frontal.jpg,Pleural Effusion,1.0,train
+patient57337,study1,train/patient57337/study1/view1_frontal.jpg,Pleural Effusion,1.0,train
+patient09843,study2,train/patient09843/study2/view1_frontal.jpg,Pleural Effusion,1.0,train
+patient24942,study1,train/patient24942/study1/view1_frontal.jpg,Pleural Effusion,1.0,train
+patient33127,study12,train/patient33127/study12/view1_frontal.jpg,Pleural Effusion,1.0,train
+patient39417,study10,train/patient39417/study10/view1_frontal.jpg,Pleural Effusion,1.0,train
+patient34643,study21,train/patient34643/study21/view1_frontal.jpg,Pleural Effusion,1.0,train
+patient06733,study3,train/patient06733/study3/view1_frontal.jpg,Pleural Effusion,1.0,train
+patient63856,study1,train/patient63856/study1/view1_frontal.jpg,Pleural Effusion,1.0,train
+patient23096,study1,train/patient23096/study1/view1_frontal.jpg,Pleural Effusion,1.0,train
+patient03449,study6,train/patient03449/study6/view1_frontal.jpg,Pleural Effusion,1.0,train
+patient57393,study1,train/patient57393/study1/view1_frontal.jpg,Pleural Effusion,1.0,train
+patient32116,study4,train/patient32116/study4/view1_frontal.jpg,Pleural Effusion,1.0,train
+patient34615,study26,train/patient34615/study26/view1_frontal.jpg,Pleural Effusion,1.0,train
+patient39423,study1,train/patient39423/study1/view1_frontal.jpg,Pleural Effusion,1.0,train
+patient16133,study1,train/patient16133/study1/view1_frontal.jpg,Pleural Effusion,1.0,train
+patient13344,study1,train/patient13344/study1/view1_frontal.jpg,Pleural Effusion,1.0,train
+patient23809,study34,train/patient23809/study34/view1_frontal.jpg,Pleural Effusion,1.0,train
+patient35014,study3,train/patient35014/study3/view1_frontal.jpg,Pleural Effusion,1.0,train
+patient38731,study4,train/patient38731/study4/view1_frontal.jpg,Pleural Effusion,1.0,train
+patient20047,study4,train/patient20047/study4/view1_frontal.jpg,Pleural Effusion,1.0,train
+patient27449,study3,train/patient27449/study3/view1_frontal.jpg,Pleural Effusion,1.0,train
+patient43334,study2,train/patient43334/study2/view1_frontal.jpg,Pleural Effusion,1.0,train
+patient25595,study5,train/patient25595/study5/view1_frontal.jpg,Pleural Effusion,1.0,train
+patient27649,study22,train/patient27649/study22/view1_frontal.jpg,Pleural Effusion,1.0,train
+patient34373,study2,train/patient34373/study2/view1_frontal.jpg,Pleural Effusion,1.0,train
+patient17476,study2,train/patient17476/study2/view1_frontal.jpg,Pleural Effusion,1.0,train
+patient20165,study4,train/patient20165/study4/view1_frontal.jpg,Pleural Effusion,1.0,train
+patient26911,study1,train/patient26911/study1/view1_frontal.jpg,Pleural Effusion,1.0,train
+patient27649,study19,train/patient27649/study19/view1_frontal.jpg,Pleural Effusion,1.0,train
+patient43922,study7,train/patient43922/study7/view1_frontal.jpg,Pleural Effusion,1.0,train
+patient31722,study1,train/patient31722/study1/view1_frontal.jpg,Pleural Effusion,1.0,train
+patient06349,study2,train/patient06349/study2/view1_frontal.jpg,Pleural Effusion,1.0,train
+patient01194,study1,train/patient01194/study1/view1_frontal.jpg,Pleural Effusion,1.0,train
+patient51500,study1,train/patient51500/study1/view1_frontal.jpg,Pleural Effusion,1.0,train
+patient20819,study2,train/patient20819/study2/view1_frontal.jpg,Pleural Effusion,1.0,train
+patient27734,study1,train/patient27734/study1/view1_frontal.jpg,Pleural Effusion,1.0,train
+patient23070,study13,train/patient23070/study13/view1_frontal.jpg,Pleural Effusion,1.0,train
+patient43311,study2,train/patient43311/study2/view1_frontal.jpg,Pleural Effusion,1.0,train
+patient08549,study33,train/patient08549/study33/view1_frontal.jpg,Pleural Effusion,1.0,train
+patient12526,study20,train/patient12526/study20/view1_frontal.jpg,Pleural Effusion,1.0,train
+patient41580,study3,train/patient41580/study3/view1_frontal.jpg,Pleural Effusion,1.0,train
+patient22177,study3,train/patient22177/study3/view1_frontal.jpg,Pleural Effusion,1.0,train
+patient34215,study1,train/patient34215/study1/view1_frontal.jpg,Pleural Effusion,1.0,train
+patient58825,study1,train/patient58825/study1/view1_frontal.jpg,Pleural Effusion,1.0,train
+patient00457,study2,train/patient00457/study2/view1_frontal.jpg,Pleural Effusion,1.0,train
+patient27529,study1,train/patient27529/study1/view1_frontal.jpg,Pleural Effusion,1.0,train
+patient21719,study3,train/patient21719/study3/view1_frontal.jpg,Pleural Effusion,1.0,train
+patient24116,study2,train/patient24116/study2/view1_frontal.jpg,Pleural Effusion,1.0,train
+patient34993,study8,train/patient34993/study8/view1_frontal.jpg,Pleural Effusion,1.0,train
+patient34993,study10,train/patient34993/study10/view1_frontal.jpg,Pleural Effusion,1.0,train
+patient53905,study1,train/patient53905/study1/view1_frontal.jpg,Pleural Effusion,1.0,train
+patient00958,study2,train/patient00958/study2/view1_frontal.jpg,Pleural Effusion,1.0,train
+patient38149,study10,train/patient38149/study10/view1_frontal.jpg,Pleural Effusion,1.0,train
+patient06598,study4,train/patient06598/study4/view1_frontal.jpg,Pleural Effusion,1.0,train
+patient26882,study3,train/patient26882/study3/view1_frontal.jpg,Pleural Effusion,1.0,train
+patient00631,study10,train/patient00631/study10/view1_frontal.jpg,Pleural Effusion,1.0,train
+patient35066,study3,train/patient35066/study3/view1_frontal.jpg,Pleural Effusion,1.0,train
+patient01043,study11,train/patient01043/study11/view1_frontal.jpg,Pleural Effusion,1.0,train
+patient17969,study10,train/patient17969/study10/view1_frontal.jpg,Pleural Effusion,1.0,train
+patient46501,study2,train/patient46501/study2/view1_frontal.jpg,Pleural Effusion,1.0,train
+patient61671,study1,train/patient61671/study1/view1_frontal.jpg,Pleural Effusion,1.0,train
+patient24355,study1,train/patient24355/study1/view1_frontal.jpg,Pleural Effusion,1.0,train
+patient61531,study1,train/patient61531/study1/view1_frontal.jpg,Pleural Effusion,1.0,train
+patient02047,study3,train/patient02047/study3/view1_frontal.jpg,Pleural Effusion,1.0,train
+patient25581,study2,train/patient25581/study2/view1_frontal.jpg,Pleural Effusion,1.0,train
+patient47470,study3,train/patient47470/study3/view1_frontal.jpg,Pleural Effusion,1.0,train
+patient00563,study2,train/patient00563/study2/view1_frontal.jpg,Pleural Effusion,1.0,train
+patient53160,study1,train/patient53160/study1/view1_frontal.jpg,Pleural Effusion,1.0,train
+patient48926,study3,train/patient48926/study3/view1_frontal.jpg,Pleural Effusion,1.0,train
+patient41102,study3,train/patient41102/study3/view1_frontal.jpg,Pleural Effusion,1.0,train
+patient45313,study5,train/patient45313/study5/view1_frontal.jpg,Pleural Effusion,1.0,train
+patient24901,study20,train/patient24901/study20/view1_frontal.jpg,Pleural Effusion,1.0,train
+patient14790,study5,train/patient14790/study5/view1_frontal.jpg,Pleural Effusion,1.0,train
+patient24476,study3,train/patient24476/study3/view1_frontal.jpg,Pleural Effusion,1.0,train
+patient49458,study1,train/patient49458/study1/view1_frontal.jpg,Pleural Effusion,1.0,train
+patient32480,study1,train/patient32480/study1/view1_frontal.jpg,Pleural Effusion,1.0,train
+patient41331,study8,train/patient41331/study8/view1_frontal.jpg,Pleural Effusion,1.0,train
+patient20203,study8,train/patient20203/study8/view1_frontal.jpg,Pleural Effusion,1.0,train
+patient12096,study2,train/patient12096/study2/view1_frontal.jpg,Pleural Effusion,1.0,train
+patient35260,study8,train/patient35260/study8/view1_frontal.jpg,Pleural Effusion,1.0,train
+patient04055,study2,train/patient04055/study2/view1_frontal.jpg,Pleural Effusion,1.0,train
+patient13283,study3,train/patient13283/study3/view1_frontal.jpg,Pleural Effusion,1.0,train
+patient06959,study2,train/patient06959/study2/view1_frontal.jpg,Pleural Effusion,1.0,train
+patient20198,study5,train/patient20198/study5/view1_frontal.jpg,Pleural Effusion,1.0,train
+patient00015,study1,train/patient00015/study1/view1_frontal.jpg,Pleural Effusion,1.0,train
+patient01311,study5,train/patient01311/study5/view1_frontal.jpg,Pleural Effusion,1.0,train
+patient48311,study6,train/patient48311/study6/view1_frontal.jpg,Pleural Effusion,1.0,train
+patient56786,study1,train/patient56786/study1/view1_frontal.jpg,Pleural Effusion,0.0,train
+patient16126,study6,train/patient16126/study6/view1_frontal.jpg,Pleural Effusion,0.0,train
+patient04580,study10,train/patient04580/study10/view1_frontal.jpg,Pleural Effusion,0.0,train
+patient39257,study1,train/patient39257/study1/view1_frontal.jpg,Pleural Effusion,0.0,train
+patient62703,study1,train/patient62703/study1/view1_frontal.jpg,Pleural Effusion,0.0,train
+patient28702,study1,train/patient28702/study1/view1_frontal.jpg,Pleural Effusion,0.0,train
+patient29537,study1,train/patient29537/study1/view1_frontal.jpg,Pleural Effusion,0.0,train
+patient48189,study1,train/patient48189/study1/view1_frontal.jpg,Pleural Effusion,0.0,train
+patient39325,study1,train/patient39325/study1/view1_frontal.jpg,Pleural Effusion,0.0,train
+patient58657,study1,train/patient58657/study1/view1_frontal.jpg,Pleural Effusion,0.0,train
+patient48916,study1,train/patient48916/study1/view1_frontal.jpg,Pleural Effusion,0.0,train
+patient06412,study6,train/patient06412/study6/view1_frontal.jpg,Pleural Effusion,0.0,train
+patient18355,study3,train/patient18355/study3/view1_frontal.jpg,Pleural Effusion,0.0,train
+patient10917,study6,train/patient10917/study6/view1_frontal.jpg,Pleural Effusion,0.0,train
+patient36488,study2,train/patient36488/study2/view1_frontal.jpg,Pleural Effusion,0.0,train
+patient60380,study1,train/patient60380/study1/view1_frontal.jpg,Pleural Effusion,0.0,train
+patient44311,study1,train/patient44311/study1/view1_frontal.jpg,Pleural Effusion,0.0,train
+patient46845,study3,train/patient46845/study3/view1_frontal.jpg,Pleural Effusion,0.0,train
+patient62524,study2,train/patient62524/study2/view1_frontal.jpg,Pleural Effusion,0.0,train
+patient31903,study3,train/patient31903/study3/view1_frontal.jpg,Pleural Effusion,0.0,train
+patient19125,study3,train/patient19125/study3/view1_frontal.jpg,Pleural Effusion,0.0,train
+patient05197,study1,train/patient05197/study1/view1_frontal.jpg,Pleural Effusion,0.0,train
+patient23196,study1,train/patient23196/study1/view1_frontal.jpg,Pleural Effusion,0.0,train
+patient55589,study1,train/patient55589/study1/view1_frontal.jpg,Pleural Effusion,0.0,train
+patient21759,study5,train/patient21759/study5/view1_frontal.jpg,Pleural Effusion,0.0,train
+patient10467,study2,train/patient10467/study2/view1_frontal.jpg,Pleural Effusion,0.0,train
+patient57728,study1,train/patient57728/study1/view1_frontal.jpg,Pleural Effusion,0.0,train
+patient05259,study2,train/patient05259/study2/view1_frontal.jpg,Pleural Effusion,0.0,train
+patient58986,study1,train/patient58986/study1/view1_frontal.jpg,Pleural Effusion,0.0,train
+patient63221,study1,train/patient63221/study1/view1_frontal.jpg,Pleural Effusion,0.0,train
+patient24294,study1,train/patient24294/study1/view1_frontal.jpg,Pleural Effusion,0.0,train
+patient03273,study1,train/patient03273/study1/view1_frontal.jpg,Pleural Effusion,0.0,train
+patient25260,study1,train/patient25260/study1/view1_frontal.jpg,Pleural Effusion,0.0,train
+patient50944,study1,train/patient50944/study1/view1_frontal.jpg,Pleural Effusion,0.0,train
+patient60569,study1,train/patient60569/study1/view1_frontal.jpg,Pleural Effusion,0.0,train
+patient21719,study1,train/patient21719/study1/view1_frontal.jpg,Pleural Effusion,0.0,train
+patient12159,study1,train/patient12159/study1/view1_frontal.jpg,Pleural Effusion,0.0,train
+patient58008,study2,train/patient58008/study2/view1_frontal.jpg,Pleural Effusion,0.0,train
+patient20829,study4,train/patient20829/study4/view1_frontal.jpg,Pleural Effusion,0.0,train
+patient51996,study2,train/patient51996/study2/view1_frontal.jpg,Pleural Effusion,0.0,train
+patient13017,study20,train/patient13017/study20/view1_frontal.jpg,Pleural Effusion,0.0,train
+patient60115,study1,train/patient60115/study1/view1_frontal.jpg,Pleural Effusion,0.0,train
+patient05304,study1,train/patient05304/study1/view1_frontal.jpg,Pleural Effusion,0.0,train
+patient49476,study1,train/patient49476/study1/view1_frontal.jpg,Pleural Effusion,0.0,train
+patient35646,study1,train/patient35646/study1/view1_frontal.jpg,Pleural Effusion,0.0,train
+patient17469,study1,train/patient17469/study1/view1_frontal.jpg,Pleural Effusion,0.0,train
+patient29513,study3,train/patient29513/study3/view1_frontal.jpg,Pleural Effusion,0.0,train
+patient20547,study1,train/patient20547/study1/view1_frontal.jpg,Pleural Effusion,0.0,train
+patient08395,study1,train/patient08395/study1/view1_frontal.jpg,Pleural Effusion,0.0,train
+patient10071,study2,train/patient10071/study2/view1_frontal.jpg,Pleural Effusion,0.0,train
+patient31542,study1,train/patient31542/study1/view1_frontal.jpg,Pleural Effusion,0.0,train
+patient31927,study1,train/patient31927/study1/view1_frontal.jpg,Pleural Effusion,0.0,train
+patient54760,study1,train/patient54760/study1/view1_frontal.jpg,Pleural Effusion,0.0,train
+patient31688,study1,train/patient31688/study1/view1_frontal.jpg,Pleural Effusion,0.0,train
+patient14049,study5,train/patient14049/study5/view1_frontal.jpg,Pleural Effusion,0.0,train
+patient12167,study1,train/patient12167/study1/view1_frontal.jpg,Pleural Effusion,0.0,train
+patient36696,study1,train/patient36696/study1/view1_frontal.jpg,Pleural Effusion,0.0,train
+patient46974,study2,train/patient46974/study2/view1_frontal.jpg,Pleural Effusion,0.0,train
+patient49832,study4,train/patient49832/study4/view1_frontal.jpg,Pleural Effusion,0.0,train
+patient45756,study3,train/patient45756/study3/view1_frontal.jpg,Pleural Effusion,0.0,train
+patient63805,study1,train/patient63805/study1/view1_frontal.jpg,Pleural Effusion,0.0,train
+patient14847,study2,train/patient14847/study2/view1_frontal.jpg,Pleural Effusion,0.0,train
+patient63840,study1,train/patient63840/study1/view1_frontal.jpg,Pleural Effusion,0.0,train
+patient08785,study1,train/patient08785/study1/view1_frontal.jpg,Pleural Effusion,0.0,train
+patient33791,study1,train/patient33791/study1/view1_frontal.jpg,Pleural Effusion,0.0,train
+patient02689,study1,train/patient02689/study1/view1_frontal.jpg,Pleural Effusion,0.0,train
+patient12723,study1,train/patient12723/study1/view1_frontal.jpg,Pleural Effusion,0.0,train
+patient02615,study1,train/patient02615/study1/view1_frontal.jpg,Pleural Effusion,0.0,train
+patient28749,study1,train/patient28749/study1/view1_frontal.jpg,Pleural Effusion,0.0,train
+patient36385,study2,train/patient36385/study2/view1_frontal.jpg,Pleural Effusion,0.0,train
+patient28380,study1,train/patient28380/study1/view1_frontal.jpg,Pleural Effusion,0.0,train
+patient61868,study1,train/patient61868/study1/view1_frontal.jpg,Pleural Effusion,0.0,train
+patient29383,study2,train/patient29383/study2/view1_frontal.jpg,Pleural Effusion,0.0,train
+patient36935,study2,train/patient36935/study2/view1_frontal.jpg,Pleural Effusion,0.0,train
+patient57870,study1,train/patient57870/study1/view1_frontal.jpg,Pleural Effusion,0.0,train
+patient17443,study1,train/patient17443/study1/view1_frontal.jpg,Pleural Effusion,0.0,train
+patient17011,study13,train/patient17011/study13/view1_frontal.jpg,Pleural Effusion,0.0,train
+patient26479,study1,train/patient26479/study1/view1_frontal.jpg,Pleural Effusion,0.0,train
+patient19565,study1,train/patient19565/study1/view1_frontal.jpg,Pleural Effusion,0.0,train
+patient28815,study3,train/patient28815/study3/view1_frontal.jpg,Pleural Effusion,0.0,train
+patient51653,study1,train/patient51653/study1/view1_frontal.jpg,Pleural Effusion,0.0,train
+patient59130,study1,train/patient59130/study1/view1_frontal.jpg,Pleural Effusion,0.0,train
+patient61855,study1,train/patient61855/study1/view1_frontal.jpg,Pleural Effusion,0.0,train
+patient03142,study1,train/patient03142/study1/view1_frontal.jpg,Pleural Effusion,0.0,train
+patient07513,study7,train/patient07513/study7/view1_frontal.jpg,Pleural Effusion,0.0,train
+patient61663,study1,train/patient61663/study1/view1_frontal.jpg,Pleural Effusion,0.0,train
+patient09726,study3,train/patient09726/study3/view1_frontal.jpg,Pleural Effusion,0.0,train
+patient34399,study3,train/patient34399/study3/view1_frontal.jpg,Pleural Effusion,0.0,train
+patient12955,study3,train/patient12955/study3/view1_frontal.jpg,Pleural Effusion,0.0,train
+patient53260,study1,train/patient53260/study1/view1_frontal.jpg,Pleural Effusion,0.0,train
+patient38851,study1,train/patient38851/study1/view1_frontal.jpg,Pleural Effusion,0.0,train
+patient11861,study1,train/patient11861/study1/view1_frontal.jpg,Pleural Effusion,0.0,train
+patient14187,study1,train/patient14187/study1/view1_frontal.jpg,Pleural Effusion,0.0,train
+patient00675,study2,train/patient00675/study2/view1_frontal.jpg,Pleural Effusion,0.0,train
+patient14049,study8,train/patient14049/study8/view1_frontal.jpg,Pleural Effusion,0.0,train
+patient54015,study1,train/patient54015/study1/view1_frontal.jpg,Pleural Effusion,0.0,train
+patient16255,study1,train/patient16255/study1/view1_frontal.jpg,Pleural Effusion,0.0,train
+patient27368,study1,train/patient27368/study1/view1_frontal.jpg,Pleural Effusion,0.0,train
+patient20833,study1,train/patient20833/study1/view1_frontal.jpg,Pleural Effusion,0.0,train
+patient50407,study2,train/patient50407/study2/view1_frontal.jpg,Pleural Effusion,0.0,train
+patient38943,study6,train/patient38943/study6/view1_frontal.jpg,Cardiomegaly,1.0,train
+patient07250,study1,train/patient07250/study1/view1_frontal.jpg,Cardiomegaly,1.0,train
+patient27680,study38,train/patient27680/study38/view1_frontal.jpg,Cardiomegaly,1.0,train
+patient01819,study4,train/patient01819/study4/view1_frontal.jpg,Cardiomegaly,1.0,train
+patient53392,study1,train/patient53392/study1/view1_frontal.jpg,Cardiomegaly,1.0,train
+patient33883,study2,train/patient33883/study2/view1_frontal.jpg,Cardiomegaly,1.0,train
+patient42000,study1,train/patient42000/study1/view1_frontal.jpg,Cardiomegaly,1.0,train
+patient30965,study1,train/patient30965/study1/view1_frontal.jpg,Cardiomegaly,1.0,train
+patient46830,study2,train/patient46830/study2/view1_frontal.jpg,Cardiomegaly,1.0,train
+patient10124,study7,train/patient10124/study7/view1_frontal.jpg,Cardiomegaly,1.0,train
+patient00965,study9,train/patient00965/study9/view1_frontal.jpg,Cardiomegaly,1.0,train
+patient36946,study6,train/patient36946/study6/view1_frontal.jpg,Cardiomegaly,1.0,train
+patient03362,study2,train/patient03362/study2/view1_frontal.jpg,Cardiomegaly,1.0,train
+patient36458,study6,train/patient36458/study6/view1_frontal.jpg,Cardiomegaly,1.0,train
+patient39947,study8,train/patient39947/study8/view1_frontal.jpg,Cardiomegaly,1.0,train
+patient29909,study1,train/patient29909/study1/view1_frontal.jpg,Cardiomegaly,1.0,train
+patient40608,study2,train/patient40608/study2/view1_frontal.jpg,Cardiomegaly,1.0,train
+patient10961,study3,train/patient10961/study3/view1_frontal.jpg,Cardiomegaly,1.0,train
+patient16477,study2,train/patient16477/study2/view1_frontal.jpg,Cardiomegaly,1.0,train
+patient32624,study9,train/patient32624/study9/view1_frontal.jpg,Cardiomegaly,1.0,train
+patient63546,study1,train/patient63546/study1/view1_frontal.jpg,Cardiomegaly,1.0,train
+patient22057,study4,train/patient22057/study4/view1_frontal.jpg,Cardiomegaly,1.0,train
+patient33021,study2,train/patient33021/study2/view1_frontal.jpg,Cardiomegaly,1.0,train
+patient00848,study1,train/patient00848/study1/view1_frontal.jpg,Cardiomegaly,1.0,train
+patient38398,study8,train/patient38398/study8/view1_frontal.jpg,Cardiomegaly,1.0,train
+patient11346,study37,train/patient11346/study37/view1_frontal.jpg,Cardiomegaly,1.0,train
+patient38486,study24,train/patient38486/study24/view1_frontal.jpg,Cardiomegaly,1.0,train
+patient59594,study1,train/patient59594/study1/view1_frontal.jpg,Cardiomegaly,1.0,train
+patient30304,study1,train/patient30304/study1/view1_frontal.jpg,Cardiomegaly,1.0,train
+patient27799,study2,train/patient27799/study2/view1_frontal.jpg,Cardiomegaly,1.0,train
+patient63072,study1,train/patient63072/study1/view1_frontal.jpg,Cardiomegaly,1.0,train
+patient36659,study3,train/patient36659/study3/view1_frontal.jpg,Cardiomegaly,1.0,train
+patient38301,study11,train/patient38301/study11/view1_frontal.jpg,Cardiomegaly,1.0,train
+patient09201,study4,train/patient09201/study4/view1_frontal.jpg,Cardiomegaly,1.0,train
+patient42352,study1,train/patient42352/study1/view1_frontal.jpg,Cardiomegaly,1.0,train
+patient34261,study3,train/patient34261/study3/view1_frontal.jpg,Cardiomegaly,1.0,train
+patient18283,study4,train/patient18283/study4/view1_frontal.jpg,Cardiomegaly,1.0,train
+patient36399,study18,train/patient36399/study18/view1_frontal.jpg,Cardiomegaly,1.0,train
+patient08517,study19,train/patient08517/study19/view1_frontal.jpg,Cardiomegaly,1.0,train
+patient35900,study1,train/patient35900/study1/view1_frontal.jpg,Cardiomegaly,1.0,train
+patient21848,study1,train/patient21848/study1/view1_frontal.jpg,Cardiomegaly,1.0,train
+patient27852,study3,train/patient27852/study3/view1_frontal.jpg,Cardiomegaly,1.0,train
+patient01720,study1,train/patient01720/study1/view1_frontal.jpg,Cardiomegaly,1.0,train
+patient49166,study1,train/patient49166/study1/view1_frontal.jpg,Cardiomegaly,1.0,train
+patient40147,study2,train/patient40147/study2/view1_frontal.jpg,Cardiomegaly,1.0,train
+patient35867,study2,train/patient35867/study2/view1_frontal.jpg,Cardiomegaly,1.0,train
+patient39878,study1,train/patient39878/study1/view1_frontal.jpg,Cardiomegaly,1.0,train
+patient17948,study15,train/patient17948/study15/view1_frontal.jpg,Cardiomegaly,1.0,train
+patient33857,study1,train/patient33857/study1/view1_frontal.jpg,Cardiomegaly,1.0,train
+patient01221,study16,train/patient01221/study16/view1_frontal.jpg,Cardiomegaly,1.0,train
+patient04654,study2,train/patient04654/study2/view1_frontal.jpg,Cardiomegaly,1.0,train
+patient00335,study5,train/patient00335/study5/view1_frontal.jpg,Cardiomegaly,1.0,train
+patient03230,study3,train/patient03230/study3/view1_frontal.jpg,Cardiomegaly,1.0,train
+patient39066,study1,train/patient39066/study1/view1_frontal.jpg,Cardiomegaly,1.0,train
+patient11210,study4,train/patient11210/study4/view1_frontal.jpg,Cardiomegaly,1.0,train
+patient33030,study1,train/patient33030/study1/view1_frontal.jpg,Cardiomegaly,1.0,train
+patient51135,study1,train/patient51135/study1/view1_frontal.jpg,Cardiomegaly,1.0,train
+patient49288,study1,train/patient49288/study1/view1_frontal.jpg,Cardiomegaly,1.0,train
+patient25183,study1,train/patient25183/study1/view1_frontal.jpg,Cardiomegaly,1.0,train
+patient36761,study3,train/patient36761/study3/view1_frontal.jpg,Cardiomegaly,1.0,train
+patient08269,study1,train/patient08269/study1/view1_frontal.jpg,Cardiomegaly,1.0,train
+patient33755,study2,train/patient33755/study2/view1_frontal.jpg,Cardiomegaly,1.0,train
+patient63715,study1,train/patient63715/study1/view1_frontal.jpg,Cardiomegaly,1.0,train
+patient34144,study2,train/patient34144/study2/view1_frontal.jpg,Cardiomegaly,1.0,train
+patient18394,study5,train/patient18394/study5/view1_frontal.jpg,Cardiomegaly,1.0,train
+patient23744,study21,train/patient23744/study21/view1_frontal.jpg,Cardiomegaly,1.0,train
+patient44754,study3,train/patient44754/study3/view1_frontal.jpg,Cardiomegaly,1.0,train
+patient37570,study3,train/patient37570/study3/view1_frontal.jpg,Cardiomegaly,1.0,train
+patient17214,study1,train/patient17214/study1/view1_frontal.jpg,Cardiomegaly,1.0,train
+patient57004,study5,train/patient57004/study5/view1_frontal.jpg,Cardiomegaly,1.0,train
+patient12059,study1,train/patient12059/study1/view1_frontal.jpg,Cardiomegaly,1.0,train
+patient44824,study4,train/patient44824/study4/view1_frontal.jpg,Cardiomegaly,1.0,train
+patient22886,study1,train/patient22886/study1/view1_frontal.jpg,Cardiomegaly,1.0,train
+patient57764,study2,train/patient57764/study2/view1_frontal.jpg,Cardiomegaly,1.0,train
+patient60724,study1,train/patient60724/study1/view1_frontal.jpg,Cardiomegaly,1.0,train
+patient44824,study3,train/patient44824/study3/view1_frontal.jpg,Cardiomegaly,1.0,train
+patient34615,study13,train/patient34615/study13/view1_frontal.jpg,Cardiomegaly,1.0,train
+patient14720,study6,train/patient14720/study6/view1_frontal.jpg,Cardiomegaly,1.0,train
+patient18365,study5,train/patient18365/study5/view1_frontal.jpg,Cardiomegaly,1.0,train
+patient57065,study1,train/patient57065/study1/view1_frontal.jpg,Cardiomegaly,1.0,train
+patient00489,study1,train/patient00489/study1/view1_frontal.jpg,Cardiomegaly,1.0,train
+patient15558,study36,train/patient15558/study36/view1_frontal.jpg,Cardiomegaly,1.0,train
+patient33440,study2,train/patient33440/study2/view1_frontal.jpg,Cardiomegaly,1.0,train
+patient42379,study2,train/patient42379/study2/view1_frontal.jpg,Cardiomegaly,1.0,train
+patient24666,study2,train/patient24666/study2/view1_frontal.jpg,Cardiomegaly,1.0,train
+patient29984,study3,train/patient29984/study3/view1_frontal.jpg,Cardiomegaly,1.0,train
+patient49331,study1,train/patient49331/study1/view1_frontal.jpg,Cardiomegaly,1.0,train
+patient21344,study16,train/patient21344/study16/view1_frontal.jpg,Cardiomegaly,1.0,train
+patient62586,study1,train/patient62586/study1/view1_frontal.jpg,Cardiomegaly,1.0,train
+patient24164,study1,train/patient24164/study1/view1_frontal.jpg,Cardiomegaly,1.0,train
+patient23281,study2,train/patient23281/study2/view1_frontal.jpg,Cardiomegaly,1.0,train
+patient04508,study2,train/patient04508/study2/view1_frontal.jpg,Cardiomegaly,1.0,train
+patient25311,study3,train/patient25311/study3/view1_frontal.jpg,Cardiomegaly,1.0,train
+patient08919,study3,train/patient08919/study3/view1_frontal.jpg,Cardiomegaly,1.0,train
+patient23811,study9,train/patient23811/study9/view1_frontal.jpg,Cardiomegaly,1.0,train
+patient37333,study7,train/patient37333/study7/view1_frontal.jpg,Cardiomegaly,1.0,train
+patient56312,study1,train/patient56312/study1/view1_frontal.jpg,Cardiomegaly,1.0,train
+patient28435,study1,train/patient28435/study1/view1_frontal.jpg,Cardiomegaly,1.0,train
+patient34330,study2,train/patient34330/study2/view1_frontal.jpg,Cardiomegaly,1.0,train
+patient03887,study4,train/patient03887/study4/view1_frontal.jpg,Cardiomegaly,1.0,train
+patient00171,study1,train/patient00171/study1/view1_frontal.jpg,Cardiomegaly,0.0,train
+patient07323,study1,train/patient07323/study1/view1_frontal.jpg,Cardiomegaly,0.0,train
+patient37459,study1,train/patient37459/study1/view1_frontal.jpg,Cardiomegaly,0.0,train
+patient36597,study1,train/patient36597/study1/view1_frontal.jpg,Cardiomegaly,0.0,train
+patient05198,study1,train/patient05198/study1/view1_frontal.jpg,Cardiomegaly,0.0,train
+patient05575,study1,train/patient05575/study1/view1_frontal.jpg,Cardiomegaly,0.0,train
+patient37527,study11,train/patient37527/study11/view1_frontal.jpg,Cardiomegaly,0.0,train
+patient01833,study1,train/patient01833/study1/view1_frontal.jpg,Cardiomegaly,0.0,train
+patient62810,study1,train/patient62810/study1/view1_frontal.jpg,Cardiomegaly,0.0,train
+patient57582,study1,train/patient57582/study1/view1_frontal.jpg,Cardiomegaly,0.0,train
+patient41048,study1,train/patient41048/study1/view1_frontal.jpg,Cardiomegaly,0.0,train
+patient17979,study1,train/patient17979/study1/view1_frontal.jpg,Cardiomegaly,0.0,train
+patient11028,study1,train/patient11028/study1/view1_frontal.jpg,Cardiomegaly,0.0,train
+patient10588,study1,train/patient10588/study1/view1_frontal.jpg,Cardiomegaly,0.0,train
+patient41784,study1,train/patient41784/study1/view1_frontal.jpg,Cardiomegaly,0.0,train
+patient27376,study1,train/patient27376/study1/view1_frontal.jpg,Cardiomegaly,0.0,train
+patient02658,study3,train/patient02658/study3/view1_frontal.jpg,Cardiomegaly,0.0,train
+patient26036,study1,train/patient26036/study1/view1_frontal.jpg,Cardiomegaly,0.0,train
+patient00285,study2,train/patient00285/study2/view1_frontal.jpg,Cardiomegaly,0.0,train
+patient31046,study3,train/patient31046/study3/view1_frontal.jpg,Cardiomegaly,0.0,train
+patient08742,study1,train/patient08742/study1/view1_frontal.jpg,Cardiomegaly,0.0,train
+patient46965,study1,train/patient46965/study1/view1_frontal.jpg,Cardiomegaly,0.0,train
+patient04210,study5,train/patient04210/study5/view1_frontal.jpg,Cardiomegaly,0.0,train
+patient58402,study1,train/patient58402/study1/view1_frontal.jpg,Cardiomegaly,0.0,train
+patient22461,study1,train/patient22461/study1/view1_frontal.jpg,Cardiomegaly,0.0,train
+patient27500,study1,train/patient27500/study1/view1_frontal.jpg,Cardiomegaly,0.0,train
+patient11596,study2,train/patient11596/study2/view1_frontal.jpg,Cardiomegaly,0.0,train
+patient37955,study2,train/patient37955/study2/view1_frontal.jpg,Cardiomegaly,0.0,train
+patient34967,study15,train/patient34967/study15/view1_frontal.jpg,Cardiomegaly,0.0,train
+patient19788,study1,train/patient19788/study1/view1_frontal.jpg,Cardiomegaly,0.0,train
+patient43605,study2,train/patient43605/study2/view1_frontal.jpg,Cardiomegaly,0.0,train
+patient06724,study1,train/patient06724/study1/view1_frontal.jpg,Cardiomegaly,0.0,train
+patient00394,study1,train/patient00394/study1/view1_frontal.jpg,Cardiomegaly,0.0,train
+patient02520,study2,train/patient02520/study2/view1_frontal.jpg,Cardiomegaly,0.0,train
+patient14402,study1,train/patient14402/study1/view1_frontal.jpg,Cardiomegaly,0.0,train
+patient16830,study2,train/patient16830/study2/view1_frontal.jpg,Cardiomegaly,0.0,train
+patient49793,study1,train/patient49793/study1/view1_frontal.jpg,Cardiomegaly,0.0,train
+patient60574,study1,train/patient60574/study1/view1_frontal.jpg,Cardiomegaly,0.0,train
+patient32825,study1,train/patient32825/study1/view1_frontal.jpg,Cardiomegaly,0.0,train
+patient39722,study7,train/patient39722/study7/view1_frontal.jpg,Cardiomegaly,0.0,train
+patient56821,study1,train/patient56821/study1/view1_frontal.jpg,Cardiomegaly,0.0,train
+patient34448,study1,train/patient34448/study1/view1_frontal.jpg,Cardiomegaly,0.0,train
+patient41119,study2,train/patient41119/study2/view1_frontal.jpg,Cardiomegaly,0.0,train
+patient19792,study1,train/patient19792/study1/view1_frontal.jpg,Cardiomegaly,0.0,train
+patient55841,study1,train/patient55841/study1/view1_frontal.jpg,Cardiomegaly,0.0,train
+patient41167,study1,train/patient41167/study1/view1_frontal.jpg,Cardiomegaly,0.0,train
+patient11327,study1,train/patient11327/study1/view1_frontal.jpg,Cardiomegaly,0.0,train
+patient45293,study5,train/patient45293/study5/view1_frontal.jpg,Cardiomegaly,0.0,train
+patient51832,study1,train/patient51832/study1/view1_frontal.jpg,Cardiomegaly,0.0,train
+patient44974,study1,train/patient44974/study1/view1_frontal.jpg,Cardiomegaly,0.0,train
+patient12834,study7,train/patient12834/study7/view1_frontal.jpg,Cardiomegaly,0.0,train
+patient05925,study1,train/patient05925/study1/view1_frontal.jpg,Cardiomegaly,0.0,train
+patient06583,study4,train/patient06583/study4/view1_frontal.jpg,Cardiomegaly,0.0,train
+patient46845,study4,train/patient46845/study4/view1_frontal.jpg,Cardiomegaly,0.0,train
+patient30203,study1,train/patient30203/study1/view1_frontal.jpg,Cardiomegaly,0.0,train
+patient59288,study2,train/patient59288/study2/view1_frontal.jpg,Cardiomegaly,0.0,train
+patient36506,study1,train/patient36506/study1/view1_frontal.jpg,Cardiomegaly,0.0,train
+patient19454,study1,train/patient19454/study1/view1_frontal.jpg,Cardiomegaly,0.0,train
+patient56211,study1,train/patient56211/study1/view1_frontal.jpg,Cardiomegaly,0.0,train
+patient60025,study1,train/patient60025/study1/view1_frontal.jpg,Cardiomegaly,0.0,train
+patient44707,study1,train/patient44707/study1/view1_frontal.jpg,Cardiomegaly,0.0,train
+patient26742,study3,train/patient26742/study3/view1_frontal.jpg,Cardiomegaly,0.0,train
+patient64045,study1,train/patient64045/study1/view1_frontal.jpg,Cardiomegaly,0.0,train
+patient48661,study1,train/patient48661/study1/view1_frontal.jpg,Cardiomegaly,0.0,train
+patient08820,study1,train/patient08820/study1/view1_frontal.jpg,Cardiomegaly,0.0,train
+patient45872,study1,train/patient45872/study1/view1_frontal.jpg,Cardiomegaly,0.0,train
+patient57654,study1,train/patient57654/study1/view1_frontal.jpg,Cardiomegaly,0.0,train
+patient18919,study11,train/patient18919/study11/view1_frontal.jpg,Cardiomegaly,0.0,train
+patient31762,study1,train/patient31762/study1/view1_frontal.jpg,Cardiomegaly,0.0,train
+patient35048,study2,train/patient35048/study2/view1_frontal.jpg,Cardiomegaly,0.0,train
+patient33775,study5,train/patient33775/study5/view1_frontal.jpg,Cardiomegaly,0.0,train
+patient53947,study6,train/patient53947/study6/view1_frontal.jpg,Cardiomegaly,0.0,train
+patient63840,study1,train/patient63840/study1/view1_frontal.jpg,Cardiomegaly,0.0,train
+patient07041,study1,train/patient07041/study1/view1_frontal.jpg,Cardiomegaly,0.0,train
+patient47557,study6,train/patient47557/study6/view1_frontal.jpg,Cardiomegaly,0.0,train
+patient06081,study5,train/patient06081/study5/view1_frontal.jpg,Cardiomegaly,0.0,train
+patient43749,study2,train/patient43749/study2/view1_frontal.jpg,Cardiomegaly,0.0,train
+patient52932,study1,train/patient52932/study1/view1_frontal.jpg,Cardiomegaly,0.0,train
+patient62572,study1,train/patient62572/study1/view1_frontal.jpg,Cardiomegaly,0.0,train
+patient63468,study1,train/patient63468/study1/view1_frontal.jpg,Cardiomegaly,0.0,train
+patient58630,study1,train/patient58630/study1/view1_frontal.jpg,Cardiomegaly,0.0,train
+patient07588,study1,train/patient07588/study1/view1_frontal.jpg,Cardiomegaly,0.0,train
+patient43459,study1,train/patient43459/study1/view1_frontal.jpg,Cardiomegaly,0.0,train
+patient01032,study4,train/patient01032/study4/view1_frontal.jpg,Cardiomegaly,0.0,train
+patient25203,study16,train/patient25203/study16/view1_frontal.jpg,Cardiomegaly,0.0,train
+patient37467,study2,train/patient37467/study2/view1_frontal.jpg,Cardiomegaly,0.0,train
+patient01035,study1,train/patient01035/study1/view1_frontal.jpg,Cardiomegaly,0.0,train
+patient32193,study1,train/patient32193/study1/view1_frontal.jpg,Cardiomegaly,0.0,train
+patient56190,study1,train/patient56190/study1/view1_frontal.jpg,Cardiomegaly,0.0,train
+patient41018,study1,train/patient41018/study1/view1_frontal.jpg,Cardiomegaly,0.0,train
+patient02652,study8,train/patient02652/study8/view1_frontal.jpg,Cardiomegaly,0.0,train
+patient27046,study1,train/patient27046/study1/view1_frontal.jpg,Cardiomegaly,0.0,train
+patient35621,study10,train/patient35621/study10/view1_frontal.jpg,Cardiomegaly,0.0,train
+patient27491,study2,train/patient27491/study2/view1_frontal.jpg,Cardiomegaly,0.0,train
+patient08941,study3,train/patient08941/study3/view1_frontal.jpg,Cardiomegaly,0.0,train
+patient39756,study1,train/patient39756/study1/view1_frontal.jpg,Cardiomegaly,0.0,train
+patient08148,study1,train/patient08148/study1/view1_frontal.jpg,Cardiomegaly,0.0,train
+patient55769,study2,train/patient55769/study2/view1_frontal.jpg,Cardiomegaly,0.0,train
+patient42339,study1,train/patient42339/study1/view1_frontal.jpg,Cardiomegaly,0.0,train
+patient36280,study4,train/patient36280/study4/view1_frontal.jpg,Cardiomegaly,0.0,train
+patient10907,study14,train/patient10907/study14/view1_frontal.jpg,Consolidation,1.0,train
+patient28051,study4,train/patient28051/study4/view1_frontal.jpg,Consolidation,1.0,train
+patient28573,study2,train/patient28573/study2/view1_frontal.jpg,Consolidation,1.0,train
+patient37458,study3,train/patient37458/study3/view1_frontal.jpg,Consolidation,1.0,train
+patient38704,study1,train/patient38704/study1/view1_frontal.jpg,Consolidation,1.0,train
+patient52923,study1,train/patient52923/study1/view1_frontal.jpg,Consolidation,1.0,train
+patient19846,study12,train/patient19846/study12/view1_frontal.jpg,Consolidation,1.0,train
+patient12180,study8,train/patient12180/study8/view1_frontal.jpg,Consolidation,1.0,train
+patient36388,study2,train/patient36388/study2/view1_frontal.jpg,Consolidation,1.0,train
+patient35842,study8,train/patient35842/study8/view1_frontal.jpg,Consolidation,1.0,train
+patient25216,study4,train/patient25216/study4/view1_frontal.jpg,Consolidation,1.0,train
+patient39425,study1,train/patient39425/study1/view1_frontal.jpg,Consolidation,1.0,train
+patient59267,study5,train/patient59267/study5/view1_frontal.jpg,Consolidation,1.0,train
+patient25134,study1,train/patient25134/study1/view1_frontal.jpg,Consolidation,1.0,train
+patient29733,study1,train/patient29733/study1/view1_frontal.jpg,Consolidation,1.0,train
+patient14931,study4,train/patient14931/study4/view1_frontal.jpg,Consolidation,1.0,train
+patient35941,study4,train/patient35941/study4/view1_frontal.jpg,Consolidation,1.0,train
+patient14151,study2,train/patient14151/study2/view1_frontal.jpg,Consolidation,1.0,train
+patient47309,study3,train/patient47309/study3/view1_frontal.jpg,Consolidation,1.0,train
+patient46645,study1,train/patient46645/study1/view1_frontal.jpg,Consolidation,1.0,train
+patient11144,study1,train/patient11144/study1/view1_frontal.jpg,Consolidation,1.0,train
+patient27900,study10,train/patient27900/study10/view1_frontal.jpg,Consolidation,1.0,train
+patient20552,study1,train/patient20552/study1/view1_frontal.jpg,Consolidation,1.0,train
+patient40292,study3,train/patient40292/study3/view1_frontal.jpg,Consolidation,1.0,train
+patient37479,study16,train/patient37479/study16/view1_frontal.jpg,Consolidation,1.0,train
+patient09823,study2,train/patient09823/study2/view1_frontal.jpg,Consolidation,1.0,train
+patient23607,study2,train/patient23607/study2/view1_frontal.jpg,Consolidation,1.0,train
+patient26293,study3,train/patient26293/study3/view1_frontal.jpg,Consolidation,1.0,train
+patient43638,study1,train/patient43638/study1/view1_frontal.jpg,Consolidation,1.0,train
+patient58772,study1,train/patient58772/study1/view1_frontal.jpg,Consolidation,1.0,train
+patient44507,study1,train/patient44507/study1/view1_frontal.jpg,Consolidation,1.0,train
+patient10459,study4,train/patient10459/study4/view1_frontal.jpg,Consolidation,1.0,train
+patient08016,study1,train/patient08016/study1/view1_frontal.jpg,Consolidation,1.0,train
+patient24476,study3,train/patient24476/study3/view1_frontal.jpg,Consolidation,1.0,train
+patient38416,study2,train/patient38416/study2/view1_frontal.jpg,Consolidation,1.0,train
+patient43292,study3,train/patient43292/study3/view1_frontal.jpg,Consolidation,1.0,train
+patient27994,study50,train/patient27994/study50/view1_frontal.jpg,Consolidation,1.0,train
+patient04723,study4,train/patient04723/study4/view1_frontal.jpg,Consolidation,1.0,train
+patient19660,study1,train/patient19660/study1/view1_frontal.jpg,Consolidation,1.0,train
+patient04641,study1,train/patient04641/study1/view1_frontal.jpg,Consolidation,1.0,train
+patient00971,study8,train/patient00971/study8/view1_frontal.jpg,Consolidation,1.0,train
+patient17824,study3,train/patient17824/study3/view1_frontal.jpg,Consolidation,1.0,train
+patient54711,study1,train/patient54711/study1/view1_frontal.jpg,Consolidation,1.0,train
+patient07084,study5,train/patient07084/study5/view1_frontal.jpg,Consolidation,1.0,train
+patient29438,study1,train/patient29438/study1/view1_frontal.jpg,Consolidation,1.0,train
+patient25329,study2,train/patient25329/study2/view1_frontal.jpg,Consolidation,1.0,train
+patient35222,study4,train/patient35222/study4/view1_frontal.jpg,Consolidation,1.0,train
+patient31472,study33,train/patient31472/study33/view1_frontal.jpg,Consolidation,1.0,train
+patient31559,study3,train/patient31559/study3/view1_frontal.jpg,Consolidation,1.0,train
+patient59113,study2,train/patient59113/study2/view1_frontal.jpg,Consolidation,1.0,train
+patient41708,study1,train/patient41708/study1/view1_frontal.jpg,Consolidation,1.0,train
+patient25103,study2,train/patient25103/study2/view1_frontal.jpg,Consolidation,1.0,train
+patient53515,study2,train/patient53515/study2/view1_frontal.jpg,Consolidation,1.0,train
+patient19068,study10,train/patient19068/study10/view1_frontal.jpg,Consolidation,1.0,train
+patient24549,study4,train/patient24549/study4/view1_frontal.jpg,Consolidation,1.0,train
+patient10233,study1,train/patient10233/study1/view1_frontal.jpg,Consolidation,1.0,train
+patient51424,study1,train/patient51424/study1/view1_frontal.jpg,Consolidation,1.0,train
+patient39426,study2,train/patient39426/study2/view1_frontal.jpg,Consolidation,1.0,train
+patient04267,study4,train/patient04267/study4/view1_frontal.jpg,Consolidation,1.0,train
+patient49756,study1,train/patient49756/study1/view1_frontal.jpg,Consolidation,1.0,train
+patient11204,study11,train/patient11204/study11/view1_frontal.jpg,Consolidation,1.0,train
+patient14949,study11,train/patient14949/study11/view1_frontal.jpg,Consolidation,1.0,train
+patient10971,study6,train/patient10971/study6/view1_frontal.jpg,Consolidation,1.0,train
+patient24585,study1,train/patient24585/study1/view1_frontal.jpg,Consolidation,1.0,train
+patient20295,study5,train/patient20295/study5/view1_frontal.jpg,Consolidation,1.0,train
+patient11645,study12,train/patient11645/study12/view1_frontal.jpg,Consolidation,1.0,train
+patient14949,study10,train/patient14949/study10/view1_frontal.jpg,Consolidation,1.0,train
+patient37090,study10,train/patient37090/study10/view1_frontal.jpg,Consolidation,1.0,train
+patient03197,study3,train/patient03197/study3/view1_frontal.jpg,Consolidation,1.0,train
+patient14296,study3,train/patient14296/study3/view1_frontal.jpg,Consolidation,1.0,train
+patient01700,study5,train/patient01700/study5/view1_frontal.jpg,Consolidation,1.0,train
+patient50560,study7,train/patient50560/study7/view1_frontal.jpg,Consolidation,1.0,train
+patient45221,study1,train/patient45221/study1/view1_frontal.jpg,Consolidation,1.0,train
+patient01167,study12,train/patient01167/study12/view1_frontal.jpg,Consolidation,1.0,train
+patient01384,study1,train/patient01384/study1/view1_frontal.jpg,Consolidation,1.0,train
+patient62713,study1,train/patient62713/study1/view1_frontal.jpg,Consolidation,1.0,train
+patient50670,study3,train/patient50670/study3/view1_frontal.jpg,Consolidation,1.0,train
+patient10855,study1,train/patient10855/study1/view1_frontal.jpg,Consolidation,1.0,train
+patient38128,study2,train/patient38128/study2/view1_frontal.jpg,Consolidation,1.0,train
+patient01735,study2,train/patient01735/study2/view1_frontal.jpg,Consolidation,1.0,train
+patient38423,study1,train/patient38423/study1/view1_frontal.jpg,Consolidation,1.0,train
+patient11424,study3,train/patient11424/study3/view1_frontal.jpg,Consolidation,1.0,train
+patient63897,study1,train/patient63897/study1/view1_frontal.jpg,Consolidation,1.0,train
+patient23720,study1,train/patient23720/study1/view1_frontal.jpg,Consolidation,1.0,train
+patient27237,study4,train/patient27237/study4/view1_frontal.jpg,Consolidation,1.0,train
+patient31054,study4,train/patient31054/study4/view1_frontal.jpg,Consolidation,1.0,train
+patient47126,study2,train/patient47126/study2/view1_frontal.jpg,Consolidation,1.0,train
+patient06273,study1,train/patient06273/study1/view1_frontal.jpg,Consolidation,1.0,train
+patient22111,study1,train/patient22111/study1/view1_frontal.jpg,Consolidation,1.0,train
+patient36047,study2,train/patient36047/study2/view1_frontal.jpg,Consolidation,1.0,train
+patient22047,study1,train/patient22047/study1/view1_frontal.jpg,Consolidation,1.0,train
+patient22890,study4,train/patient22890/study4/view1_frontal.jpg,Consolidation,1.0,train
+patient53600,study1,train/patient53600/study1/view1_frontal.jpg,Consolidation,1.0,train
+patient54870,study3,train/patient54870/study3/view1_frontal.jpg,Consolidation,1.0,train
+patient32616,study10,train/patient32616/study10/view1_frontal.jpg,Consolidation,1.0,train
+patient21338,study6,train/patient21338/study6/view1_frontal.jpg,Consolidation,1.0,train
+patient15979,study1,train/patient15979/study1/view1_frontal.jpg,Consolidation,1.0,train
+patient38679,study1,train/patient38679/study1/view1_frontal.jpg,Consolidation,1.0,train
+patient54536,study2,train/patient54536/study2/view1_frontal.jpg,Consolidation,1.0,train
+patient14127,study1,train/patient14127/study1/view1_frontal.jpg,Consolidation,1.0,train
+patient27995,study2,train/patient27995/study2/view1_frontal.jpg,Consolidation,0.0,train
+patient31021,study1,train/patient31021/study1/view1_frontal.jpg,Consolidation,0.0,train
+patient03879,study1,train/patient03879/study1/view1_frontal.jpg,Consolidation,0.0,train
+patient27847,study1,train/patient27847/study1/view1_frontal.jpg,Consolidation,0.0,train
+patient00936,study3,train/patient00936/study3/view1_frontal.jpg,Consolidation,0.0,train
+patient13797,study1,train/patient13797/study1/view1_frontal.jpg,Consolidation,0.0,train
+patient15270,study4,train/patient15270/study4/view1_frontal.jpg,Consolidation,0.0,train
+patient37717,study1,train/patient37717/study1/view1_frontal.jpg,Consolidation,0.0,train
+patient44737,study3,train/patient44737/study3/view1_frontal.jpg,Consolidation,0.0,train
+patient47722,study1,train/patient47722/study1/view1_frontal.jpg,Consolidation,0.0,train
+patient02787,study3,train/patient02787/study3/view1_frontal.jpg,Consolidation,0.0,train
+patient61372,study1,train/patient61372/study1/view1_frontal.jpg,Consolidation,0.0,train
+patient08198,study1,train/patient08198/study1/view1_frontal.jpg,Consolidation,0.0,train
+patient03215,study1,train/patient03215/study1/view1_frontal.jpg,Consolidation,0.0,train
+patient06305,study3,train/patient06305/study3/view1_frontal.jpg,Consolidation,0.0,train
+patient43815,study1,train/patient43815/study1/view1_frontal.jpg,Consolidation,0.0,train
+patient02744,study1,train/patient02744/study1/view1_frontal.jpg,Consolidation,0.0,train
+patient00844,study3,train/patient00844/study3/view1_frontal.jpg,Consolidation,0.0,train
+patient06097,study1,train/patient06097/study1/view1_frontal.jpg,Consolidation,0.0,train
+patient33439,study1,train/patient33439/study1/view1_frontal.jpg,Consolidation,0.0,train
+patient05991,study10,train/patient05991/study10/view1_frontal.jpg,Consolidation,0.0,train
+patient27491,study2,train/patient27491/study2/view1_frontal.jpg,Consolidation,0.0,train
+patient51025,study2,train/patient51025/study2/view1_frontal.jpg,Consolidation,0.0,train
+patient18410,study1,train/patient18410/study1/view1_frontal.jpg,Consolidation,0.0,train
+patient08584,study1,train/patient08584/study1/view1_frontal.jpg,Consolidation,0.0,train
+patient05369,study1,train/patient05369/study1/view1_frontal.jpg,Consolidation,0.0,train
+patient24734,study1,train/patient24734/study1/view1_frontal.jpg,Consolidation,0.0,train
+patient33637,study5,train/patient33637/study5/view1_frontal.jpg,Consolidation,0.0,train
+patient56962,study1,train/patient56962/study1/view1_frontal.jpg,Consolidation,0.0,train
+patient33626,study1,train/patient33626/study1/view1_frontal.jpg,Consolidation,0.0,train
+patient32780,study1,train/patient32780/study1/view1_frontal.jpg,Consolidation,0.0,train
+patient07754,study2,train/patient07754/study2/view1_frontal.jpg,Consolidation,0.0,train
+patient13574,study4,train/patient13574/study4/view1_frontal.jpg,Consolidation,0.0,train
+patient56160,study1,train/patient56160/study1/view1_frontal.jpg,Consolidation,0.0,train
+patient49780,study1,train/patient49780/study1/view1_frontal.jpg,Consolidation,0.0,train
+patient21719,study2,train/patient21719/study2/view1_frontal.jpg,Consolidation,0.0,train
+patient48549,study1,train/patient48549/study1/view1_frontal.jpg,Consolidation,0.0,train
+patient31900,study1,train/patient31900/study1/view1_frontal.jpg,Consolidation,0.0,train
+patient63427,study1,train/patient63427/study1/view1_frontal.jpg,Consolidation,0.0,train
+patient39623,study3,train/patient39623/study3/view1_frontal.jpg,Consolidation,0.0,train
+patient36165,study1,train/patient36165/study1/view1_frontal.jpg,Consolidation,0.0,train
+patient28742,study1,train/patient28742/study1/view1_frontal.jpg,Consolidation,0.0,train
+patient27473,study8,train/patient27473/study8/view1_frontal.jpg,Consolidation,0.0,train
+patient46647,study1,train/patient46647/study1/view1_frontal.jpg,Consolidation,0.0,train
+patient21839,study1,train/patient21839/study1/view1_frontal.jpg,Consolidation,0.0,train
+patient61421,study1,train/patient61421/study1/view1_frontal.jpg,Consolidation,0.0,train
+patient41607,study1,train/patient41607/study1/view1_frontal.jpg,Consolidation,0.0,train
+patient29216,study5,train/patient29216/study5/view1_frontal.jpg,Consolidation,0.0,train
+patient01756,study1,train/patient01756/study1/view1_frontal.jpg,Consolidation,0.0,train
+patient38526,study2,train/patient38526/study2/view1_frontal.jpg,Consolidation,0.0,train
+patient12837,study1,train/patient12837/study1/view1_frontal.jpg,Consolidation,0.0,train
+patient01099,study1,train/patient01099/study1/view1_frontal.jpg,Consolidation,0.0,train
+patient31090,study4,train/patient31090/study4/view1_frontal.jpg,Consolidation,0.0,train
+patient22916,study4,train/patient22916/study4/view1_frontal.jpg,Consolidation,0.0,train
+patient55161,study1,train/patient55161/study1/view1_frontal.jpg,Consolidation,0.0,train
+patient37599,study1,train/patient37599/study1/view1_frontal.jpg,Consolidation,0.0,train
+patient10696,study2,train/patient10696/study2/view1_frontal.jpg,Consolidation,0.0,train
+patient05550,study1,train/patient05550/study1/view1_frontal.jpg,Consolidation,0.0,train
+patient00031,study3,train/patient00031/study3/view1_frontal.jpg,Consolidation,0.0,train
+patient20555,study1,train/patient20555/study1/view1_frontal.jpg,Consolidation,0.0,train
+patient41990,study7,train/patient41990/study7/view1_frontal.jpg,Consolidation,0.0,train
+patient25647,study1,train/patient25647/study1/view1_frontal.jpg,Consolidation,0.0,train
+patient23780,study1,train/patient23780/study1/view1_frontal.jpg,Consolidation,0.0,train
+patient35943,study2,train/patient35943/study2/view1_frontal.jpg,Consolidation,0.0,train
+patient29535,study1,train/patient29535/study1/view1_frontal.jpg,Consolidation,0.0,train
+patient30544,study1,train/patient30544/study1/view1_frontal.jpg,Consolidation,0.0,train
+patient47572,study1,train/patient47572/study1/view1_frontal.jpg,Consolidation,0.0,train
+patient40402,study5,train/patient40402/study5/view1_frontal.jpg,Consolidation,0.0,train
+patient02658,study4,train/patient02658/study4/view1_frontal.jpg,Consolidation,0.0,train
+patient05528,study1,train/patient05528/study1/view1_frontal.jpg,Consolidation,0.0,train
+patient51337,study1,train/patient51337/study1/view1_frontal.jpg,Consolidation,0.0,train
+patient00392,study2,train/patient00392/study2/view1_frontal.jpg,Consolidation,0.0,train
+patient22248,study4,train/patient22248/study4/view1_frontal.jpg,Consolidation,0.0,train
+patient19766,study1,train/patient19766/study1/view1_frontal.jpg,Consolidation,0.0,train
+patient37067,study1,train/patient37067/study1/view1_frontal.jpg,Consolidation,0.0,train
+patient33597,study1,train/patient33597/study1/view1_frontal.jpg,Consolidation,0.0,train
+patient45337,study4,train/patient45337/study4/view1_frontal.jpg,Consolidation,0.0,train
+patient35579,study3,train/patient35579/study3/view1_frontal.jpg,Consolidation,0.0,train
+patient08394,study2,train/patient08394/study2/view1_frontal.jpg,Consolidation,0.0,train
+patient29175,study6,train/patient29175/study6/view1_frontal.jpg,Consolidation,0.0,train
+patient59724,study1,train/patient59724/study1/view1_frontal.jpg,Consolidation,0.0,train
+patient40370,study1,train/patient40370/study1/view1_frontal.jpg,Consolidation,0.0,train
+patient12167,study1,train/patient12167/study1/view1_frontal.jpg,Consolidation,0.0,train
+patient48218,study1,train/patient48218/study1/view1_frontal.jpg,Consolidation,0.0,train
+patient04774,study7,train/patient04774/study7/view1_frontal.jpg,Consolidation,0.0,train
+patient61072,study1,train/patient61072/study1/view1_frontal.jpg,Consolidation,0.0,train
+patient00936,study1,train/patient00936/study1/view1_frontal.jpg,Consolidation,0.0,train
+patient24104,study1,train/patient24104/study1/view1_frontal.jpg,Consolidation,0.0,train
+patient01932,study14,train/patient01932/study14/view1_frontal.jpg,Consolidation,0.0,train
+patient00693,study22,train/patient00693/study22/view1_frontal.jpg,Consolidation,0.0,train
+patient30388,study4,train/patient30388/study4/view1_frontal.jpg,Consolidation,0.0,train
+patient22688,study1,train/patient22688/study1/view1_frontal.jpg,Consolidation,0.0,train
+patient15311,study4,train/patient15311/study4/view1_frontal.jpg,Consolidation,0.0,train
+patient63638,study1,train/patient63638/study1/view1_frontal.jpg,Consolidation,0.0,train
+patient39097,study6,train/patient39097/study6/view1_frontal.jpg,Consolidation,0.0,train
+patient63002,study1,train/patient63002/study1/view1_frontal.jpg,Consolidation,0.0,train
+patient39792,study6,train/patient39792/study6/view1_frontal.jpg,Consolidation,0.0,train
+patient10206,study4,train/patient10206/study4/view1_frontal.jpg,Consolidation,0.0,train
+patient38709,study3,train/patient38709/study3/view1_frontal.jpg,Consolidation,0.0,train
+patient45257,study1,train/patient45257/study1/view1_frontal.jpg,Consolidation,0.0,train

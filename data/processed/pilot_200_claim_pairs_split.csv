@@ -1,0 +1,1201 @@
+patient_id,study_id,image_path,finding,claim,verification_label,split
+patient00285,study2,dataset/pilot_png/train/patient00285/study2/view1_frontal.png,Pleural Effusion,A pleural effusion is present.,Unsupported,train
+patient00285,study2,dataset/pilot_png/train/patient00285/study2/view1_frontal.png,Pleural Effusion,No pleural effusion is present.,Supported,train
+patient00285,study2,dataset/pilot_png/train/patient00285/study2/view1_frontal.png,Cardiomegaly,Cardiomegaly is present.,Unsupported,train
+patient00285,study2,dataset/pilot_png/train/patient00285/study2/view1_frontal.png,Cardiomegaly,No cardiomegaly is present.,Supported,train
+patient00285,study2,dataset/pilot_png/train/patient00285/study2/view1_frontal.png,Consolidation,Consolidation is present.,Unsupported,train
+patient00285,study2,dataset/pilot_png/train/patient00285/study2/view1_frontal.png,Consolidation,No consolidation is present.,Supported,train
+patient01099,study1,dataset/pilot_png/train/patient01099/study1/view1_frontal.png,Pleural Effusion,A pleural effusion is present.,Unsupported,train
+patient01099,study1,dataset/pilot_png/train/patient01099/study1/view1_frontal.png,Pleural Effusion,No pleural effusion is present.,Supported,train
+patient01099,study1,dataset/pilot_png/train/patient01099/study1/view1_frontal.png,Cardiomegaly,Cardiomegaly is present.,Unsupported,train
+patient01099,study1,dataset/pilot_png/train/patient01099/study1/view1_frontal.png,Cardiomegaly,No cardiomegaly is present.,Supported,train
+patient01099,study1,dataset/pilot_png/train/patient01099/study1/view1_frontal.png,Consolidation,Consolidation is present.,Unsupported,train
+patient01099,study1,dataset/pilot_png/train/patient01099/study1/view1_frontal.png,Consolidation,No consolidation is present.,Supported,train
+patient03879,study1,dataset/pilot_png/train/patient03879/study1/view1_frontal.png,Pleural Effusion,A pleural effusion is present.,Unsupported,validation
+patient03879,study1,dataset/pilot_png/train/patient03879/study1/view1_frontal.png,Pleural Effusion,No pleural effusion is present.,Supported,validation
+patient03879,study1,dataset/pilot_png/train/patient03879/study1/view1_frontal.png,Cardiomegaly,Cardiomegaly is present.,Unsupported,validation
+patient03879,study1,dataset/pilot_png/train/patient03879/study1/view1_frontal.png,Cardiomegaly,No cardiomegaly is present.,Supported,validation
+patient03879,study1,dataset/pilot_png/train/patient03879/study1/view1_frontal.png,Consolidation,Consolidation is present.,Unsupported,validation
+patient03879,study1,dataset/pilot_png/train/patient03879/study1/view1_frontal.png,Consolidation,No consolidation is present.,Supported,validation
+patient05198,study1,dataset/pilot_png/train/patient05198/study1/view1_frontal.png,Pleural Effusion,A pleural effusion is present.,Unsupported,train
+patient05198,study1,dataset/pilot_png/train/patient05198/study1/view1_frontal.png,Pleural Effusion,No pleural effusion is present.,Supported,train
+patient05198,study1,dataset/pilot_png/train/patient05198/study1/view1_frontal.png,Cardiomegaly,Cardiomegaly is present.,Unsupported,train
+patient05198,study1,dataset/pilot_png/train/patient05198/study1/view1_frontal.png,Cardiomegaly,No cardiomegaly is present.,Supported,train
+patient05198,study1,dataset/pilot_png/train/patient05198/study1/view1_frontal.png,Consolidation,Consolidation is present.,Unsupported,train
+patient05198,study1,dataset/pilot_png/train/patient05198/study1/view1_frontal.png,Consolidation,No consolidation is present.,Supported,train
+patient05304,study1,dataset/pilot_png/train/patient05304/study1/view1_frontal.png,Pleural Effusion,A pleural effusion is present.,Unsupported,train
+patient05304,study1,dataset/pilot_png/train/patient05304/study1/view1_frontal.png,Pleural Effusion,No pleural effusion is present.,Supported,train
+patient05304,study1,dataset/pilot_png/train/patient05304/study1/view1_frontal.png,Cardiomegaly,Cardiomegaly is present.,Unsupported,train
+patient05304,study1,dataset/pilot_png/train/patient05304/study1/view1_frontal.png,Cardiomegaly,No cardiomegaly is present.,Supported,train
+patient05304,study1,dataset/pilot_png/train/patient05304/study1/view1_frontal.png,Consolidation,Consolidation is present.,Unsupported,train
+patient05304,study1,dataset/pilot_png/train/patient05304/study1/view1_frontal.png,Consolidation,No consolidation is present.,Supported,train
+patient05528,study1,dataset/pilot_png/train/patient05528/study1/view1_frontal.png,Pleural Effusion,A pleural effusion is present.,Unsupported,train
+patient05528,study1,dataset/pilot_png/train/patient05528/study1/view1_frontal.png,Pleural Effusion,No pleural effusion is present.,Supported,train
+patient05528,study1,dataset/pilot_png/train/patient05528/study1/view1_frontal.png,Cardiomegaly,Cardiomegaly is present.,Unsupported,train
+patient05528,study1,dataset/pilot_png/train/patient05528/study1/view1_frontal.png,Cardiomegaly,No cardiomegaly is present.,Supported,train
+patient05528,study1,dataset/pilot_png/train/patient05528/study1/view1_frontal.png,Consolidation,Consolidation is present.,Unsupported,train
+patient05528,study1,dataset/pilot_png/train/patient05528/study1/view1_frontal.png,Consolidation,No consolidation is present.,Supported,train
+patient07323,study1,dataset/pilot_png/train/patient07323/study1/view1_frontal.png,Pleural Effusion,A pleural effusion is present.,Unsupported,train
+patient07323,study1,dataset/pilot_png/train/patient07323/study1/view1_frontal.png,Pleural Effusion,No pleural effusion is present.,Supported,train
+patient07323,study1,dataset/pilot_png/train/patient07323/study1/view1_frontal.png,Cardiomegaly,Cardiomegaly is present.,Unsupported,train
+patient07323,study1,dataset/pilot_png/train/patient07323/study1/view1_frontal.png,Cardiomegaly,No cardiomegaly is present.,Supported,train
+patient07323,study1,dataset/pilot_png/train/patient07323/study1/view1_frontal.png,Consolidation,Consolidation is present.,Unsupported,train
+patient07323,study1,dataset/pilot_png/train/patient07323/study1/view1_frontal.png,Consolidation,No consolidation is present.,Supported,train
+patient11596,study2,dataset/pilot_png/train/patient11596/study2/view1_frontal.png,Pleural Effusion,A pleural effusion is present.,Unsupported,test
+patient11596,study2,dataset/pilot_png/train/patient11596/study2/view1_frontal.png,Pleural Effusion,No pleural effusion is present.,Supported,test
+patient11596,study2,dataset/pilot_png/train/patient11596/study2/view1_frontal.png,Cardiomegaly,Cardiomegaly is present.,Unsupported,test
+patient11596,study2,dataset/pilot_png/train/patient11596/study2/view1_frontal.png,Cardiomegaly,No cardiomegaly is present.,Supported,test
+patient11596,study2,dataset/pilot_png/train/patient11596/study2/view1_frontal.png,Consolidation,Consolidation is present.,Unsupported,test
+patient11596,study2,dataset/pilot_png/train/patient11596/study2/view1_frontal.png,Consolidation,No consolidation is present.,Supported,test
+patient13017,study20,dataset/pilot_png/train/patient13017/study20/view1_frontal.png,Pleural Effusion,A pleural effusion is present.,Unsupported,test
+patient13017,study20,dataset/pilot_png/train/patient13017/study20/view1_frontal.png,Pleural Effusion,No pleural effusion is present.,Supported,test
+patient13017,study20,dataset/pilot_png/train/patient13017/study20/view1_frontal.png,Cardiomegaly,Cardiomegaly is present.,Unsupported,test
+patient13017,study20,dataset/pilot_png/train/patient13017/study20/view1_frontal.png,Cardiomegaly,No cardiomegaly is present.,Supported,test
+patient13017,study20,dataset/pilot_png/train/patient13017/study20/view1_frontal.png,Consolidation,Consolidation is present.,Unsupported,test
+patient13017,study20,dataset/pilot_png/train/patient13017/study20/view1_frontal.png,Consolidation,No consolidation is present.,Supported,test
+patient13574,study4,dataset/pilot_png/train/patient13574/study4/view1_frontal.png,Pleural Effusion,A pleural effusion is present.,Unsupported,train
+patient13574,study4,dataset/pilot_png/train/patient13574/study4/view1_frontal.png,Pleural Effusion,No pleural effusion is present.,Supported,train
+patient13574,study4,dataset/pilot_png/train/patient13574/study4/view1_frontal.png,Cardiomegaly,Cardiomegaly is present.,Unsupported,train
+patient13574,study4,dataset/pilot_png/train/patient13574/study4/view1_frontal.png,Cardiomegaly,No cardiomegaly is present.,Supported,train
+patient13574,study4,dataset/pilot_png/train/patient13574/study4/view1_frontal.png,Consolidation,Consolidation is present.,Unsupported,train
+patient13574,study4,dataset/pilot_png/train/patient13574/study4/view1_frontal.png,Consolidation,No consolidation is present.,Supported,train
+patient15311,study4,dataset/pilot_png/train/patient15311/study4/view1_frontal.png,Pleural Effusion,A pleural effusion is present.,Unsupported,train
+patient15311,study4,dataset/pilot_png/train/patient15311/study4/view1_frontal.png,Pleural Effusion,No pleural effusion is present.,Supported,train
+patient15311,study4,dataset/pilot_png/train/patient15311/study4/view1_frontal.png,Cardiomegaly,Cardiomegaly is present.,Unsupported,train
+patient15311,study4,dataset/pilot_png/train/patient15311/study4/view1_frontal.png,Cardiomegaly,No cardiomegaly is present.,Supported,train
+patient15311,study4,dataset/pilot_png/train/patient15311/study4/view1_frontal.png,Consolidation,Consolidation is present.,Unsupported,train
+patient15311,study4,dataset/pilot_png/train/patient15311/study4/view1_frontal.png,Consolidation,No consolidation is present.,Supported,train
+patient24294,study1,dataset/pilot_png/train/patient24294/study1/view1_frontal.png,Pleural Effusion,A pleural effusion is present.,Unsupported,train
+patient24294,study1,dataset/pilot_png/train/patient24294/study1/view1_frontal.png,Pleural Effusion,No pleural effusion is present.,Supported,train
+patient24294,study1,dataset/pilot_png/train/patient24294/study1/view1_frontal.png,Cardiomegaly,Cardiomegaly is present.,Unsupported,train
+patient24294,study1,dataset/pilot_png/train/patient24294/study1/view1_frontal.png,Cardiomegaly,No cardiomegaly is present.,Supported,train
+patient24294,study1,dataset/pilot_png/train/patient24294/study1/view1_frontal.png,Consolidation,Consolidation is present.,Unsupported,train
+patient24294,study1,dataset/pilot_png/train/patient24294/study1/view1_frontal.png,Consolidation,No consolidation is present.,Supported,train
+patient25260,study1,dataset/pilot_png/train/patient25260/study1/view1_frontal.png,Pleural Effusion,A pleural effusion is present.,Unsupported,train
+patient25260,study1,dataset/pilot_png/train/patient25260/study1/view1_frontal.png,Pleural Effusion,No pleural effusion is present.,Supported,train
+patient25260,study1,dataset/pilot_png/train/patient25260/study1/view1_frontal.png,Cardiomegaly,Cardiomegaly is present.,Unsupported,train
+patient25260,study1,dataset/pilot_png/train/patient25260/study1/view1_frontal.png,Cardiomegaly,No cardiomegaly is present.,Supported,train
+patient25260,study1,dataset/pilot_png/train/patient25260/study1/view1_frontal.png,Consolidation,Consolidation is present.,Unsupported,train
+patient25260,study1,dataset/pilot_png/train/patient25260/study1/view1_frontal.png,Consolidation,No consolidation is present.,Supported,train
+patient27376,study1,dataset/pilot_png/train/patient27376/study1/view1_frontal.png,Pleural Effusion,A pleural effusion is present.,Unsupported,train
+patient27376,study1,dataset/pilot_png/train/patient27376/study1/view1_frontal.png,Pleural Effusion,No pleural effusion is present.,Supported,train
+patient27376,study1,dataset/pilot_png/train/patient27376/study1/view1_frontal.png,Cardiomegaly,Cardiomegaly is present.,Unsupported,train
+patient27376,study1,dataset/pilot_png/train/patient27376/study1/view1_frontal.png,Cardiomegaly,No cardiomegaly is present.,Supported,train
+patient27376,study1,dataset/pilot_png/train/patient27376/study1/view1_frontal.png,Consolidation,Consolidation is present.,Unsupported,train
+patient27376,study1,dataset/pilot_png/train/patient27376/study1/view1_frontal.png,Consolidation,No consolidation is present.,Supported,train
+patient28749,study1,dataset/pilot_png/train/patient28749/study1/view1_frontal.png,Pleural Effusion,A pleural effusion is present.,Unsupported,train
+patient28749,study1,dataset/pilot_png/train/patient28749/study1/view1_frontal.png,Pleural Effusion,No pleural effusion is present.,Supported,train
+patient28749,study1,dataset/pilot_png/train/patient28749/study1/view1_frontal.png,Cardiomegaly,Cardiomegaly is present.,Unsupported,train
+patient28749,study1,dataset/pilot_png/train/patient28749/study1/view1_frontal.png,Cardiomegaly,No cardiomegaly is present.,Supported,train
+patient28749,study1,dataset/pilot_png/train/patient28749/study1/view1_frontal.png,Consolidation,Consolidation is present.,Unsupported,train
+patient28749,study1,dataset/pilot_png/train/patient28749/study1/view1_frontal.png,Consolidation,No consolidation is present.,Supported,train
+patient29175,study6,dataset/pilot_png/train/patient29175/study6/view1_frontal.png,Pleural Effusion,A pleural effusion is present.,Unsupported,train
+patient29175,study6,dataset/pilot_png/train/patient29175/study6/view1_frontal.png,Pleural Effusion,No pleural effusion is present.,Supported,train
+patient29175,study6,dataset/pilot_png/train/patient29175/study6/view1_frontal.png,Cardiomegaly,Cardiomegaly is present.,Unsupported,train
+patient29175,study6,dataset/pilot_png/train/patient29175/study6/view1_frontal.png,Cardiomegaly,No cardiomegaly is present.,Supported,train
+patient29175,study6,dataset/pilot_png/train/patient29175/study6/view1_frontal.png,Consolidation,Consolidation is present.,Unsupported,train
+patient29175,study6,dataset/pilot_png/train/patient29175/study6/view1_frontal.png,Consolidation,No consolidation is present.,Supported,train
+patient30203,study1,dataset/pilot_png/train/patient30203/study1/view1_frontal.png,Pleural Effusion,A pleural effusion is present.,Unsupported,train
+patient30203,study1,dataset/pilot_png/train/patient30203/study1/view1_frontal.png,Pleural Effusion,No pleural effusion is present.,Supported,train
+patient30203,study1,dataset/pilot_png/train/patient30203/study1/view1_frontal.png,Cardiomegaly,Cardiomegaly is present.,Unsupported,train
+patient30203,study1,dataset/pilot_png/train/patient30203/study1/view1_frontal.png,Cardiomegaly,No cardiomegaly is present.,Supported,train
+patient30203,study1,dataset/pilot_png/train/patient30203/study1/view1_frontal.png,Consolidation,Consolidation is present.,Unsupported,train
+patient30203,study1,dataset/pilot_png/train/patient30203/study1/view1_frontal.png,Consolidation,No consolidation is present.,Supported,train
+patient30544,study1,dataset/pilot_png/train/patient30544/study1/view1_frontal.png,Pleural Effusion,A pleural effusion is present.,Unsupported,test
+patient30544,study1,dataset/pilot_png/train/patient30544/study1/view1_frontal.png,Pleural Effusion,No pleural effusion is present.,Supported,test
+patient30544,study1,dataset/pilot_png/train/patient30544/study1/view1_frontal.png,Cardiomegaly,Cardiomegaly is present.,Unsupported,test
+patient30544,study1,dataset/pilot_png/train/patient30544/study1/view1_frontal.png,Cardiomegaly,No cardiomegaly is present.,Supported,test
+patient30544,study1,dataset/pilot_png/train/patient30544/study1/view1_frontal.png,Consolidation,Consolidation is present.,Unsupported,test
+patient30544,study1,dataset/pilot_png/train/patient30544/study1/view1_frontal.png,Consolidation,No consolidation is present.,Supported,test
+patient31927,study1,dataset/pilot_png/train/patient31927/study1/view1_frontal.png,Pleural Effusion,A pleural effusion is present.,Unsupported,test
+patient31927,study1,dataset/pilot_png/train/patient31927/study1/view1_frontal.png,Pleural Effusion,No pleural effusion is present.,Supported,test
+patient31927,study1,dataset/pilot_png/train/patient31927/study1/view1_frontal.png,Cardiomegaly,Cardiomegaly is present.,Unsupported,test
+patient31927,study1,dataset/pilot_png/train/patient31927/study1/view1_frontal.png,Cardiomegaly,No cardiomegaly is present.,Supported,test
+patient31927,study1,dataset/pilot_png/train/patient31927/study1/view1_frontal.png,Consolidation,Consolidation is present.,Unsupported,test
+patient31927,study1,dataset/pilot_png/train/patient31927/study1/view1_frontal.png,Consolidation,No consolidation is present.,Supported,test
+patient32193,study1,dataset/pilot_png/train/patient32193/study1/view1_frontal.png,Pleural Effusion,A pleural effusion is present.,Unsupported,test
+patient32193,study1,dataset/pilot_png/train/patient32193/study1/view1_frontal.png,Pleural Effusion,No pleural effusion is present.,Supported,test
+patient32193,study1,dataset/pilot_png/train/patient32193/study1/view1_frontal.png,Cardiomegaly,Cardiomegaly is present.,Unsupported,test
+patient32193,study1,dataset/pilot_png/train/patient32193/study1/view1_frontal.png,Cardiomegaly,No cardiomegaly is present.,Supported,test
+patient32193,study1,dataset/pilot_png/train/patient32193/study1/view1_frontal.png,Consolidation,Consolidation is present.,Unsupported,test
+patient32193,study1,dataset/pilot_png/train/patient32193/study1/view1_frontal.png,Consolidation,No consolidation is present.,Supported,test
+patient33791,study1,dataset/pilot_png/train/patient33791/study1/view1_frontal.png,Pleural Effusion,A pleural effusion is present.,Unsupported,train
+patient33791,study1,dataset/pilot_png/train/patient33791/study1/view1_frontal.png,Pleural Effusion,No pleural effusion is present.,Supported,train
+patient33791,study1,dataset/pilot_png/train/patient33791/study1/view1_frontal.png,Cardiomegaly,Cardiomegaly is present.,Unsupported,train
+patient33791,study1,dataset/pilot_png/train/patient33791/study1/view1_frontal.png,Cardiomegaly,No cardiomegaly is present.,Supported,train
+patient33791,study1,dataset/pilot_png/train/patient33791/study1/view1_frontal.png,Consolidation,Consolidation is present.,Unsupported,train
+patient33791,study1,dataset/pilot_png/train/patient33791/study1/view1_frontal.png,Consolidation,No consolidation is present.,Supported,train
+patient36597,study1,dataset/pilot_png/train/patient36597/study1/view1_frontal.png,Pleural Effusion,A pleural effusion is present.,Unsupported,train
+patient36597,study1,dataset/pilot_png/train/patient36597/study1/view1_frontal.png,Pleural Effusion,No pleural effusion is present.,Supported,train
+patient36597,study1,dataset/pilot_png/train/patient36597/study1/view1_frontal.png,Cardiomegaly,Cardiomegaly is present.,Unsupported,train
+patient36597,study1,dataset/pilot_png/train/patient36597/study1/view1_frontal.png,Cardiomegaly,No cardiomegaly is present.,Supported,train
+patient36597,study1,dataset/pilot_png/train/patient36597/study1/view1_frontal.png,Consolidation,Consolidation is present.,Unsupported,train
+patient36597,study1,dataset/pilot_png/train/patient36597/study1/view1_frontal.png,Consolidation,No consolidation is present.,Supported,train
+patient44311,study1,dataset/pilot_png/train/patient44311/study1/view1_frontal.png,Pleural Effusion,A pleural effusion is present.,Unsupported,train
+patient44311,study1,dataset/pilot_png/train/patient44311/study1/view1_frontal.png,Pleural Effusion,No pleural effusion is present.,Supported,train
+patient44311,study1,dataset/pilot_png/train/patient44311/study1/view1_frontal.png,Cardiomegaly,Cardiomegaly is present.,Unsupported,train
+patient44311,study1,dataset/pilot_png/train/patient44311/study1/view1_frontal.png,Cardiomegaly,No cardiomegaly is present.,Supported,train
+patient44311,study1,dataset/pilot_png/train/patient44311/study1/view1_frontal.png,Consolidation,Consolidation is present.,Unsupported,train
+patient44311,study1,dataset/pilot_png/train/patient44311/study1/view1_frontal.png,Consolidation,No consolidation is present.,Supported,train
+patient44707,study1,dataset/pilot_png/train/patient44707/study1/view1_frontal.png,Pleural Effusion,A pleural effusion is present.,Unsupported,train
+patient44707,study1,dataset/pilot_png/train/patient44707/study1/view1_frontal.png,Pleural Effusion,No pleural effusion is present.,Supported,train
+patient44707,study1,dataset/pilot_png/train/patient44707/study1/view1_frontal.png,Cardiomegaly,Cardiomegaly is present.,Unsupported,train
+patient44707,study1,dataset/pilot_png/train/patient44707/study1/view1_frontal.png,Cardiomegaly,No cardiomegaly is present.,Supported,train
+patient44707,study1,dataset/pilot_png/train/patient44707/study1/view1_frontal.png,Consolidation,Consolidation is present.,Unsupported,train
+patient44707,study1,dataset/pilot_png/train/patient44707/study1/view1_frontal.png,Consolidation,No consolidation is present.,Supported,train
+patient45257,study1,dataset/pilot_png/train/patient45257/study1/view1_frontal.png,Pleural Effusion,A pleural effusion is present.,Unsupported,test
+patient45257,study1,dataset/pilot_png/train/patient45257/study1/view1_frontal.png,Pleural Effusion,No pleural effusion is present.,Supported,test
+patient45257,study1,dataset/pilot_png/train/patient45257/study1/view1_frontal.png,Cardiomegaly,Cardiomegaly is present.,Unsupported,test
+patient45257,study1,dataset/pilot_png/train/patient45257/study1/view1_frontal.png,Cardiomegaly,No cardiomegaly is present.,Supported,test
+patient45257,study1,dataset/pilot_png/train/patient45257/study1/view1_frontal.png,Consolidation,Consolidation is present.,Unsupported,test
+patient45257,study1,dataset/pilot_png/train/patient45257/study1/view1_frontal.png,Consolidation,No consolidation is present.,Supported,test
+patient45337,study4,dataset/pilot_png/train/patient45337/study4/view1_frontal.png,Pleural Effusion,A pleural effusion is present.,Unsupported,train
+patient45337,study4,dataset/pilot_png/train/patient45337/study4/view1_frontal.png,Pleural Effusion,No pleural effusion is present.,Supported,train
+patient45337,study4,dataset/pilot_png/train/patient45337/study4/view1_frontal.png,Cardiomegaly,Cardiomegaly is present.,Unsupported,train
+patient45337,study4,dataset/pilot_png/train/patient45337/study4/view1_frontal.png,Cardiomegaly,No cardiomegaly is present.,Supported,train
+patient45337,study4,dataset/pilot_png/train/patient45337/study4/view1_frontal.png,Consolidation,Consolidation is present.,Unsupported,train
+patient45337,study4,dataset/pilot_png/train/patient45337/study4/view1_frontal.png,Consolidation,No consolidation is present.,Supported,train
+patient46965,study1,dataset/pilot_png/train/patient46965/study1/view1_frontal.png,Pleural Effusion,A pleural effusion is present.,Unsupported,validation
+patient46965,study1,dataset/pilot_png/train/patient46965/study1/view1_frontal.png,Pleural Effusion,No pleural effusion is present.,Supported,validation
+patient46965,study1,dataset/pilot_png/train/patient46965/study1/view1_frontal.png,Cardiomegaly,Cardiomegaly is present.,Unsupported,validation
+patient46965,study1,dataset/pilot_png/train/patient46965/study1/view1_frontal.png,Cardiomegaly,No cardiomegaly is present.,Supported,validation
+patient46965,study1,dataset/pilot_png/train/patient46965/study1/view1_frontal.png,Consolidation,Consolidation is present.,Unsupported,validation
+patient46965,study1,dataset/pilot_png/train/patient46965/study1/view1_frontal.png,Consolidation,No consolidation is present.,Supported,validation
+patient47722,study1,dataset/pilot_png/train/patient47722/study1/view1_frontal.png,Pleural Effusion,A pleural effusion is present.,Unsupported,train
+patient47722,study1,dataset/pilot_png/train/patient47722/study1/view1_frontal.png,Pleural Effusion,No pleural effusion is present.,Supported,train
+patient47722,study1,dataset/pilot_png/train/patient47722/study1/view1_frontal.png,Cardiomegaly,Cardiomegaly is present.,Unsupported,train
+patient47722,study1,dataset/pilot_png/train/patient47722/study1/view1_frontal.png,Cardiomegaly,No cardiomegaly is present.,Supported,train
+patient47722,study1,dataset/pilot_png/train/patient47722/study1/view1_frontal.png,Consolidation,Consolidation is present.,Unsupported,train
+patient47722,study1,dataset/pilot_png/train/patient47722/study1/view1_frontal.png,Consolidation,No consolidation is present.,Supported,train
+patient53260,study1,dataset/pilot_png/train/patient53260/study1/view1_frontal.png,Pleural Effusion,A pleural effusion is present.,Unsupported,train
+patient53260,study1,dataset/pilot_png/train/patient53260/study1/view1_frontal.png,Pleural Effusion,No pleural effusion is present.,Supported,train
+patient53260,study1,dataset/pilot_png/train/patient53260/study1/view1_frontal.png,Cardiomegaly,Cardiomegaly is present.,Unsupported,train
+patient53260,study1,dataset/pilot_png/train/patient53260/study1/view1_frontal.png,Cardiomegaly,No cardiomegaly is present.,Supported,train
+patient53260,study1,dataset/pilot_png/train/patient53260/study1/view1_frontal.png,Consolidation,Consolidation is present.,Unsupported,train
+patient53260,study1,dataset/pilot_png/train/patient53260/study1/view1_frontal.png,Consolidation,No consolidation is present.,Supported,train
+patient59130,study1,dataset/pilot_png/train/patient59130/study1/view1_frontal.png,Pleural Effusion,A pleural effusion is present.,Unsupported,train
+patient59130,study1,dataset/pilot_png/train/patient59130/study1/view1_frontal.png,Pleural Effusion,No pleural effusion is present.,Supported,train
+patient59130,study1,dataset/pilot_png/train/patient59130/study1/view1_frontal.png,Cardiomegaly,Cardiomegaly is present.,Unsupported,train
+patient59130,study1,dataset/pilot_png/train/patient59130/study1/view1_frontal.png,Cardiomegaly,No cardiomegaly is present.,Supported,train
+patient59130,study1,dataset/pilot_png/train/patient59130/study1/view1_frontal.png,Consolidation,Consolidation is present.,Unsupported,train
+patient59130,study1,dataset/pilot_png/train/patient59130/study1/view1_frontal.png,Consolidation,No consolidation is present.,Supported,train
+patient61663,study1,dataset/pilot_png/train/patient61663/study1/view1_frontal.png,Pleural Effusion,A pleural effusion is present.,Unsupported,train
+patient61663,study1,dataset/pilot_png/train/patient61663/study1/view1_frontal.png,Pleural Effusion,No pleural effusion is present.,Supported,train
+patient61663,study1,dataset/pilot_png/train/patient61663/study1/view1_frontal.png,Cardiomegaly,Cardiomegaly is present.,Unsupported,train
+patient61663,study1,dataset/pilot_png/train/patient61663/study1/view1_frontal.png,Cardiomegaly,No cardiomegaly is present.,Supported,train
+patient61663,study1,dataset/pilot_png/train/patient61663/study1/view1_frontal.png,Consolidation,Consolidation is present.,Unsupported,train
+patient61663,study1,dataset/pilot_png/train/patient61663/study1/view1_frontal.png,Consolidation,No consolidation is present.,Supported,train
+patient01532,study1,dataset/pilot_png/train/patient01532/study1/view1_frontal.png,Pleural Effusion,A pleural effusion is present.,Unsupported,train
+patient01532,study1,dataset/pilot_png/train/patient01532/study1/view1_frontal.png,Pleural Effusion,No pleural effusion is present.,Supported,train
+patient01532,study1,dataset/pilot_png/train/patient01532/study1/view1_frontal.png,Cardiomegaly,Cardiomegaly is present.,Unsupported,train
+patient01532,study1,dataset/pilot_png/train/patient01532/study1/view1_frontal.png,Cardiomegaly,No cardiomegaly is present.,Supported,train
+patient01532,study1,dataset/pilot_png/train/patient01532/study1/view1_frontal.png,Consolidation,Consolidation is present.,Supported,train
+patient01532,study1,dataset/pilot_png/train/patient01532/study1/view1_frontal.png,Consolidation,No consolidation is present.,Unsupported,train
+patient02210,study3,dataset/pilot_png/train/patient02210/study3/view1_frontal.png,Pleural Effusion,A pleural effusion is present.,Unsupported,test
+patient02210,study3,dataset/pilot_png/train/patient02210/study3/view1_frontal.png,Pleural Effusion,No pleural effusion is present.,Supported,test
+patient02210,study3,dataset/pilot_png/train/patient02210/study3/view1_frontal.png,Cardiomegaly,Cardiomegaly is present.,Unsupported,test
+patient02210,study3,dataset/pilot_png/train/patient02210/study3/view1_frontal.png,Cardiomegaly,No cardiomegaly is present.,Supported,test
+patient02210,study3,dataset/pilot_png/train/patient02210/study3/view1_frontal.png,Consolidation,Consolidation is present.,Supported,test
+patient02210,study3,dataset/pilot_png/train/patient02210/study3/view1_frontal.png,Consolidation,No consolidation is present.,Unsupported,test
+patient02840,study2,dataset/pilot_png/train/patient02840/study2/view1_frontal.png,Pleural Effusion,A pleural effusion is present.,Unsupported,validation
+patient02840,study2,dataset/pilot_png/train/patient02840/study2/view1_frontal.png,Pleural Effusion,No pleural effusion is present.,Supported,validation
+patient02840,study2,dataset/pilot_png/train/patient02840/study2/view1_frontal.png,Cardiomegaly,Cardiomegaly is present.,Unsupported,validation
+patient02840,study2,dataset/pilot_png/train/patient02840/study2/view1_frontal.png,Cardiomegaly,No cardiomegaly is present.,Supported,validation
+patient02840,study2,dataset/pilot_png/train/patient02840/study2/view1_frontal.png,Consolidation,Consolidation is present.,Supported,validation
+patient02840,study2,dataset/pilot_png/train/patient02840/study2/view1_frontal.png,Consolidation,No consolidation is present.,Unsupported,validation
+patient08269,study3,dataset/pilot_png/train/patient08269/study3/view1_frontal.png,Pleural Effusion,A pleural effusion is present.,Unsupported,train
+patient08269,study3,dataset/pilot_png/train/patient08269/study3/view1_frontal.png,Pleural Effusion,No pleural effusion is present.,Supported,train
+patient08269,study3,dataset/pilot_png/train/patient08269/study3/view1_frontal.png,Cardiomegaly,Cardiomegaly is present.,Unsupported,train
+patient08269,study3,dataset/pilot_png/train/patient08269/study3/view1_frontal.png,Cardiomegaly,No cardiomegaly is present.,Supported,train
+patient08269,study3,dataset/pilot_png/train/patient08269/study3/view1_frontal.png,Consolidation,Consolidation is present.,Supported,train
+patient08269,study3,dataset/pilot_png/train/patient08269/study3/view1_frontal.png,Consolidation,No consolidation is present.,Unsupported,train
+patient12642,study2,dataset/pilot_png/train/patient12642/study2/view1_frontal.png,Pleural Effusion,A pleural effusion is present.,Unsupported,train
+patient12642,study2,dataset/pilot_png/train/patient12642/study2/view1_frontal.png,Pleural Effusion,No pleural effusion is present.,Supported,train
+patient12642,study2,dataset/pilot_png/train/patient12642/study2/view1_frontal.png,Cardiomegaly,Cardiomegaly is present.,Unsupported,train
+patient12642,study2,dataset/pilot_png/train/patient12642/study2/view1_frontal.png,Cardiomegaly,No cardiomegaly is present.,Supported,train
+patient12642,study2,dataset/pilot_png/train/patient12642/study2/view1_frontal.png,Consolidation,Consolidation is present.,Supported,train
+patient12642,study2,dataset/pilot_png/train/patient12642/study2/view1_frontal.png,Consolidation,No consolidation is present.,Unsupported,train
+patient19948,study2,dataset/pilot_png/train/patient19948/study2/view1_frontal.png,Pleural Effusion,A pleural effusion is present.,Unsupported,train
+patient19948,study2,dataset/pilot_png/train/patient19948/study2/view1_frontal.png,Pleural Effusion,No pleural effusion is present.,Supported,train
+patient19948,study2,dataset/pilot_png/train/patient19948/study2/view1_frontal.png,Cardiomegaly,Cardiomegaly is present.,Unsupported,train
+patient19948,study2,dataset/pilot_png/train/patient19948/study2/view1_frontal.png,Cardiomegaly,No cardiomegaly is present.,Supported,train
+patient19948,study2,dataset/pilot_png/train/patient19948/study2/view1_frontal.png,Consolidation,Consolidation is present.,Supported,train
+patient19948,study2,dataset/pilot_png/train/patient19948/study2/view1_frontal.png,Consolidation,No consolidation is present.,Unsupported,train
+patient20794,study4,dataset/pilot_png/train/patient20794/study4/view1_frontal.png,Pleural Effusion,A pleural effusion is present.,Unsupported,train
+patient20794,study4,dataset/pilot_png/train/patient20794/study4/view1_frontal.png,Pleural Effusion,No pleural effusion is present.,Supported,train
+patient20794,study4,dataset/pilot_png/train/patient20794/study4/view1_frontal.png,Cardiomegaly,Cardiomegaly is present.,Unsupported,train
+patient20794,study4,dataset/pilot_png/train/patient20794/study4/view1_frontal.png,Cardiomegaly,No cardiomegaly is present.,Supported,train
+patient20794,study4,dataset/pilot_png/train/patient20794/study4/view1_frontal.png,Consolidation,Consolidation is present.,Supported,train
+patient20794,study4,dataset/pilot_png/train/patient20794/study4/view1_frontal.png,Consolidation,No consolidation is present.,Unsupported,train
+patient22111,study1,dataset/pilot_png/train/patient22111/study1/view1_frontal.png,Pleural Effusion,A pleural effusion is present.,Unsupported,test
+patient22111,study1,dataset/pilot_png/train/patient22111/study1/view1_frontal.png,Pleural Effusion,No pleural effusion is present.,Supported,test
+patient22111,study1,dataset/pilot_png/train/patient22111/study1/view1_frontal.png,Cardiomegaly,Cardiomegaly is present.,Unsupported,test
+patient22111,study1,dataset/pilot_png/train/patient22111/study1/view1_frontal.png,Cardiomegaly,No cardiomegaly is present.,Supported,test
+patient22111,study1,dataset/pilot_png/train/patient22111/study1/view1_frontal.png,Consolidation,Consolidation is present.,Supported,test
+patient22111,study1,dataset/pilot_png/train/patient22111/study1/view1_frontal.png,Consolidation,No consolidation is present.,Unsupported,test
+patient22596,study4,dataset/pilot_png/train/patient22596/study4/view1_frontal.png,Pleural Effusion,A pleural effusion is present.,Unsupported,validation
+patient22596,study4,dataset/pilot_png/train/patient22596/study4/view1_frontal.png,Pleural Effusion,No pleural effusion is present.,Supported,validation
+patient22596,study4,dataset/pilot_png/train/patient22596/study4/view1_frontal.png,Cardiomegaly,Cardiomegaly is present.,Unsupported,validation
+patient22596,study4,dataset/pilot_png/train/patient22596/study4/view1_frontal.png,Cardiomegaly,No cardiomegaly is present.,Supported,validation
+patient22596,study4,dataset/pilot_png/train/patient22596/study4/view1_frontal.png,Consolidation,Consolidation is present.,Supported,validation
+patient22596,study4,dataset/pilot_png/train/patient22596/study4/view1_frontal.png,Consolidation,No consolidation is present.,Unsupported,validation
+patient24358,study1,dataset/pilot_png/train/patient24358/study1/view1_frontal.png,Pleural Effusion,A pleural effusion is present.,Unsupported,train
+patient24358,study1,dataset/pilot_png/train/patient24358/study1/view1_frontal.png,Pleural Effusion,No pleural effusion is present.,Supported,train
+patient24358,study1,dataset/pilot_png/train/patient24358/study1/view1_frontal.png,Cardiomegaly,Cardiomegaly is present.,Unsupported,train
+patient24358,study1,dataset/pilot_png/train/patient24358/study1/view1_frontal.png,Cardiomegaly,No cardiomegaly is present.,Supported,train
+patient24358,study1,dataset/pilot_png/train/patient24358/study1/view1_frontal.png,Consolidation,Consolidation is present.,Supported,train
+patient24358,study1,dataset/pilot_png/train/patient24358/study1/view1_frontal.png,Consolidation,No consolidation is present.,Unsupported,train
+patient25110,study4,dataset/pilot_png/train/patient25110/study4/view1_frontal.png,Pleural Effusion,A pleural effusion is present.,Unsupported,test
+patient25110,study4,dataset/pilot_png/train/patient25110/study4/view1_frontal.png,Pleural Effusion,No pleural effusion is present.,Supported,test
+patient25110,study4,dataset/pilot_png/train/patient25110/study4/view1_frontal.png,Cardiomegaly,Cardiomegaly is present.,Unsupported,test
+patient25110,study4,dataset/pilot_png/train/patient25110/study4/view1_frontal.png,Cardiomegaly,No cardiomegaly is present.,Supported,test
+patient25110,study4,dataset/pilot_png/train/patient25110/study4/view1_frontal.png,Consolidation,Consolidation is present.,Supported,test
+patient25110,study4,dataset/pilot_png/train/patient25110/study4/view1_frontal.png,Consolidation,No consolidation is present.,Unsupported,test
+patient27237,study4,dataset/pilot_png/train/patient27237/study4/view1_frontal.png,Pleural Effusion,A pleural effusion is present.,Unsupported,train
+patient27237,study4,dataset/pilot_png/train/patient27237/study4/view1_frontal.png,Pleural Effusion,No pleural effusion is present.,Supported,train
+patient27237,study4,dataset/pilot_png/train/patient27237/study4/view1_frontal.png,Cardiomegaly,Cardiomegaly is present.,Unsupported,train
+patient27237,study4,dataset/pilot_png/train/patient27237/study4/view1_frontal.png,Cardiomegaly,No cardiomegaly is present.,Supported,train
+patient27237,study4,dataset/pilot_png/train/patient27237/study4/view1_frontal.png,Consolidation,Consolidation is present.,Supported,train
+patient27237,study4,dataset/pilot_png/train/patient27237/study4/view1_frontal.png,Consolidation,No consolidation is present.,Unsupported,train
+patient27237,study5,dataset/pilot_png/train/patient27237/study5/view1_frontal.png,Pleural Effusion,A pleural effusion is present.,Unsupported,train
+patient27237,study5,dataset/pilot_png/train/patient27237/study5/view1_frontal.png,Pleural Effusion,No pleural effusion is present.,Supported,train
+patient27237,study5,dataset/pilot_png/train/patient27237/study5/view1_frontal.png,Cardiomegaly,Cardiomegaly is present.,Unsupported,train
+patient27237,study5,dataset/pilot_png/train/patient27237/study5/view1_frontal.png,Cardiomegaly,No cardiomegaly is present.,Supported,train
+patient27237,study5,dataset/pilot_png/train/patient27237/study5/view1_frontal.png,Consolidation,Consolidation is present.,Supported,train
+patient27237,study5,dataset/pilot_png/train/patient27237/study5/view1_frontal.png,Consolidation,No consolidation is present.,Unsupported,train
+patient27930,study2,dataset/pilot_png/train/patient27930/study2/view1_frontal.png,Pleural Effusion,A pleural effusion is present.,Unsupported,train
+patient27930,study2,dataset/pilot_png/train/patient27930/study2/view1_frontal.png,Pleural Effusion,No pleural effusion is present.,Supported,train
+patient27930,study2,dataset/pilot_png/train/patient27930/study2/view1_frontal.png,Cardiomegaly,Cardiomegaly is present.,Unsupported,train
+patient27930,study2,dataset/pilot_png/train/patient27930/study2/view1_frontal.png,Cardiomegaly,No cardiomegaly is present.,Supported,train
+patient27930,study2,dataset/pilot_png/train/patient27930/study2/view1_frontal.png,Consolidation,Consolidation is present.,Supported,train
+patient27930,study2,dataset/pilot_png/train/patient27930/study2/view1_frontal.png,Consolidation,No consolidation is present.,Unsupported,train
+patient28082,study1,dataset/pilot_png/train/patient28082/study1/view1_frontal.png,Pleural Effusion,A pleural effusion is present.,Unsupported,train
+patient28082,study1,dataset/pilot_png/train/patient28082/study1/view1_frontal.png,Pleural Effusion,No pleural effusion is present.,Supported,train
+patient28082,study1,dataset/pilot_png/train/patient28082/study1/view1_frontal.png,Cardiomegaly,Cardiomegaly is present.,Unsupported,train
+patient28082,study1,dataset/pilot_png/train/patient28082/study1/view1_frontal.png,Cardiomegaly,No cardiomegaly is present.,Supported,train
+patient28082,study1,dataset/pilot_png/train/patient28082/study1/view1_frontal.png,Consolidation,Consolidation is present.,Supported,train
+patient28082,study1,dataset/pilot_png/train/patient28082/study1/view1_frontal.png,Consolidation,No consolidation is present.,Unsupported,train
+patient28644,study2,dataset/pilot_png/train/patient28644/study2/view1_frontal.png,Pleural Effusion,A pleural effusion is present.,Unsupported,validation
+patient28644,study2,dataset/pilot_png/train/patient28644/study2/view1_frontal.png,Pleural Effusion,No pleural effusion is present.,Supported,validation
+patient28644,study2,dataset/pilot_png/train/patient28644/study2/view1_frontal.png,Cardiomegaly,Cardiomegaly is present.,Unsupported,validation
+patient28644,study2,dataset/pilot_png/train/patient28644/study2/view1_frontal.png,Cardiomegaly,No cardiomegaly is present.,Supported,validation
+patient28644,study2,dataset/pilot_png/train/patient28644/study2/view1_frontal.png,Consolidation,Consolidation is present.,Supported,validation
+patient28644,study2,dataset/pilot_png/train/patient28644/study2/view1_frontal.png,Consolidation,No consolidation is present.,Unsupported,validation
+patient30786,study2,dataset/pilot_png/train/patient30786/study2/view1_frontal.png,Pleural Effusion,A pleural effusion is present.,Unsupported,validation
+patient30786,study2,dataset/pilot_png/train/patient30786/study2/view1_frontal.png,Pleural Effusion,No pleural effusion is present.,Supported,validation
+patient30786,study2,dataset/pilot_png/train/patient30786/study2/view1_frontal.png,Cardiomegaly,Cardiomegaly is present.,Unsupported,validation
+patient30786,study2,dataset/pilot_png/train/patient30786/study2/view1_frontal.png,Cardiomegaly,No cardiomegaly is present.,Supported,validation
+patient30786,study2,dataset/pilot_png/train/patient30786/study2/view1_frontal.png,Consolidation,Consolidation is present.,Supported,validation
+patient30786,study2,dataset/pilot_png/train/patient30786/study2/view1_frontal.png,Consolidation,No consolidation is present.,Unsupported,validation
+patient36285,study2,dataset/pilot_png/train/patient36285/study2/view1_frontal.png,Pleural Effusion,A pleural effusion is present.,Unsupported,train
+patient36285,study2,dataset/pilot_png/train/patient36285/study2/view1_frontal.png,Pleural Effusion,No pleural effusion is present.,Supported,train
+patient36285,study2,dataset/pilot_png/train/patient36285/study2/view1_frontal.png,Cardiomegaly,Cardiomegaly is present.,Unsupported,train
+patient36285,study2,dataset/pilot_png/train/patient36285/study2/view1_frontal.png,Cardiomegaly,No cardiomegaly is present.,Supported,train
+patient36285,study2,dataset/pilot_png/train/patient36285/study2/view1_frontal.png,Consolidation,Consolidation is present.,Supported,train
+patient36285,study2,dataset/pilot_png/train/patient36285/study2/view1_frontal.png,Consolidation,No consolidation is present.,Unsupported,train
+patient38531,study1,dataset/pilot_png/train/patient38531/study1/view1_frontal.png,Pleural Effusion,A pleural effusion is present.,Unsupported,validation
+patient38531,study1,dataset/pilot_png/train/patient38531/study1/view1_frontal.png,Pleural Effusion,No pleural effusion is present.,Supported,validation
+patient38531,study1,dataset/pilot_png/train/patient38531/study1/view1_frontal.png,Cardiomegaly,Cardiomegaly is present.,Unsupported,validation
+patient38531,study1,dataset/pilot_png/train/patient38531/study1/view1_frontal.png,Cardiomegaly,No cardiomegaly is present.,Supported,validation
+patient38531,study1,dataset/pilot_png/train/patient38531/study1/view1_frontal.png,Consolidation,Consolidation is present.,Supported,validation
+patient38531,study1,dataset/pilot_png/train/patient38531/study1/view1_frontal.png,Consolidation,No consolidation is present.,Unsupported,validation
+patient45942,study1,dataset/pilot_png/train/patient45942/study1/view1_frontal.png,Pleural Effusion,A pleural effusion is present.,Unsupported,validation
+patient45942,study1,dataset/pilot_png/train/patient45942/study1/view1_frontal.png,Pleural Effusion,No pleural effusion is present.,Supported,validation
+patient45942,study1,dataset/pilot_png/train/patient45942/study1/view1_frontal.png,Cardiomegaly,Cardiomegaly is present.,Unsupported,validation
+patient45942,study1,dataset/pilot_png/train/patient45942/study1/view1_frontal.png,Cardiomegaly,No cardiomegaly is present.,Supported,validation
+patient45942,study1,dataset/pilot_png/train/patient45942/study1/view1_frontal.png,Consolidation,Consolidation is present.,Supported,validation
+patient45942,study1,dataset/pilot_png/train/patient45942/study1/view1_frontal.png,Consolidation,No consolidation is present.,Unsupported,validation
+patient46921,study1,dataset/pilot_png/train/patient46921/study1/view1_frontal.png,Pleural Effusion,A pleural effusion is present.,Unsupported,validation
+patient46921,study1,dataset/pilot_png/train/patient46921/study1/view1_frontal.png,Pleural Effusion,No pleural effusion is present.,Supported,validation
+patient46921,study1,dataset/pilot_png/train/patient46921/study1/view1_frontal.png,Cardiomegaly,Cardiomegaly is present.,Unsupported,validation
+patient46921,study1,dataset/pilot_png/train/patient46921/study1/view1_frontal.png,Cardiomegaly,No cardiomegaly is present.,Supported,validation
+patient46921,study1,dataset/pilot_png/train/patient46921/study1/view1_frontal.png,Consolidation,Consolidation is present.,Supported,validation
+patient46921,study1,dataset/pilot_png/train/patient46921/study1/view1_frontal.png,Consolidation,No consolidation is present.,Unsupported,validation
+patient49187,study1,dataset/pilot_png/train/patient49187/study1/view1_frontal.png,Pleural Effusion,A pleural effusion is present.,Unsupported,validation
+patient49187,study1,dataset/pilot_png/train/patient49187/study1/view1_frontal.png,Pleural Effusion,No pleural effusion is present.,Supported,validation
+patient49187,study1,dataset/pilot_png/train/patient49187/study1/view1_frontal.png,Cardiomegaly,Cardiomegaly is present.,Unsupported,validation
+patient49187,study1,dataset/pilot_png/train/patient49187/study1/view1_frontal.png,Cardiomegaly,No cardiomegaly is present.,Supported,validation
+patient49187,study1,dataset/pilot_png/train/patient49187/study1/view1_frontal.png,Consolidation,Consolidation is present.,Supported,validation
+patient49187,study1,dataset/pilot_png/train/patient49187/study1/view1_frontal.png,Consolidation,No consolidation is present.,Unsupported,validation
+patient52069,study4,dataset/pilot_png/train/patient52069/study4/view1_frontal.png,Pleural Effusion,A pleural effusion is present.,Unsupported,train
+patient52069,study4,dataset/pilot_png/train/patient52069/study4/view1_frontal.png,Pleural Effusion,No pleural effusion is present.,Supported,train
+patient52069,study4,dataset/pilot_png/train/patient52069/study4/view1_frontal.png,Cardiomegaly,Cardiomegaly is present.,Unsupported,train
+patient52069,study4,dataset/pilot_png/train/patient52069/study4/view1_frontal.png,Cardiomegaly,No cardiomegaly is present.,Supported,train
+patient52069,study4,dataset/pilot_png/train/patient52069/study4/view1_frontal.png,Consolidation,Consolidation is present.,Supported,train
+patient52069,study4,dataset/pilot_png/train/patient52069/study4/view1_frontal.png,Consolidation,No consolidation is present.,Unsupported,train
+patient60090,study1,dataset/pilot_png/train/patient60090/study1/view1_frontal.png,Pleural Effusion,A pleural effusion is present.,Unsupported,train
+patient60090,study1,dataset/pilot_png/train/patient60090/study1/view1_frontal.png,Pleural Effusion,No pleural effusion is present.,Supported,train
+patient60090,study1,dataset/pilot_png/train/patient60090/study1/view1_frontal.png,Cardiomegaly,Cardiomegaly is present.,Unsupported,train
+patient60090,study1,dataset/pilot_png/train/patient60090/study1/view1_frontal.png,Cardiomegaly,No cardiomegaly is present.,Supported,train
+patient60090,study1,dataset/pilot_png/train/patient60090/study1/view1_frontal.png,Consolidation,Consolidation is present.,Supported,train
+patient60090,study1,dataset/pilot_png/train/patient60090/study1/view1_frontal.png,Consolidation,No consolidation is present.,Unsupported,train
+patient60258,study2,dataset/pilot_png/train/patient60258/study2/view1_frontal.png,Pleural Effusion,A pleural effusion is present.,Unsupported,train
+patient60258,study2,dataset/pilot_png/train/patient60258/study2/view1_frontal.png,Pleural Effusion,No pleural effusion is present.,Supported,train
+patient60258,study2,dataset/pilot_png/train/patient60258/study2/view1_frontal.png,Cardiomegaly,Cardiomegaly is present.,Unsupported,train
+patient60258,study2,dataset/pilot_png/train/patient60258/study2/view1_frontal.png,Cardiomegaly,No cardiomegaly is present.,Supported,train
+patient60258,study2,dataset/pilot_png/train/patient60258/study2/view1_frontal.png,Consolidation,Consolidation is present.,Supported,train
+patient60258,study2,dataset/pilot_png/train/patient60258/study2/view1_frontal.png,Consolidation,No consolidation is present.,Unsupported,train
+patient01720,study1,dataset/pilot_png/train/patient01720/study1/view1_frontal.png,Pleural Effusion,A pleural effusion is present.,Unsupported,train
+patient01720,study1,dataset/pilot_png/train/patient01720/study1/view1_frontal.png,Pleural Effusion,No pleural effusion is present.,Supported,train
+patient01720,study1,dataset/pilot_png/train/patient01720/study1/view1_frontal.png,Cardiomegaly,Cardiomegaly is present.,Supported,train
+patient01720,study1,dataset/pilot_png/train/patient01720/study1/view1_frontal.png,Cardiomegaly,No cardiomegaly is present.,Unsupported,train
+patient01720,study1,dataset/pilot_png/train/patient01720/study1/view1_frontal.png,Consolidation,Consolidation is present.,Unsupported,train
+patient01720,study1,dataset/pilot_png/train/patient01720/study1/view1_frontal.png,Consolidation,No consolidation is present.,Supported,train
+patient01756,study1,dataset/pilot_png/train/patient01756/study1/view1_frontal.png,Pleural Effusion,A pleural effusion is present.,Unsupported,test
+patient01756,study1,dataset/pilot_png/train/patient01756/study1/view1_frontal.png,Pleural Effusion,No pleural effusion is present.,Supported,test
+patient01756,study1,dataset/pilot_png/train/patient01756/study1/view1_frontal.png,Cardiomegaly,Cardiomegaly is present.,Supported,test
+patient01756,study1,dataset/pilot_png/train/patient01756/study1/view1_frontal.png,Cardiomegaly,No cardiomegaly is present.,Unsupported,test
+patient01756,study1,dataset/pilot_png/train/patient01756/study1/view1_frontal.png,Consolidation,Consolidation is present.,Unsupported,test
+patient01756,study1,dataset/pilot_png/train/patient01756/study1/view1_frontal.png,Consolidation,No consolidation is present.,Supported,test
+patient05191,study7,dataset/pilot_png/train/patient05191/study7/view1_frontal.png,Pleural Effusion,A pleural effusion is present.,Unsupported,train
+patient05191,study7,dataset/pilot_png/train/patient05191/study7/view1_frontal.png,Pleural Effusion,No pleural effusion is present.,Supported,train
+patient05191,study7,dataset/pilot_png/train/patient05191/study7/view1_frontal.png,Cardiomegaly,Cardiomegaly is present.,Supported,train
+patient05191,study7,dataset/pilot_png/train/patient05191/study7/view1_frontal.png,Cardiomegaly,No cardiomegaly is present.,Unsupported,train
+patient05191,study7,dataset/pilot_png/train/patient05191/study7/view1_frontal.png,Consolidation,Consolidation is present.,Unsupported,train
+patient05191,study7,dataset/pilot_png/train/patient05191/study7/view1_frontal.png,Consolidation,No consolidation is present.,Supported,train
+patient05369,study1,dataset/pilot_png/train/patient05369/study1/view1_frontal.png,Pleural Effusion,A pleural effusion is present.,Unsupported,test
+patient05369,study1,dataset/pilot_png/train/patient05369/study1/view1_frontal.png,Pleural Effusion,No pleural effusion is present.,Supported,test
+patient05369,study1,dataset/pilot_png/train/patient05369/study1/view1_frontal.png,Cardiomegaly,Cardiomegaly is present.,Supported,test
+patient05369,study1,dataset/pilot_png/train/patient05369/study1/view1_frontal.png,Cardiomegaly,No cardiomegaly is present.,Unsupported,test
+patient05369,study1,dataset/pilot_png/train/patient05369/study1/view1_frontal.png,Consolidation,Consolidation is present.,Unsupported,test
+patient05369,study1,dataset/pilot_png/train/patient05369/study1/view1_frontal.png,Consolidation,No consolidation is present.,Supported,test
+patient07754,study2,dataset/pilot_png/train/patient07754/study2/view1_frontal.png,Pleural Effusion,A pleural effusion is present.,Unsupported,validation
+patient07754,study2,dataset/pilot_png/train/patient07754/study2/view1_frontal.png,Pleural Effusion,No pleural effusion is present.,Supported,validation
+patient07754,study2,dataset/pilot_png/train/patient07754/study2/view1_frontal.png,Cardiomegaly,Cardiomegaly is present.,Supported,validation
+patient07754,study2,dataset/pilot_png/train/patient07754/study2/view1_frontal.png,Cardiomegaly,No cardiomegaly is present.,Unsupported,validation
+patient07754,study2,dataset/pilot_png/train/patient07754/study2/view1_frontal.png,Consolidation,Consolidation is present.,Unsupported,validation
+patient07754,study2,dataset/pilot_png/train/patient07754/study2/view1_frontal.png,Consolidation,No consolidation is present.,Supported,validation
+patient10696,study2,dataset/pilot_png/train/patient10696/study2/view1_frontal.png,Pleural Effusion,A pleural effusion is present.,Unsupported,train
+patient10696,study2,dataset/pilot_png/train/patient10696/study2/view1_frontal.png,Pleural Effusion,No pleural effusion is present.,Supported,train
+patient10696,study2,dataset/pilot_png/train/patient10696/study2/view1_frontal.png,Cardiomegaly,Cardiomegaly is present.,Supported,train
+patient10696,study2,dataset/pilot_png/train/patient10696/study2/view1_frontal.png,Cardiomegaly,No cardiomegaly is present.,Unsupported,train
+patient10696,study2,dataset/pilot_png/train/patient10696/study2/view1_frontal.png,Consolidation,Consolidation is present.,Unsupported,train
+patient10696,study2,dataset/pilot_png/train/patient10696/study2/view1_frontal.png,Consolidation,No consolidation is present.,Supported,train
+patient12167,study1,dataset/pilot_png/train/patient12167/study1/view1_frontal.png,Pleural Effusion,A pleural effusion is present.,Unsupported,train
+patient12167,study1,dataset/pilot_png/train/patient12167/study1/view1_frontal.png,Pleural Effusion,No pleural effusion is present.,Supported,train
+patient12167,study1,dataset/pilot_png/train/patient12167/study1/view1_frontal.png,Cardiomegaly,Cardiomegaly is present.,Supported,train
+patient12167,study1,dataset/pilot_png/train/patient12167/study1/view1_frontal.png,Cardiomegaly,No cardiomegaly is present.,Unsupported,train
+patient12167,study1,dataset/pilot_png/train/patient12167/study1/view1_frontal.png,Consolidation,Consolidation is present.,Unsupported,train
+patient12167,study1,dataset/pilot_png/train/patient12167/study1/view1_frontal.png,Consolidation,No consolidation is present.,Supported,train
+patient12723,study1,dataset/pilot_png/train/patient12723/study1/view1_frontal.png,Pleural Effusion,A pleural effusion is present.,Unsupported,train
+patient12723,study1,dataset/pilot_png/train/patient12723/study1/view1_frontal.png,Pleural Effusion,No pleural effusion is present.,Supported,train
+patient12723,study1,dataset/pilot_png/train/patient12723/study1/view1_frontal.png,Cardiomegaly,Cardiomegaly is present.,Supported,train
+patient12723,study1,dataset/pilot_png/train/patient12723/study1/view1_frontal.png,Cardiomegaly,No cardiomegaly is present.,Unsupported,train
+patient12723,study1,dataset/pilot_png/train/patient12723/study1/view1_frontal.png,Consolidation,Consolidation is present.,Unsupported,train
+patient12723,study1,dataset/pilot_png/train/patient12723/study1/view1_frontal.png,Consolidation,No consolidation is present.,Supported,train
+patient15270,study4,dataset/pilot_png/train/patient15270/study4/view1_frontal.png,Pleural Effusion,A pleural effusion is present.,Unsupported,train
+patient15270,study4,dataset/pilot_png/train/patient15270/study4/view1_frontal.png,Pleural Effusion,No pleural effusion is present.,Supported,train
+patient15270,study4,dataset/pilot_png/train/patient15270/study4/view1_frontal.png,Cardiomegaly,Cardiomegaly is present.,Supported,train
+patient15270,study4,dataset/pilot_png/train/patient15270/study4/view1_frontal.png,Cardiomegaly,No cardiomegaly is present.,Unsupported,train
+patient15270,study4,dataset/pilot_png/train/patient15270/study4/view1_frontal.png,Consolidation,Consolidation is present.,Unsupported,train
+patient15270,study4,dataset/pilot_png/train/patient15270/study4/view1_frontal.png,Consolidation,No consolidation is present.,Supported,train
+patient22688,study1,dataset/pilot_png/train/patient22688/study1/view1_frontal.png,Pleural Effusion,A pleural effusion is present.,Unsupported,train
+patient22688,study1,dataset/pilot_png/train/patient22688/study1/view1_frontal.png,Pleural Effusion,No pleural effusion is present.,Supported,train
+patient22688,study1,dataset/pilot_png/train/patient22688/study1/view1_frontal.png,Cardiomegaly,Cardiomegaly is present.,Supported,train
+patient22688,study1,dataset/pilot_png/train/patient22688/study1/view1_frontal.png,Cardiomegaly,No cardiomegaly is present.,Unsupported,train
+patient22688,study1,dataset/pilot_png/train/patient22688/study1/view1_frontal.png,Consolidation,Consolidation is present.,Unsupported,train
+patient22688,study1,dataset/pilot_png/train/patient22688/study1/view1_frontal.png,Consolidation,No consolidation is present.,Supported,train
+patient27351,study3,dataset/pilot_png/train/patient27351/study3/view1_frontal.png,Pleural Effusion,A pleural effusion is present.,Unsupported,train
+patient27351,study3,dataset/pilot_png/train/patient27351/study3/view1_frontal.png,Pleural Effusion,No pleural effusion is present.,Supported,train
+patient27351,study3,dataset/pilot_png/train/patient27351/study3/view1_frontal.png,Cardiomegaly,Cardiomegaly is present.,Supported,train
+patient27351,study3,dataset/pilot_png/train/patient27351/study3/view1_frontal.png,Cardiomegaly,No cardiomegaly is present.,Unsupported,train
+patient27351,study3,dataset/pilot_png/train/patient27351/study3/view1_frontal.png,Consolidation,Consolidation is present.,Unsupported,train
+patient27351,study3,dataset/pilot_png/train/patient27351/study3/view1_frontal.png,Consolidation,No consolidation is present.,Supported,train
+patient27368,study1,dataset/pilot_png/train/patient27368/study1/view1_frontal.png,Pleural Effusion,A pleural effusion is present.,Unsupported,validation
+patient27368,study1,dataset/pilot_png/train/patient27368/study1/view1_frontal.png,Pleural Effusion,No pleural effusion is present.,Supported,validation
+patient27368,study1,dataset/pilot_png/train/patient27368/study1/view1_frontal.png,Cardiomegaly,Cardiomegaly is present.,Supported,validation
+patient27368,study1,dataset/pilot_png/train/patient27368/study1/view1_frontal.png,Cardiomegaly,No cardiomegaly is present.,Unsupported,validation
+patient27368,study1,dataset/pilot_png/train/patient27368/study1/view1_frontal.png,Consolidation,Consolidation is present.,Unsupported,validation
+patient27368,study1,dataset/pilot_png/train/patient27368/study1/view1_frontal.png,Consolidation,No consolidation is present.,Supported,validation
+patient33597,study1,dataset/pilot_png/train/patient33597/study1/view1_frontal.png,Pleural Effusion,A pleural effusion is present.,Unsupported,test
+patient33597,study1,dataset/pilot_png/train/patient33597/study1/view1_frontal.png,Pleural Effusion,No pleural effusion is present.,Supported,test
+patient33597,study1,dataset/pilot_png/train/patient33597/study1/view1_frontal.png,Cardiomegaly,Cardiomegaly is present.,Supported,test
+patient33597,study1,dataset/pilot_png/train/patient33597/study1/view1_frontal.png,Cardiomegaly,No cardiomegaly is present.,Unsupported,test
+patient33597,study1,dataset/pilot_png/train/patient33597/study1/view1_frontal.png,Consolidation,Consolidation is present.,Unsupported,test
+patient33597,study1,dataset/pilot_png/train/patient33597/study1/view1_frontal.png,Consolidation,No consolidation is present.,Supported,test
+patient33626,study1,dataset/pilot_png/train/patient33626/study1/view1_frontal.png,Pleural Effusion,A pleural effusion is present.,Unsupported,test
+patient33626,study1,dataset/pilot_png/train/patient33626/study1/view1_frontal.png,Pleural Effusion,No pleural effusion is present.,Supported,test
+patient33626,study1,dataset/pilot_png/train/patient33626/study1/view1_frontal.png,Cardiomegaly,Cardiomegaly is present.,Supported,test
+patient33626,study1,dataset/pilot_png/train/patient33626/study1/view1_frontal.png,Cardiomegaly,No cardiomegaly is present.,Unsupported,test
+patient33626,study1,dataset/pilot_png/train/patient33626/study1/view1_frontal.png,Consolidation,Consolidation is present.,Unsupported,test
+patient33626,study1,dataset/pilot_png/train/patient33626/study1/view1_frontal.png,Consolidation,No consolidation is present.,Supported,test
+patient36946,study6,dataset/pilot_png/train/patient36946/study6/view1_frontal.png,Pleural Effusion,A pleural effusion is present.,Unsupported,test
+patient36946,study6,dataset/pilot_png/train/patient36946/study6/view1_frontal.png,Pleural Effusion,No pleural effusion is present.,Supported,test
+patient36946,study6,dataset/pilot_png/train/patient36946/study6/view1_frontal.png,Cardiomegaly,Cardiomegaly is present.,Supported,test
+patient36946,study6,dataset/pilot_png/train/patient36946/study6/view1_frontal.png,Cardiomegaly,No cardiomegaly is present.,Unsupported,test
+patient36946,study6,dataset/pilot_png/train/patient36946/study6/view1_frontal.png,Consolidation,Consolidation is present.,Unsupported,test
+patient36946,study6,dataset/pilot_png/train/patient36946/study6/view1_frontal.png,Consolidation,No consolidation is present.,Supported,test
+patient37717,study1,dataset/pilot_png/train/patient37717/study1/view1_frontal.png,Pleural Effusion,A pleural effusion is present.,Unsupported,train
+patient37717,study1,dataset/pilot_png/train/patient37717/study1/view1_frontal.png,Pleural Effusion,No pleural effusion is present.,Supported,train
+patient37717,study1,dataset/pilot_png/train/patient37717/study1/view1_frontal.png,Cardiomegaly,Cardiomegaly is present.,Supported,train
+patient37717,study1,dataset/pilot_png/train/patient37717/study1/view1_frontal.png,Cardiomegaly,No cardiomegaly is present.,Unsupported,train
+patient37717,study1,dataset/pilot_png/train/patient37717/study1/view1_frontal.png,Consolidation,Consolidation is present.,Unsupported,train
+patient37717,study1,dataset/pilot_png/train/patient37717/study1/view1_frontal.png,Consolidation,No consolidation is present.,Supported,train
+patient40402,study5,dataset/pilot_png/train/patient40402/study5/view1_frontal.png,Pleural Effusion,A pleural effusion is present.,Unsupported,train
+patient40402,study5,dataset/pilot_png/train/patient40402/study5/view1_frontal.png,Pleural Effusion,No pleural effusion is present.,Supported,train
+patient40402,study5,dataset/pilot_png/train/patient40402/study5/view1_frontal.png,Cardiomegaly,Cardiomegaly is present.,Supported,train
+patient40402,study5,dataset/pilot_png/train/patient40402/study5/view1_frontal.png,Cardiomegaly,No cardiomegaly is present.,Unsupported,train
+patient40402,study5,dataset/pilot_png/train/patient40402/study5/view1_frontal.png,Consolidation,Consolidation is present.,Unsupported,train
+patient40402,study5,dataset/pilot_png/train/patient40402/study5/view1_frontal.png,Consolidation,No consolidation is present.,Supported,train
+patient41990,study7,dataset/pilot_png/train/patient41990/study7/view1_frontal.png,Pleural Effusion,A pleural effusion is present.,Unsupported,train
+patient41990,study7,dataset/pilot_png/train/patient41990/study7/view1_frontal.png,Pleural Effusion,No pleural effusion is present.,Supported,train
+patient41990,study7,dataset/pilot_png/train/patient41990/study7/view1_frontal.png,Cardiomegaly,Cardiomegaly is present.,Supported,train
+patient41990,study7,dataset/pilot_png/train/patient41990/study7/view1_frontal.png,Cardiomegaly,No cardiomegaly is present.,Unsupported,train
+patient41990,study7,dataset/pilot_png/train/patient41990/study7/view1_frontal.png,Consolidation,Consolidation is present.,Unsupported,train
+patient41990,study7,dataset/pilot_png/train/patient41990/study7/view1_frontal.png,Consolidation,No consolidation is present.,Supported,train
+patient46647,study1,dataset/pilot_png/train/patient46647/study1/view1_frontal.png,Pleural Effusion,A pleural effusion is present.,Unsupported,train
+patient46647,study1,dataset/pilot_png/train/patient46647/study1/view1_frontal.png,Pleural Effusion,No pleural effusion is present.,Supported,train
+patient46647,study1,dataset/pilot_png/train/patient46647/study1/view1_frontal.png,Cardiomegaly,Cardiomegaly is present.,Supported,train
+patient46647,study1,dataset/pilot_png/train/patient46647/study1/view1_frontal.png,Cardiomegaly,No cardiomegaly is present.,Unsupported,train
+patient46647,study1,dataset/pilot_png/train/patient46647/study1/view1_frontal.png,Consolidation,Consolidation is present.,Unsupported,train
+patient46647,study1,dataset/pilot_png/train/patient46647/study1/view1_frontal.png,Consolidation,No consolidation is present.,Supported,train
+patient49476,study1,dataset/pilot_png/train/patient49476/study1/view1_frontal.png,Pleural Effusion,A pleural effusion is present.,Unsupported,validation
+patient49476,study1,dataset/pilot_png/train/patient49476/study1/view1_frontal.png,Pleural Effusion,No pleural effusion is present.,Supported,validation
+patient49476,study1,dataset/pilot_png/train/patient49476/study1/view1_frontal.png,Cardiomegaly,Cardiomegaly is present.,Supported,validation
+patient49476,study1,dataset/pilot_png/train/patient49476/study1/view1_frontal.png,Cardiomegaly,No cardiomegaly is present.,Unsupported,validation
+patient49476,study1,dataset/pilot_png/train/patient49476/study1/view1_frontal.png,Consolidation,Consolidation is present.,Unsupported,validation
+patient49476,study1,dataset/pilot_png/train/patient49476/study1/view1_frontal.png,Consolidation,No consolidation is present.,Supported,validation
+patient51135,study1,dataset/pilot_png/train/patient51135/study1/view1_frontal.png,Pleural Effusion,A pleural effusion is present.,Unsupported,train
+patient51135,study1,dataset/pilot_png/train/patient51135/study1/view1_frontal.png,Pleural Effusion,No pleural effusion is present.,Supported,train
+patient51135,study1,dataset/pilot_png/train/patient51135/study1/view1_frontal.png,Cardiomegaly,Cardiomegaly is present.,Supported,train
+patient51135,study1,dataset/pilot_png/train/patient51135/study1/view1_frontal.png,Cardiomegaly,No cardiomegaly is present.,Unsupported,train
+patient51135,study1,dataset/pilot_png/train/patient51135/study1/view1_frontal.png,Consolidation,Consolidation is present.,Unsupported,train
+patient51135,study1,dataset/pilot_png/train/patient51135/study1/view1_frontal.png,Consolidation,No consolidation is present.,Supported,train
+patient57728,study1,dataset/pilot_png/train/patient57728/study1/view1_frontal.png,Pleural Effusion,A pleural effusion is present.,Unsupported,train
+patient57728,study1,dataset/pilot_png/train/patient57728/study1/view1_frontal.png,Pleural Effusion,No pleural effusion is present.,Supported,train
+patient57728,study1,dataset/pilot_png/train/patient57728/study1/view1_frontal.png,Cardiomegaly,Cardiomegaly is present.,Supported,train
+patient57728,study1,dataset/pilot_png/train/patient57728/study1/view1_frontal.png,Cardiomegaly,No cardiomegaly is present.,Unsupported,train
+patient57728,study1,dataset/pilot_png/train/patient57728/study1/view1_frontal.png,Consolidation,Consolidation is present.,Unsupported,train
+patient57728,study1,dataset/pilot_png/train/patient57728/study1/view1_frontal.png,Consolidation,No consolidation is present.,Supported,train
+patient58008,study2,dataset/pilot_png/train/patient58008/study2/view1_frontal.png,Pleural Effusion,A pleural effusion is present.,Unsupported,train
+patient58008,study2,dataset/pilot_png/train/patient58008/study2/view1_frontal.png,Pleural Effusion,No pleural effusion is present.,Supported,train
+patient58008,study2,dataset/pilot_png/train/patient58008/study2/view1_frontal.png,Cardiomegaly,Cardiomegaly is present.,Supported,train
+patient58008,study2,dataset/pilot_png/train/patient58008/study2/view1_frontal.png,Cardiomegaly,No cardiomegaly is present.,Unsupported,train
+patient58008,study2,dataset/pilot_png/train/patient58008/study2/view1_frontal.png,Consolidation,Consolidation is present.,Unsupported,train
+patient58008,study2,dataset/pilot_png/train/patient58008/study2/view1_frontal.png,Consolidation,No consolidation is present.,Supported,train
+patient60380,study1,dataset/pilot_png/train/patient60380/study1/view1_frontal.png,Pleural Effusion,A pleural effusion is present.,Unsupported,train
+patient60380,study1,dataset/pilot_png/train/patient60380/study1/view1_frontal.png,Pleural Effusion,No pleural effusion is present.,Supported,train
+patient60380,study1,dataset/pilot_png/train/patient60380/study1/view1_frontal.png,Cardiomegaly,Cardiomegaly is present.,Supported,train
+patient60380,study1,dataset/pilot_png/train/patient60380/study1/view1_frontal.png,Cardiomegaly,No cardiomegaly is present.,Unsupported,train
+patient60380,study1,dataset/pilot_png/train/patient60380/study1/view1_frontal.png,Consolidation,Consolidation is present.,Unsupported,train
+patient60380,study1,dataset/pilot_png/train/patient60380/study1/view1_frontal.png,Consolidation,No consolidation is present.,Supported,train
+patient63805,study1,dataset/pilot_png/train/patient63805/study1/view1_frontal.png,Pleural Effusion,A pleural effusion is present.,Unsupported,train
+patient63805,study1,dataset/pilot_png/train/patient63805/study1/view1_frontal.png,Pleural Effusion,No pleural effusion is present.,Supported,train
+patient63805,study1,dataset/pilot_png/train/patient63805/study1/view1_frontal.png,Cardiomegaly,Cardiomegaly is present.,Supported,train
+patient63805,study1,dataset/pilot_png/train/patient63805/study1/view1_frontal.png,Cardiomegaly,No cardiomegaly is present.,Unsupported,train
+patient63805,study1,dataset/pilot_png/train/patient63805/study1/view1_frontal.png,Consolidation,Consolidation is present.,Unsupported,train
+patient63805,study1,dataset/pilot_png/train/patient63805/study1/view1_frontal.png,Consolidation,No consolidation is present.,Supported,train
+patient00210,study13,dataset/pilot_png/train/patient00210/study13/view1_frontal.png,Pleural Effusion,A pleural effusion is present.,Unsupported,test
+patient00210,study13,dataset/pilot_png/train/patient00210/study13/view1_frontal.png,Pleural Effusion,No pleural effusion is present.,Supported,test
+patient00210,study13,dataset/pilot_png/train/patient00210/study13/view1_frontal.png,Cardiomegaly,Cardiomegaly is present.,Supported,test
+patient00210,study13,dataset/pilot_png/train/patient00210/study13/view1_frontal.png,Cardiomegaly,No cardiomegaly is present.,Unsupported,test
+patient00210,study13,dataset/pilot_png/train/patient00210/study13/view1_frontal.png,Consolidation,Consolidation is present.,Supported,test
+patient00210,study13,dataset/pilot_png/train/patient00210/study13/view1_frontal.png,Consolidation,No consolidation is present.,Unsupported,test
+patient04093,study2,dataset/pilot_png/train/patient04093/study2/view1_frontal.png,Pleural Effusion,A pleural effusion is present.,Unsupported,validation
+patient04093,study2,dataset/pilot_png/train/patient04093/study2/view1_frontal.png,Pleural Effusion,No pleural effusion is present.,Supported,validation
+patient04093,study2,dataset/pilot_png/train/patient04093/study2/view1_frontal.png,Cardiomegaly,Cardiomegaly is present.,Supported,validation
+patient04093,study2,dataset/pilot_png/train/patient04093/study2/view1_frontal.png,Cardiomegaly,No cardiomegaly is present.,Unsupported,validation
+patient04093,study2,dataset/pilot_png/train/patient04093/study2/view1_frontal.png,Consolidation,Consolidation is present.,Supported,validation
+patient04093,study2,dataset/pilot_png/train/patient04093/study2/view1_frontal.png,Consolidation,No consolidation is present.,Unsupported,validation
+patient06291,study2,dataset/pilot_png/train/patient06291/study2/view1_frontal.png,Pleural Effusion,A pleural effusion is present.,Unsupported,train
+patient06291,study2,dataset/pilot_png/train/patient06291/study2/view1_frontal.png,Pleural Effusion,No pleural effusion is present.,Supported,train
+patient06291,study2,dataset/pilot_png/train/patient06291/study2/view1_frontal.png,Cardiomegaly,Cardiomegaly is present.,Supported,train
+patient06291,study2,dataset/pilot_png/train/patient06291/study2/view1_frontal.png,Cardiomegaly,No cardiomegaly is present.,Unsupported,train
+patient06291,study2,dataset/pilot_png/train/patient06291/study2/view1_frontal.png,Consolidation,Consolidation is present.,Supported,train
+patient06291,study2,dataset/pilot_png/train/patient06291/study2/view1_frontal.png,Consolidation,No consolidation is present.,Unsupported,train
+patient07755,study1,dataset/pilot_png/train/patient07755/study1/view1_frontal.png,Pleural Effusion,A pleural effusion is present.,Unsupported,train
+patient07755,study1,dataset/pilot_png/train/patient07755/study1/view1_frontal.png,Pleural Effusion,No pleural effusion is present.,Supported,train
+patient07755,study1,dataset/pilot_png/train/patient07755/study1/view1_frontal.png,Cardiomegaly,Cardiomegaly is present.,Supported,train
+patient07755,study1,dataset/pilot_png/train/patient07755/study1/view1_frontal.png,Cardiomegaly,No cardiomegaly is present.,Unsupported,train
+patient07755,study1,dataset/pilot_png/train/patient07755/study1/view1_frontal.png,Consolidation,Consolidation is present.,Supported,train
+patient07755,study1,dataset/pilot_png/train/patient07755/study1/view1_frontal.png,Consolidation,No consolidation is present.,Unsupported,train
+patient14221,study1,dataset/pilot_png/train/patient14221/study1/view1_frontal.png,Pleural Effusion,A pleural effusion is present.,Unsupported,test
+patient14221,study1,dataset/pilot_png/train/patient14221/study1/view1_frontal.png,Pleural Effusion,No pleural effusion is present.,Supported,test
+patient14221,study1,dataset/pilot_png/train/patient14221/study1/view1_frontal.png,Cardiomegaly,Cardiomegaly is present.,Supported,test
+patient14221,study1,dataset/pilot_png/train/patient14221/study1/view1_frontal.png,Cardiomegaly,No cardiomegaly is present.,Unsupported,test
+patient14221,study1,dataset/pilot_png/train/patient14221/study1/view1_frontal.png,Consolidation,Consolidation is present.,Supported,test
+patient14221,study1,dataset/pilot_png/train/patient14221/study1/view1_frontal.png,Consolidation,No consolidation is present.,Unsupported,test
+patient14424,study1,dataset/pilot_png/train/patient14424/study1/view1_frontal.png,Pleural Effusion,A pleural effusion is present.,Unsupported,train
+patient14424,study1,dataset/pilot_png/train/patient14424/study1/view1_frontal.png,Pleural Effusion,No pleural effusion is present.,Supported,train
+patient14424,study1,dataset/pilot_png/train/patient14424/study1/view1_frontal.png,Cardiomegaly,Cardiomegaly is present.,Supported,train
+patient14424,study1,dataset/pilot_png/train/patient14424/study1/view1_frontal.png,Cardiomegaly,No cardiomegaly is present.,Unsupported,train
+patient14424,study1,dataset/pilot_png/train/patient14424/study1/view1_frontal.png,Consolidation,Consolidation is present.,Supported,train
+patient14424,study1,dataset/pilot_png/train/patient14424/study1/view1_frontal.png,Consolidation,No consolidation is present.,Unsupported,train
+patient15614,study10,dataset/pilot_png/train/patient15614/study10/view1_frontal.png,Pleural Effusion,A pleural effusion is present.,Unsupported,train
+patient15614,study10,dataset/pilot_png/train/patient15614/study10/view1_frontal.png,Pleural Effusion,No pleural effusion is present.,Supported,train
+patient15614,study10,dataset/pilot_png/train/patient15614/study10/view1_frontal.png,Cardiomegaly,Cardiomegaly is present.,Supported,train
+patient15614,study10,dataset/pilot_png/train/patient15614/study10/view1_frontal.png,Cardiomegaly,No cardiomegaly is present.,Unsupported,train
+patient15614,study10,dataset/pilot_png/train/patient15614/study10/view1_frontal.png,Consolidation,Consolidation is present.,Supported,train
+patient15614,study10,dataset/pilot_png/train/patient15614/study10/view1_frontal.png,Consolidation,No consolidation is present.,Unsupported,train
+patient15614,study9,dataset/pilot_png/train/patient15614/study9/view1_frontal.png,Pleural Effusion,A pleural effusion is present.,Unsupported,train
+patient15614,study9,dataset/pilot_png/train/patient15614/study9/view1_frontal.png,Pleural Effusion,No pleural effusion is present.,Supported,train
+patient15614,study9,dataset/pilot_png/train/patient15614/study9/view1_frontal.png,Cardiomegaly,Cardiomegaly is present.,Supported,train
+patient15614,study9,dataset/pilot_png/train/patient15614/study9/view1_frontal.png,Cardiomegaly,No cardiomegaly is present.,Unsupported,train
+patient15614,study9,dataset/pilot_png/train/patient15614/study9/view1_frontal.png,Consolidation,Consolidation is present.,Supported,train
+patient15614,study9,dataset/pilot_png/train/patient15614/study9/view1_frontal.png,Consolidation,No consolidation is present.,Unsupported,train
+patient16528,study2,dataset/pilot_png/train/patient16528/study2/view1_frontal.png,Pleural Effusion,A pleural effusion is present.,Unsupported,train
+patient16528,study2,dataset/pilot_png/train/patient16528/study2/view1_frontal.png,Pleural Effusion,No pleural effusion is present.,Supported,train
+patient16528,study2,dataset/pilot_png/train/patient16528/study2/view1_frontal.png,Cardiomegaly,Cardiomegaly is present.,Supported,train
+patient16528,study2,dataset/pilot_png/train/patient16528/study2/view1_frontal.png,Cardiomegaly,No cardiomegaly is present.,Unsupported,train
+patient16528,study2,dataset/pilot_png/train/patient16528/study2/view1_frontal.png,Consolidation,Consolidation is present.,Supported,train
+patient16528,study2,dataset/pilot_png/train/patient16528/study2/view1_frontal.png,Consolidation,No consolidation is present.,Unsupported,train
+patient19400,study1,dataset/pilot_png/train/patient19400/study1/view1_frontal.png,Pleural Effusion,A pleural effusion is present.,Unsupported,train
+patient19400,study1,dataset/pilot_png/train/patient19400/study1/view1_frontal.png,Pleural Effusion,No pleural effusion is present.,Supported,train
+patient19400,study1,dataset/pilot_png/train/patient19400/study1/view1_frontal.png,Cardiomegaly,Cardiomegaly is present.,Supported,train
+patient19400,study1,dataset/pilot_png/train/patient19400/study1/view1_frontal.png,Cardiomegaly,No cardiomegaly is present.,Unsupported,train
+patient19400,study1,dataset/pilot_png/train/patient19400/study1/view1_frontal.png,Consolidation,Consolidation is present.,Supported,train
+patient19400,study1,dataset/pilot_png/train/patient19400/study1/view1_frontal.png,Consolidation,No consolidation is present.,Unsupported,train
+patient24585,study1,dataset/pilot_png/train/patient24585/study1/view1_frontal.png,Pleural Effusion,A pleural effusion is present.,Unsupported,train
+patient24585,study1,dataset/pilot_png/train/patient24585/study1/view1_frontal.png,Pleural Effusion,No pleural effusion is present.,Supported,train
+patient24585,study1,dataset/pilot_png/train/patient24585/study1/view1_frontal.png,Cardiomegaly,Cardiomegaly is present.,Supported,train
+patient24585,study1,dataset/pilot_png/train/patient24585/study1/view1_frontal.png,Cardiomegaly,No cardiomegaly is present.,Unsupported,train
+patient24585,study1,dataset/pilot_png/train/patient24585/study1/view1_frontal.png,Consolidation,Consolidation is present.,Supported,train
+patient24585,study1,dataset/pilot_png/train/patient24585/study1/view1_frontal.png,Consolidation,No consolidation is present.,Unsupported,train
+patient29887,study3,dataset/pilot_png/train/patient29887/study3/view1_frontal.png,Pleural Effusion,A pleural effusion is present.,Unsupported,train
+patient29887,study3,dataset/pilot_png/train/patient29887/study3/view1_frontal.png,Pleural Effusion,No pleural effusion is present.,Supported,train
+patient29887,study3,dataset/pilot_png/train/patient29887/study3/view1_frontal.png,Cardiomegaly,Cardiomegaly is present.,Supported,train
+patient29887,study3,dataset/pilot_png/train/patient29887/study3/view1_frontal.png,Cardiomegaly,No cardiomegaly is present.,Unsupported,train
+patient29887,study3,dataset/pilot_png/train/patient29887/study3/view1_frontal.png,Consolidation,Consolidation is present.,Supported,train
+patient29887,study3,dataset/pilot_png/train/patient29887/study3/view1_frontal.png,Consolidation,No consolidation is present.,Unsupported,train
+patient30813,study1,dataset/pilot_png/train/patient30813/study1/view1_frontal.png,Pleural Effusion,A pleural effusion is present.,Unsupported,train
+patient30813,study1,dataset/pilot_png/train/patient30813/study1/view1_frontal.png,Pleural Effusion,No pleural effusion is present.,Supported,train
+patient30813,study1,dataset/pilot_png/train/patient30813/study1/view1_frontal.png,Cardiomegaly,Cardiomegaly is present.,Supported,train
+patient30813,study1,dataset/pilot_png/train/patient30813/study1/view1_frontal.png,Cardiomegaly,No cardiomegaly is present.,Unsupported,train
+patient30813,study1,dataset/pilot_png/train/patient30813/study1/view1_frontal.png,Consolidation,Consolidation is present.,Supported,train
+patient30813,study1,dataset/pilot_png/train/patient30813/study1/view1_frontal.png,Consolidation,No consolidation is present.,Unsupported,train
+patient34554,study1,dataset/pilot_png/train/patient34554/study1/view1_frontal.png,Pleural Effusion,A pleural effusion is present.,Unsupported,train
+patient34554,study1,dataset/pilot_png/train/patient34554/study1/view1_frontal.png,Pleural Effusion,No pleural effusion is present.,Supported,train
+patient34554,study1,dataset/pilot_png/train/patient34554/study1/view1_frontal.png,Cardiomegaly,Cardiomegaly is present.,Supported,train
+patient34554,study1,dataset/pilot_png/train/patient34554/study1/view1_frontal.png,Cardiomegaly,No cardiomegaly is present.,Unsupported,train
+patient34554,study1,dataset/pilot_png/train/patient34554/study1/view1_frontal.png,Consolidation,Consolidation is present.,Supported,train
+patient34554,study1,dataset/pilot_png/train/patient34554/study1/view1_frontal.png,Consolidation,No consolidation is present.,Unsupported,train
+patient36169,study3,dataset/pilot_png/train/patient36169/study3/view1_frontal.png,Pleural Effusion,A pleural effusion is present.,Unsupported,validation
+patient36169,study3,dataset/pilot_png/train/patient36169/study3/view1_frontal.png,Pleural Effusion,No pleural effusion is present.,Supported,validation
+patient36169,study3,dataset/pilot_png/train/patient36169/study3/view1_frontal.png,Cardiomegaly,Cardiomegaly is present.,Supported,validation
+patient36169,study3,dataset/pilot_png/train/patient36169/study3/view1_frontal.png,Cardiomegaly,No cardiomegaly is present.,Unsupported,validation
+patient36169,study3,dataset/pilot_png/train/patient36169/study3/view1_frontal.png,Consolidation,Consolidation is present.,Supported,validation
+patient36169,study3,dataset/pilot_png/train/patient36169/study3/view1_frontal.png,Consolidation,No consolidation is present.,Unsupported,validation
+patient40766,study2,dataset/pilot_png/train/patient40766/study2/view1_frontal.png,Pleural Effusion,A pleural effusion is present.,Unsupported,train
+patient40766,study2,dataset/pilot_png/train/patient40766/study2/view1_frontal.png,Pleural Effusion,No pleural effusion is present.,Supported,train
+patient40766,study2,dataset/pilot_png/train/patient40766/study2/view1_frontal.png,Cardiomegaly,Cardiomegaly is present.,Supported,train
+patient40766,study2,dataset/pilot_png/train/patient40766/study2/view1_frontal.png,Cardiomegaly,No cardiomegaly is present.,Unsupported,train
+patient40766,study2,dataset/pilot_png/train/patient40766/study2/view1_frontal.png,Consolidation,Consolidation is present.,Supported,train
+patient40766,study2,dataset/pilot_png/train/patient40766/study2/view1_frontal.png,Consolidation,No consolidation is present.,Unsupported,train
+patient46872,study2,dataset/pilot_png/train/patient46872/study2/view1_frontal.png,Pleural Effusion,A pleural effusion is present.,Unsupported,train
+patient46872,study2,dataset/pilot_png/train/patient46872/study2/view1_frontal.png,Pleural Effusion,No pleural effusion is present.,Supported,train
+patient46872,study2,dataset/pilot_png/train/patient46872/study2/view1_frontal.png,Cardiomegaly,Cardiomegaly is present.,Supported,train
+patient46872,study2,dataset/pilot_png/train/patient46872/study2/view1_frontal.png,Cardiomegaly,No cardiomegaly is present.,Unsupported,train
+patient46872,study2,dataset/pilot_png/train/patient46872/study2/view1_frontal.png,Consolidation,Consolidation is present.,Supported,train
+patient46872,study2,dataset/pilot_png/train/patient46872/study2/view1_frontal.png,Consolidation,No consolidation is present.,Unsupported,train
+patient59352,study1,dataset/pilot_png/train/patient59352/study1/view1_frontal.png,Pleural Effusion,A pleural effusion is present.,Unsupported,train
+patient59352,study1,dataset/pilot_png/train/patient59352/study1/view1_frontal.png,Pleural Effusion,No pleural effusion is present.,Supported,train
+patient59352,study1,dataset/pilot_png/train/patient59352/study1/view1_frontal.png,Cardiomegaly,Cardiomegaly is present.,Supported,train
+patient59352,study1,dataset/pilot_png/train/patient59352/study1/view1_frontal.png,Cardiomegaly,No cardiomegaly is present.,Unsupported,train
+patient59352,study1,dataset/pilot_png/train/patient59352/study1/view1_frontal.png,Consolidation,Consolidation is present.,Supported,train
+patient59352,study1,dataset/pilot_png/train/patient59352/study1/view1_frontal.png,Consolidation,No consolidation is present.,Unsupported,train
+patient61641,study2,dataset/pilot_png/train/patient61641/study2/view1_frontal.png,Pleural Effusion,A pleural effusion is present.,Unsupported,train
+patient61641,study2,dataset/pilot_png/train/patient61641/study2/view1_frontal.png,Pleural Effusion,No pleural effusion is present.,Supported,train
+patient61641,study2,dataset/pilot_png/train/patient61641/study2/view1_frontal.png,Cardiomegaly,Cardiomegaly is present.,Supported,train
+patient61641,study2,dataset/pilot_png/train/patient61641/study2/view1_frontal.png,Cardiomegaly,No cardiomegaly is present.,Unsupported,train
+patient61641,study2,dataset/pilot_png/train/patient61641/study2/view1_frontal.png,Consolidation,Consolidation is present.,Supported,train
+patient61641,study2,dataset/pilot_png/train/patient61641/study2/view1_frontal.png,Consolidation,No consolidation is present.,Unsupported,train
+patient05407,study2,dataset/pilot_png/train/patient05407/study2/view1_frontal.png,Pleural Effusion,A pleural effusion is present.,Supported,test
+patient05407,study2,dataset/pilot_png/train/patient05407/study2/view1_frontal.png,Pleural Effusion,No pleural effusion is present.,Unsupported,test
+patient05407,study2,dataset/pilot_png/train/patient05407/study2/view1_frontal.png,Cardiomegaly,Cardiomegaly is present.,Unsupported,test
+patient05407,study2,dataset/pilot_png/train/patient05407/study2/view1_frontal.png,Cardiomegaly,No cardiomegaly is present.,Supported,test
+patient05407,study2,dataset/pilot_png/train/patient05407/study2/view1_frontal.png,Consolidation,Consolidation is present.,Unsupported,test
+patient05407,study2,dataset/pilot_png/train/patient05407/study2/view1_frontal.png,Consolidation,No consolidation is present.,Supported,test
+patient07224,study1,dataset/pilot_png/train/patient07224/study1/view1_frontal.png,Pleural Effusion,A pleural effusion is present.,Supported,train
+patient07224,study1,dataset/pilot_png/train/patient07224/study1/view1_frontal.png,Pleural Effusion,No pleural effusion is present.,Unsupported,train
+patient07224,study1,dataset/pilot_png/train/patient07224/study1/view1_frontal.png,Cardiomegaly,Cardiomegaly is present.,Unsupported,train
+patient07224,study1,dataset/pilot_png/train/patient07224/study1/view1_frontal.png,Cardiomegaly,No cardiomegaly is present.,Supported,train
+patient07224,study1,dataset/pilot_png/train/patient07224/study1/view1_frontal.png,Consolidation,Consolidation is present.,Unsupported,train
+patient07224,study1,dataset/pilot_png/train/patient07224/study1/view1_frontal.png,Consolidation,No consolidation is present.,Supported,train
+patient09961,study13,dataset/pilot_png/train/patient09961/study13/view1_frontal.png,Pleural Effusion,A pleural effusion is present.,Supported,train
+patient09961,study13,dataset/pilot_png/train/patient09961/study13/view1_frontal.png,Pleural Effusion,No pleural effusion is present.,Unsupported,train
+patient09961,study13,dataset/pilot_png/train/patient09961/study13/view1_frontal.png,Cardiomegaly,Cardiomegaly is present.,Unsupported,train
+patient09961,study13,dataset/pilot_png/train/patient09961/study13/view1_frontal.png,Cardiomegaly,No cardiomegaly is present.,Supported,train
+patient09961,study13,dataset/pilot_png/train/patient09961/study13/view1_frontal.png,Consolidation,Consolidation is present.,Unsupported,train
+patient09961,study13,dataset/pilot_png/train/patient09961/study13/view1_frontal.png,Consolidation,No consolidation is present.,Supported,train
+patient10206,study4,dataset/pilot_png/train/patient10206/study4/view1_frontal.png,Pleural Effusion,A pleural effusion is present.,Supported,train
+patient10206,study4,dataset/pilot_png/train/patient10206/study4/view1_frontal.png,Pleural Effusion,No pleural effusion is present.,Unsupported,train
+patient10206,study4,dataset/pilot_png/train/patient10206/study4/view1_frontal.png,Cardiomegaly,Cardiomegaly is present.,Unsupported,train
+patient10206,study4,dataset/pilot_png/train/patient10206/study4/view1_frontal.png,Cardiomegaly,No cardiomegaly is present.,Supported,train
+patient10206,study4,dataset/pilot_png/train/patient10206/study4/view1_frontal.png,Consolidation,Consolidation is present.,Unsupported,train
+patient10206,study4,dataset/pilot_png/train/patient10206/study4/view1_frontal.png,Consolidation,No consolidation is present.,Supported,train
+patient12837,study1,dataset/pilot_png/train/patient12837/study1/view1_frontal.png,Pleural Effusion,A pleural effusion is present.,Supported,validation
+patient12837,study1,dataset/pilot_png/train/patient12837/study1/view1_frontal.png,Pleural Effusion,No pleural effusion is present.,Unsupported,validation
+patient12837,study1,dataset/pilot_png/train/patient12837/study1/view1_frontal.png,Cardiomegaly,Cardiomegaly is present.,Unsupported,validation
+patient12837,study1,dataset/pilot_png/train/patient12837/study1/view1_frontal.png,Cardiomegaly,No cardiomegaly is present.,Supported,validation
+patient12837,study1,dataset/pilot_png/train/patient12837/study1/view1_frontal.png,Consolidation,Consolidation is present.,Unsupported,validation
+patient12837,study1,dataset/pilot_png/train/patient12837/study1/view1_frontal.png,Consolidation,No consolidation is present.,Supported,validation
+patient16209,study19,dataset/pilot_png/train/patient16209/study19/view1_frontal.png,Pleural Effusion,A pleural effusion is present.,Supported,train
+patient16209,study19,dataset/pilot_png/train/patient16209/study19/view1_frontal.png,Pleural Effusion,No pleural effusion is present.,Unsupported,train
+patient16209,study19,dataset/pilot_png/train/patient16209/study19/view1_frontal.png,Cardiomegaly,Cardiomegaly is present.,Unsupported,train
+patient16209,study19,dataset/pilot_png/train/patient16209/study19/view1_frontal.png,Cardiomegaly,No cardiomegaly is present.,Supported,train
+patient16209,study19,dataset/pilot_png/train/patient16209/study19/view1_frontal.png,Consolidation,Consolidation is present.,Unsupported,train
+patient16209,study19,dataset/pilot_png/train/patient16209/study19/view1_frontal.png,Consolidation,No consolidation is present.,Supported,train
+patient17871,study10,dataset/pilot_png/train/patient17871/study10/view1_frontal.png,Pleural Effusion,A pleural effusion is present.,Supported,train
+patient17871,study10,dataset/pilot_png/train/patient17871/study10/view1_frontal.png,Pleural Effusion,No pleural effusion is present.,Unsupported,train
+patient17871,study10,dataset/pilot_png/train/patient17871/study10/view1_frontal.png,Cardiomegaly,Cardiomegaly is present.,Unsupported,train
+patient17871,study10,dataset/pilot_png/train/patient17871/study10/view1_frontal.png,Cardiomegaly,No cardiomegaly is present.,Supported,train
+patient17871,study10,dataset/pilot_png/train/patient17871/study10/view1_frontal.png,Consolidation,Consolidation is present.,Unsupported,train
+patient17871,study10,dataset/pilot_png/train/patient17871/study10/view1_frontal.png,Consolidation,No consolidation is present.,Supported,train
+patient24582,study1,dataset/pilot_png/train/patient24582/study1/view1_frontal.png,Pleural Effusion,A pleural effusion is present.,Supported,train
+patient24582,study1,dataset/pilot_png/train/patient24582/study1/view1_frontal.png,Pleural Effusion,No pleural effusion is present.,Unsupported,train
+patient24582,study1,dataset/pilot_png/train/patient24582/study1/view1_frontal.png,Cardiomegaly,Cardiomegaly is present.,Unsupported,train
+patient24582,study1,dataset/pilot_png/train/patient24582/study1/view1_frontal.png,Cardiomegaly,No cardiomegaly is present.,Supported,train
+patient24582,study1,dataset/pilot_png/train/patient24582/study1/view1_frontal.png,Consolidation,Consolidation is present.,Unsupported,train
+patient24582,study1,dataset/pilot_png/train/patient24582/study1/view1_frontal.png,Consolidation,No consolidation is present.,Supported,train
+patient24734,study1,dataset/pilot_png/train/patient24734/study1/view1_frontal.png,Pleural Effusion,A pleural effusion is present.,Supported,train
+patient24734,study1,dataset/pilot_png/train/patient24734/study1/view1_frontal.png,Pleural Effusion,No pleural effusion is present.,Unsupported,train
+patient24734,study1,dataset/pilot_png/train/patient24734/study1/view1_frontal.png,Cardiomegaly,Cardiomegaly is present.,Unsupported,train
+patient24734,study1,dataset/pilot_png/train/patient24734/study1/view1_frontal.png,Cardiomegaly,No cardiomegaly is present.,Supported,train
+patient24734,study1,dataset/pilot_png/train/patient24734/study1/view1_frontal.png,Consolidation,Consolidation is present.,Unsupported,train
+patient24734,study1,dataset/pilot_png/train/patient24734/study1/view1_frontal.png,Consolidation,No consolidation is present.,Supported,train
+patient27473,study8,dataset/pilot_png/train/patient27473/study8/view1_frontal.png,Pleural Effusion,A pleural effusion is present.,Supported,validation
+patient27473,study8,dataset/pilot_png/train/patient27473/study8/view1_frontal.png,Pleural Effusion,No pleural effusion is present.,Unsupported,validation
+patient27473,study8,dataset/pilot_png/train/patient27473/study8/view1_frontal.png,Cardiomegaly,Cardiomegaly is present.,Unsupported,validation
+patient27473,study8,dataset/pilot_png/train/patient27473/study8/view1_frontal.png,Cardiomegaly,No cardiomegaly is present.,Supported,validation
+patient27473,study8,dataset/pilot_png/train/patient27473/study8/view1_frontal.png,Consolidation,Consolidation is present.,Unsupported,validation
+patient27473,study8,dataset/pilot_png/train/patient27473/study8/view1_frontal.png,Consolidation,No consolidation is present.,Supported,validation
+patient27995,study2,dataset/pilot_png/train/patient27995/study2/view1_frontal.png,Pleural Effusion,A pleural effusion is present.,Supported,train
+patient27995,study2,dataset/pilot_png/train/patient27995/study2/view1_frontal.png,Pleural Effusion,No pleural effusion is present.,Unsupported,train
+patient27995,study2,dataset/pilot_png/train/patient27995/study2/view1_frontal.png,Cardiomegaly,Cardiomegaly is present.,Unsupported,train
+patient27995,study2,dataset/pilot_png/train/patient27995/study2/view1_frontal.png,Cardiomegaly,No cardiomegaly is present.,Supported,train
+patient27995,study2,dataset/pilot_png/train/patient27995/study2/view1_frontal.png,Consolidation,Consolidation is present.,Unsupported,train
+patient27995,study2,dataset/pilot_png/train/patient27995/study2/view1_frontal.png,Consolidation,No consolidation is present.,Supported,train
+patient29065,study20,dataset/pilot_png/train/patient29065/study20/view1_frontal.png,Pleural Effusion,A pleural effusion is present.,Supported,test
+patient29065,study20,dataset/pilot_png/train/patient29065/study20/view1_frontal.png,Pleural Effusion,No pleural effusion is present.,Unsupported,test
+patient29065,study20,dataset/pilot_png/train/patient29065/study20/view1_frontal.png,Cardiomegaly,Cardiomegaly is present.,Unsupported,test
+patient29065,study20,dataset/pilot_png/train/patient29065/study20/view1_frontal.png,Cardiomegaly,No cardiomegaly is present.,Supported,test
+patient29065,study20,dataset/pilot_png/train/patient29065/study20/view1_frontal.png,Consolidation,Consolidation is present.,Unsupported,test
+patient29065,study20,dataset/pilot_png/train/patient29065/study20/view1_frontal.png,Consolidation,No consolidation is present.,Supported,test
+patient29889,study4,dataset/pilot_png/train/patient29889/study4/view1_frontal.png,Pleural Effusion,A pleural effusion is present.,Supported,train
+patient29889,study4,dataset/pilot_png/train/patient29889/study4/view1_frontal.png,Pleural Effusion,No pleural effusion is present.,Unsupported,train
+patient29889,study4,dataset/pilot_png/train/patient29889/study4/view1_frontal.png,Cardiomegaly,Cardiomegaly is present.,Unsupported,train
+patient29889,study4,dataset/pilot_png/train/patient29889/study4/view1_frontal.png,Cardiomegaly,No cardiomegaly is present.,Supported,train
+patient29889,study4,dataset/pilot_png/train/patient29889/study4/view1_frontal.png,Consolidation,Consolidation is present.,Unsupported,train
+patient29889,study4,dataset/pilot_png/train/patient29889/study4/view1_frontal.png,Consolidation,No consolidation is present.,Supported,train
+patient30647,study1,dataset/pilot_png/train/patient30647/study1/view1_frontal.png,Pleural Effusion,A pleural effusion is present.,Supported,validation
+patient30647,study1,dataset/pilot_png/train/patient30647/study1/view1_frontal.png,Pleural Effusion,No pleural effusion is present.,Unsupported,validation
+patient30647,study1,dataset/pilot_png/train/patient30647/study1/view1_frontal.png,Cardiomegaly,Cardiomegaly is present.,Unsupported,validation
+patient30647,study1,dataset/pilot_png/train/patient30647/study1/view1_frontal.png,Cardiomegaly,No cardiomegaly is present.,Supported,validation
+patient30647,study1,dataset/pilot_png/train/patient30647/study1/view1_frontal.png,Consolidation,Consolidation is present.,Unsupported,validation
+patient30647,study1,dataset/pilot_png/train/patient30647/study1/view1_frontal.png,Consolidation,No consolidation is present.,Supported,validation
+patient35412,study14,dataset/pilot_png/train/patient35412/study14/view1_frontal.png,Pleural Effusion,A pleural effusion is present.,Supported,train
+patient35412,study14,dataset/pilot_png/train/patient35412/study14/view1_frontal.png,Pleural Effusion,No pleural effusion is present.,Unsupported,train
+patient35412,study14,dataset/pilot_png/train/patient35412/study14/view1_frontal.png,Cardiomegaly,Cardiomegaly is present.,Unsupported,train
+patient35412,study14,dataset/pilot_png/train/patient35412/study14/view1_frontal.png,Cardiomegaly,No cardiomegaly is present.,Supported,train
+patient35412,study14,dataset/pilot_png/train/patient35412/study14/view1_frontal.png,Consolidation,Consolidation is present.,Unsupported,train
+patient35412,study14,dataset/pilot_png/train/patient35412/study14/view1_frontal.png,Consolidation,No consolidation is present.,Supported,train
+patient42773,study3,dataset/pilot_png/train/patient42773/study3/view1_frontal.png,Pleural Effusion,A pleural effusion is present.,Supported,train
+patient42773,study3,dataset/pilot_png/train/patient42773/study3/view1_frontal.png,Pleural Effusion,No pleural effusion is present.,Unsupported,train
+patient42773,study3,dataset/pilot_png/train/patient42773/study3/view1_frontal.png,Cardiomegaly,Cardiomegaly is present.,Unsupported,train
+patient42773,study3,dataset/pilot_png/train/patient42773/study3/view1_frontal.png,Cardiomegaly,No cardiomegaly is present.,Supported,train
+patient42773,study3,dataset/pilot_png/train/patient42773/study3/view1_frontal.png,Consolidation,Consolidation is present.,Unsupported,train
+patient42773,study3,dataset/pilot_png/train/patient42773/study3/view1_frontal.png,Consolidation,No consolidation is present.,Supported,train
+patient46781,study4,dataset/pilot_png/train/patient46781/study4/view1_frontal.png,Pleural Effusion,A pleural effusion is present.,Supported,train
+patient46781,study4,dataset/pilot_png/train/patient46781/study4/view1_frontal.png,Pleural Effusion,No pleural effusion is present.,Unsupported,train
+patient46781,study4,dataset/pilot_png/train/patient46781/study4/view1_frontal.png,Cardiomegaly,Cardiomegaly is present.,Unsupported,train
+patient46781,study4,dataset/pilot_png/train/patient46781/study4/view1_frontal.png,Cardiomegaly,No cardiomegaly is present.,Supported,train
+patient46781,study4,dataset/pilot_png/train/patient46781/study4/view1_frontal.png,Consolidation,Consolidation is present.,Unsupported,train
+patient46781,study4,dataset/pilot_png/train/patient46781/study4/view1_frontal.png,Consolidation,No consolidation is present.,Supported,train
+patient48744,study4,dataset/pilot_png/train/patient48744/study4/view1_frontal.png,Pleural Effusion,A pleural effusion is present.,Supported,train
+patient48744,study4,dataset/pilot_png/train/patient48744/study4/view1_frontal.png,Pleural Effusion,No pleural effusion is present.,Unsupported,train
+patient48744,study4,dataset/pilot_png/train/patient48744/study4/view1_frontal.png,Cardiomegaly,Cardiomegaly is present.,Unsupported,train
+patient48744,study4,dataset/pilot_png/train/patient48744/study4/view1_frontal.png,Cardiomegaly,No cardiomegaly is present.,Supported,train
+patient48744,study4,dataset/pilot_png/train/patient48744/study4/view1_frontal.png,Consolidation,Consolidation is present.,Unsupported,train
+patient48744,study4,dataset/pilot_png/train/patient48744/study4/view1_frontal.png,Consolidation,No consolidation is present.,Supported,train
+patient56843,study1,dataset/pilot_png/train/patient56843/study1/view1_frontal.png,Pleural Effusion,A pleural effusion is present.,Supported,train
+patient56843,study1,dataset/pilot_png/train/patient56843/study1/view1_frontal.png,Pleural Effusion,No pleural effusion is present.,Unsupported,train
+patient56843,study1,dataset/pilot_png/train/patient56843/study1/view1_frontal.png,Cardiomegaly,Cardiomegaly is present.,Unsupported,train
+patient56843,study1,dataset/pilot_png/train/patient56843/study1/view1_frontal.png,Cardiomegaly,No cardiomegaly is present.,Supported,train
+patient56843,study1,dataset/pilot_png/train/patient56843/study1/view1_frontal.png,Consolidation,Consolidation is present.,Unsupported,train
+patient56843,study1,dataset/pilot_png/train/patient56843/study1/view1_frontal.png,Consolidation,No consolidation is present.,Supported,train
+patient01384,study1,dataset/pilot_png/train/patient01384/study1/view1_frontal.png,Pleural Effusion,A pleural effusion is present.,Supported,train
+patient01384,study1,dataset/pilot_png/train/patient01384/study1/view1_frontal.png,Pleural Effusion,No pleural effusion is present.,Unsupported,train
+patient01384,study1,dataset/pilot_png/train/patient01384/study1/view1_frontal.png,Cardiomegaly,Cardiomegaly is present.,Unsupported,train
+patient01384,study1,dataset/pilot_png/train/patient01384/study1/view1_frontal.png,Cardiomegaly,No cardiomegaly is present.,Supported,train
+patient01384,study1,dataset/pilot_png/train/patient01384/study1/view1_frontal.png,Consolidation,Consolidation is present.,Supported,train
+patient01384,study1,dataset/pilot_png/train/patient01384/study1/view1_frontal.png,Consolidation,No consolidation is present.,Unsupported,train
+patient02924,study2,dataset/pilot_png/train/patient02924/study2/view1_frontal.png,Pleural Effusion,A pleural effusion is present.,Supported,train
+patient02924,study2,dataset/pilot_png/train/patient02924/study2/view1_frontal.png,Pleural Effusion,No pleural effusion is present.,Unsupported,train
+patient02924,study2,dataset/pilot_png/train/patient02924/study2/view1_frontal.png,Cardiomegaly,Cardiomegaly is present.,Unsupported,train
+patient02924,study2,dataset/pilot_png/train/patient02924/study2/view1_frontal.png,Cardiomegaly,No cardiomegaly is present.,Supported,train
+patient02924,study2,dataset/pilot_png/train/patient02924/study2/view1_frontal.png,Consolidation,Consolidation is present.,Supported,train
+patient02924,study2,dataset/pilot_png/train/patient02924/study2/view1_frontal.png,Consolidation,No consolidation is present.,Unsupported,train
+patient05333,study1,dataset/pilot_png/train/patient05333/study1/view1_frontal.png,Pleural Effusion,A pleural effusion is present.,Supported,train
+patient05333,study1,dataset/pilot_png/train/patient05333/study1/view1_frontal.png,Pleural Effusion,No pleural effusion is present.,Unsupported,train
+patient05333,study1,dataset/pilot_png/train/patient05333/study1/view1_frontal.png,Cardiomegaly,Cardiomegaly is present.,Unsupported,train
+patient05333,study1,dataset/pilot_png/train/patient05333/study1/view1_frontal.png,Cardiomegaly,No cardiomegaly is present.,Supported,train
+patient05333,study1,dataset/pilot_png/train/patient05333/study1/view1_frontal.png,Consolidation,Consolidation is present.,Supported,train
+patient05333,study1,dataset/pilot_png/train/patient05333/study1/view1_frontal.png,Consolidation,No consolidation is present.,Unsupported,train
+patient05962,study1,dataset/pilot_png/train/patient05962/study1/view1_frontal.png,Pleural Effusion,A pleural effusion is present.,Supported,train
+patient05962,study1,dataset/pilot_png/train/patient05962/study1/view1_frontal.png,Pleural Effusion,No pleural effusion is present.,Unsupported,train
+patient05962,study1,dataset/pilot_png/train/patient05962/study1/view1_frontal.png,Cardiomegaly,Cardiomegaly is present.,Unsupported,train
+patient05962,study1,dataset/pilot_png/train/patient05962/study1/view1_frontal.png,Cardiomegaly,No cardiomegaly is present.,Supported,train
+patient05962,study1,dataset/pilot_png/train/patient05962/study1/view1_frontal.png,Consolidation,Consolidation is present.,Supported,train
+patient05962,study1,dataset/pilot_png/train/patient05962/study1/view1_frontal.png,Consolidation,No consolidation is present.,Unsupported,train
+patient09028,study8,dataset/pilot_png/train/patient09028/study8/view1_frontal.png,Pleural Effusion,A pleural effusion is present.,Supported,train
+patient09028,study8,dataset/pilot_png/train/patient09028/study8/view1_frontal.png,Pleural Effusion,No pleural effusion is present.,Unsupported,train
+patient09028,study8,dataset/pilot_png/train/patient09028/study8/view1_frontal.png,Cardiomegaly,Cardiomegaly is present.,Unsupported,train
+patient09028,study8,dataset/pilot_png/train/patient09028/study8/view1_frontal.png,Cardiomegaly,No cardiomegaly is present.,Supported,train
+patient09028,study8,dataset/pilot_png/train/patient09028/study8/view1_frontal.png,Consolidation,Consolidation is present.,Supported,train
+patient09028,study8,dataset/pilot_png/train/patient09028/study8/view1_frontal.png,Consolidation,No consolidation is present.,Unsupported,train
+patient10588,study1,dataset/pilot_png/train/patient10588/study1/view1_frontal.png,Pleural Effusion,A pleural effusion is present.,Supported,train
+patient10588,study1,dataset/pilot_png/train/patient10588/study1/view1_frontal.png,Pleural Effusion,No pleural effusion is present.,Unsupported,train
+patient10588,study1,dataset/pilot_png/train/patient10588/study1/view1_frontal.png,Cardiomegaly,Cardiomegaly is present.,Unsupported,train
+patient10588,study1,dataset/pilot_png/train/patient10588/study1/view1_frontal.png,Cardiomegaly,No cardiomegaly is present.,Supported,train
+patient10588,study1,dataset/pilot_png/train/patient10588/study1/view1_frontal.png,Consolidation,Consolidation is present.,Supported,train
+patient10588,study1,dataset/pilot_png/train/patient10588/study1/view1_frontal.png,Consolidation,No consolidation is present.,Unsupported,train
+patient13037,study5,dataset/pilot_png/train/patient13037/study5/view1_frontal.png,Pleural Effusion,A pleural effusion is present.,Supported,train
+patient13037,study5,dataset/pilot_png/train/patient13037/study5/view1_frontal.png,Pleural Effusion,No pleural effusion is present.,Unsupported,train
+patient13037,study5,dataset/pilot_png/train/patient13037/study5/view1_frontal.png,Cardiomegaly,Cardiomegaly is present.,Unsupported,train
+patient13037,study5,dataset/pilot_png/train/patient13037/study5/view1_frontal.png,Cardiomegaly,No cardiomegaly is present.,Supported,train
+patient13037,study5,dataset/pilot_png/train/patient13037/study5/view1_frontal.png,Consolidation,Consolidation is present.,Supported,train
+patient13037,study5,dataset/pilot_png/train/patient13037/study5/view1_frontal.png,Consolidation,No consolidation is present.,Unsupported,train
+patient13344,study1,dataset/pilot_png/train/patient13344/study1/view1_frontal.png,Pleural Effusion,A pleural effusion is present.,Supported,train
+patient13344,study1,dataset/pilot_png/train/patient13344/study1/view1_frontal.png,Pleural Effusion,No pleural effusion is present.,Unsupported,train
+patient13344,study1,dataset/pilot_png/train/patient13344/study1/view1_frontal.png,Cardiomegaly,Cardiomegaly is present.,Unsupported,train
+patient13344,study1,dataset/pilot_png/train/patient13344/study1/view1_frontal.png,Cardiomegaly,No cardiomegaly is present.,Supported,train
+patient13344,study1,dataset/pilot_png/train/patient13344/study1/view1_frontal.png,Consolidation,Consolidation is present.,Supported,train
+patient13344,study1,dataset/pilot_png/train/patient13344/study1/view1_frontal.png,Consolidation,No consolidation is present.,Unsupported,train
+patient14127,study1,dataset/pilot_png/train/patient14127/study1/view1_frontal.png,Pleural Effusion,A pleural effusion is present.,Supported,test
+patient14127,study1,dataset/pilot_png/train/patient14127/study1/view1_frontal.png,Pleural Effusion,No pleural effusion is present.,Unsupported,test
+patient14127,study1,dataset/pilot_png/train/patient14127/study1/view1_frontal.png,Cardiomegaly,Cardiomegaly is present.,Unsupported,test
+patient14127,study1,dataset/pilot_png/train/patient14127/study1/view1_frontal.png,Cardiomegaly,No cardiomegaly is present.,Supported,test
+patient14127,study1,dataset/pilot_png/train/patient14127/study1/view1_frontal.png,Consolidation,Consolidation is present.,Supported,test
+patient14127,study1,dataset/pilot_png/train/patient14127/study1/view1_frontal.png,Consolidation,No consolidation is present.,Unsupported,test
+patient17539,study1,dataset/pilot_png/train/patient17539/study1/view1_frontal.png,Pleural Effusion,A pleural effusion is present.,Supported,validation
+patient17539,study1,dataset/pilot_png/train/patient17539/study1/view1_frontal.png,Pleural Effusion,No pleural effusion is present.,Unsupported,validation
+patient17539,study1,dataset/pilot_png/train/patient17539/study1/view1_frontal.png,Cardiomegaly,Cardiomegaly is present.,Unsupported,validation
+patient17539,study1,dataset/pilot_png/train/patient17539/study1/view1_frontal.png,Cardiomegaly,No cardiomegaly is present.,Supported,validation
+patient17539,study1,dataset/pilot_png/train/patient17539/study1/view1_frontal.png,Consolidation,Consolidation is present.,Supported,validation
+patient17539,study1,dataset/pilot_png/train/patient17539/study1/view1_frontal.png,Consolidation,No consolidation is present.,Unsupported,validation
+patient21172,study34,dataset/pilot_png/train/patient21172/study34/view1_frontal.png,Pleural Effusion,A pleural effusion is present.,Supported,train
+patient21172,study34,dataset/pilot_png/train/patient21172/study34/view1_frontal.png,Pleural Effusion,No pleural effusion is present.,Unsupported,train
+patient21172,study34,dataset/pilot_png/train/patient21172/study34/view1_frontal.png,Cardiomegaly,Cardiomegaly is present.,Unsupported,train
+patient21172,study34,dataset/pilot_png/train/patient21172/study34/view1_frontal.png,Cardiomegaly,No cardiomegaly is present.,Supported,train
+patient21172,study34,dataset/pilot_png/train/patient21172/study34/view1_frontal.png,Consolidation,Consolidation is present.,Supported,train
+patient21172,study34,dataset/pilot_png/train/patient21172/study34/view1_frontal.png,Consolidation,No consolidation is present.,Unsupported,train
+patient22288,study9,dataset/pilot_png/train/patient22288/study9/view1_frontal.png,Pleural Effusion,A pleural effusion is present.,Supported,train
+patient22288,study9,dataset/pilot_png/train/patient22288/study9/view1_frontal.png,Pleural Effusion,No pleural effusion is present.,Unsupported,train
+patient22288,study9,dataset/pilot_png/train/patient22288/study9/view1_frontal.png,Cardiomegaly,Cardiomegaly is present.,Unsupported,train
+patient22288,study9,dataset/pilot_png/train/patient22288/study9/view1_frontal.png,Cardiomegaly,No cardiomegaly is present.,Supported,train
+patient22288,study9,dataset/pilot_png/train/patient22288/study9/view1_frontal.png,Consolidation,Consolidation is present.,Supported,train
+patient22288,study9,dataset/pilot_png/train/patient22288/study9/view1_frontal.png,Consolidation,No consolidation is present.,Unsupported,train
+patient22740,study1,dataset/pilot_png/train/patient22740/study1/view1_frontal.png,Pleural Effusion,A pleural effusion is present.,Supported,validation
+patient22740,study1,dataset/pilot_png/train/patient22740/study1/view1_frontal.png,Pleural Effusion,No pleural effusion is present.,Unsupported,validation
+patient22740,study1,dataset/pilot_png/train/patient22740/study1/view1_frontal.png,Cardiomegaly,Cardiomegaly is present.,Unsupported,validation
+patient22740,study1,dataset/pilot_png/train/patient22740/study1/view1_frontal.png,Cardiomegaly,No cardiomegaly is present.,Supported,validation
+patient22740,study1,dataset/pilot_png/train/patient22740/study1/view1_frontal.png,Consolidation,Consolidation is present.,Supported,validation
+patient22740,study1,dataset/pilot_png/train/patient22740/study1/view1_frontal.png,Consolidation,No consolidation is present.,Unsupported,validation
+patient23506,study6,dataset/pilot_png/train/patient23506/study6/view1_frontal.png,Pleural Effusion,A pleural effusion is present.,Supported,train
+patient23506,study6,dataset/pilot_png/train/patient23506/study6/view1_frontal.png,Pleural Effusion,No pleural effusion is present.,Unsupported,train
+patient23506,study6,dataset/pilot_png/train/patient23506/study6/view1_frontal.png,Cardiomegaly,Cardiomegaly is present.,Unsupported,train
+patient23506,study6,dataset/pilot_png/train/patient23506/study6/view1_frontal.png,Cardiomegaly,No cardiomegaly is present.,Supported,train
+patient23506,study6,dataset/pilot_png/train/patient23506/study6/view1_frontal.png,Consolidation,Consolidation is present.,Supported,train
+patient23506,study6,dataset/pilot_png/train/patient23506/study6/view1_frontal.png,Consolidation,No consolidation is present.,Unsupported,train
+patient26298,study6,dataset/pilot_png/train/patient26298/study6/view1_frontal.png,Pleural Effusion,A pleural effusion is present.,Supported,test
+patient26298,study6,dataset/pilot_png/train/patient26298/study6/view1_frontal.png,Pleural Effusion,No pleural effusion is present.,Unsupported,test
+patient26298,study6,dataset/pilot_png/train/patient26298/study6/view1_frontal.png,Cardiomegaly,Cardiomegaly is present.,Unsupported,test
+patient26298,study6,dataset/pilot_png/train/patient26298/study6/view1_frontal.png,Cardiomegaly,No cardiomegaly is present.,Supported,test
+patient26298,study6,dataset/pilot_png/train/patient26298/study6/view1_frontal.png,Consolidation,Consolidation is present.,Supported,test
+patient26298,study6,dataset/pilot_png/train/patient26298/study6/view1_frontal.png,Consolidation,No consolidation is present.,Unsupported,test
+patient29733,study1,dataset/pilot_png/train/patient29733/study1/view1_frontal.png,Pleural Effusion,A pleural effusion is present.,Supported,train
+patient29733,study1,dataset/pilot_png/train/patient29733/study1/view1_frontal.png,Pleural Effusion,No pleural effusion is present.,Unsupported,train
+patient29733,study1,dataset/pilot_png/train/patient29733/study1/view1_frontal.png,Cardiomegaly,Cardiomegaly is present.,Unsupported,train
+patient29733,study1,dataset/pilot_png/train/patient29733/study1/view1_frontal.png,Cardiomegaly,No cardiomegaly is present.,Supported,train
+patient29733,study1,dataset/pilot_png/train/patient29733/study1/view1_frontal.png,Consolidation,Consolidation is present.,Supported,train
+patient29733,study1,dataset/pilot_png/train/patient29733/study1/view1_frontal.png,Consolidation,No consolidation is present.,Unsupported,train
+patient36047,study2,dataset/pilot_png/train/patient36047/study2/view1_frontal.png,Pleural Effusion,A pleural effusion is present.,Supported,train
+patient36047,study2,dataset/pilot_png/train/patient36047/study2/view1_frontal.png,Pleural Effusion,No pleural effusion is present.,Unsupported,train
+patient36047,study2,dataset/pilot_png/train/patient36047/study2/view1_frontal.png,Cardiomegaly,Cardiomegaly is present.,Unsupported,train
+patient36047,study2,dataset/pilot_png/train/patient36047/study2/view1_frontal.png,Cardiomegaly,No cardiomegaly is present.,Supported,train
+patient36047,study2,dataset/pilot_png/train/patient36047/study2/view1_frontal.png,Consolidation,Consolidation is present.,Supported,train
+patient36047,study2,dataset/pilot_png/train/patient36047/study2/view1_frontal.png,Consolidation,No consolidation is present.,Unsupported,train
+patient36946,study7,dataset/pilot_png/train/patient36946/study7/view1_frontal.png,Pleural Effusion,A pleural effusion is present.,Supported,test
+patient36946,study7,dataset/pilot_png/train/patient36946/study7/view1_frontal.png,Pleural Effusion,No pleural effusion is present.,Unsupported,test
+patient36946,study7,dataset/pilot_png/train/patient36946/study7/view1_frontal.png,Cardiomegaly,Cardiomegaly is present.,Unsupported,test
+patient36946,study7,dataset/pilot_png/train/patient36946/study7/view1_frontal.png,Cardiomegaly,No cardiomegaly is present.,Supported,test
+patient36946,study7,dataset/pilot_png/train/patient36946/study7/view1_frontal.png,Consolidation,Consolidation is present.,Supported,test
+patient36946,study7,dataset/pilot_png/train/patient36946/study7/view1_frontal.png,Consolidation,No consolidation is present.,Unsupported,test
+patient42339,study1,dataset/pilot_png/train/patient42339/study1/view1_frontal.png,Pleural Effusion,A pleural effusion is present.,Supported,test
+patient42339,study1,dataset/pilot_png/train/patient42339/study1/view1_frontal.png,Pleural Effusion,No pleural effusion is present.,Unsupported,test
+patient42339,study1,dataset/pilot_png/train/patient42339/study1/view1_frontal.png,Cardiomegaly,Cardiomegaly is present.,Unsupported,test
+patient42339,study1,dataset/pilot_png/train/patient42339/study1/view1_frontal.png,Cardiomegaly,No cardiomegaly is present.,Supported,test
+patient42339,study1,dataset/pilot_png/train/patient42339/study1/view1_frontal.png,Consolidation,Consolidation is present.,Supported,test
+patient42339,study1,dataset/pilot_png/train/patient42339/study1/view1_frontal.png,Consolidation,No consolidation is present.,Unsupported,test
+patient43179,study2,dataset/pilot_png/train/patient43179/study2/view1_frontal.png,Pleural Effusion,A pleural effusion is present.,Supported,train
+patient43179,study2,dataset/pilot_png/train/patient43179/study2/view1_frontal.png,Pleural Effusion,No pleural effusion is present.,Unsupported,train
+patient43179,study2,dataset/pilot_png/train/patient43179/study2/view1_frontal.png,Cardiomegaly,Cardiomegaly is present.,Unsupported,train
+patient43179,study2,dataset/pilot_png/train/patient43179/study2/view1_frontal.png,Cardiomegaly,No cardiomegaly is present.,Supported,train
+patient43179,study2,dataset/pilot_png/train/patient43179/study2/view1_frontal.png,Consolidation,Consolidation is present.,Supported,train
+patient43179,study2,dataset/pilot_png/train/patient43179/study2/view1_frontal.png,Consolidation,No consolidation is present.,Unsupported,train
+patient45293,study5,dataset/pilot_png/train/patient45293/study5/view1_frontal.png,Pleural Effusion,A pleural effusion is present.,Supported,train
+patient45293,study5,dataset/pilot_png/train/patient45293/study5/view1_frontal.png,Pleural Effusion,No pleural effusion is present.,Unsupported,train
+patient45293,study5,dataset/pilot_png/train/patient45293/study5/view1_frontal.png,Cardiomegaly,Cardiomegaly is present.,Unsupported,train
+patient45293,study5,dataset/pilot_png/train/patient45293/study5/view1_frontal.png,Cardiomegaly,No cardiomegaly is present.,Supported,train
+patient45293,study5,dataset/pilot_png/train/patient45293/study5/view1_frontal.png,Consolidation,Consolidation is present.,Supported,train
+patient45293,study5,dataset/pilot_png/train/patient45293/study5/view1_frontal.png,Consolidation,No consolidation is present.,Unsupported,train
+patient45331,study3,dataset/pilot_png/train/patient45331/study3/view1_frontal.png,Pleural Effusion,A pleural effusion is present.,Supported,train
+patient45331,study3,dataset/pilot_png/train/patient45331/study3/view1_frontal.png,Pleural Effusion,No pleural effusion is present.,Unsupported,train
+patient45331,study3,dataset/pilot_png/train/patient45331/study3/view1_frontal.png,Cardiomegaly,Cardiomegaly is present.,Unsupported,train
+patient45331,study3,dataset/pilot_png/train/patient45331/study3/view1_frontal.png,Cardiomegaly,No cardiomegaly is present.,Supported,train
+patient45331,study3,dataset/pilot_png/train/patient45331/study3/view1_frontal.png,Consolidation,Consolidation is present.,Supported,train
+patient45331,study3,dataset/pilot_png/train/patient45331/study3/view1_frontal.png,Consolidation,No consolidation is present.,Unsupported,train
+patient57566,study1,dataset/pilot_png/train/patient57566/study1/view1_frontal.png,Pleural Effusion,A pleural effusion is present.,Supported,train
+patient57566,study1,dataset/pilot_png/train/patient57566/study1/view1_frontal.png,Pleural Effusion,No pleural effusion is present.,Unsupported,train
+patient57566,study1,dataset/pilot_png/train/patient57566/study1/view1_frontal.png,Cardiomegaly,Cardiomegaly is present.,Unsupported,train
+patient57566,study1,dataset/pilot_png/train/patient57566/study1/view1_frontal.png,Cardiomegaly,No cardiomegaly is present.,Supported,train
+patient57566,study1,dataset/pilot_png/train/patient57566/study1/view1_frontal.png,Consolidation,Consolidation is present.,Supported,train
+patient57566,study1,dataset/pilot_png/train/patient57566/study1/view1_frontal.png,Consolidation,No consolidation is present.,Unsupported,train
+patient59267,study5,dataset/pilot_png/train/patient59267/study5/view1_frontal.png,Pleural Effusion,A pleural effusion is present.,Supported,train
+patient59267,study5,dataset/pilot_png/train/patient59267/study5/view1_frontal.png,Pleural Effusion,No pleural effusion is present.,Unsupported,train
+patient59267,study5,dataset/pilot_png/train/patient59267/study5/view1_frontal.png,Cardiomegaly,Cardiomegaly is present.,Unsupported,train
+patient59267,study5,dataset/pilot_png/train/patient59267/study5/view1_frontal.png,Cardiomegaly,No cardiomegaly is present.,Supported,train
+patient59267,study5,dataset/pilot_png/train/patient59267/study5/view1_frontal.png,Consolidation,Consolidation is present.,Supported,train
+patient59267,study5,dataset/pilot_png/train/patient59267/study5/view1_frontal.png,Consolidation,No consolidation is present.,Unsupported,train
+patient62713,study1,dataset/pilot_png/train/patient62713/study1/view1_frontal.png,Pleural Effusion,A pleural effusion is present.,Supported,train
+patient62713,study1,dataset/pilot_png/train/patient62713/study1/view1_frontal.png,Pleural Effusion,No pleural effusion is present.,Unsupported,train
+patient62713,study1,dataset/pilot_png/train/patient62713/study1/view1_frontal.png,Cardiomegaly,Cardiomegaly is present.,Unsupported,train
+patient62713,study1,dataset/pilot_png/train/patient62713/study1/view1_frontal.png,Cardiomegaly,No cardiomegaly is present.,Supported,train
+patient62713,study1,dataset/pilot_png/train/patient62713/study1/view1_frontal.png,Consolidation,Consolidation is present.,Supported,train
+patient62713,study1,dataset/pilot_png/train/patient62713/study1/view1_frontal.png,Consolidation,No consolidation is present.,Unsupported,train
+patient00693,study22,dataset/pilot_png/train/patient00693/study22/view1_frontal.png,Pleural Effusion,A pleural effusion is present.,Supported,validation
+patient00693,study22,dataset/pilot_png/train/patient00693/study22/view1_frontal.png,Pleural Effusion,No pleural effusion is present.,Unsupported,validation
+patient00693,study22,dataset/pilot_png/train/patient00693/study22/view1_frontal.png,Cardiomegaly,Cardiomegaly is present.,Supported,validation
+patient00693,study22,dataset/pilot_png/train/patient00693/study22/view1_frontal.png,Cardiomegaly,No cardiomegaly is present.,Unsupported,validation
+patient00693,study22,dataset/pilot_png/train/patient00693/study22/view1_frontal.png,Consolidation,Consolidation is present.,Unsupported,validation
+patient00693,study22,dataset/pilot_png/train/patient00693/study22/view1_frontal.png,Consolidation,No consolidation is present.,Supported,validation
+patient00965,study9,dataset/pilot_png/train/patient00965/study9/view1_frontal.png,Pleural Effusion,A pleural effusion is present.,Supported,train
+patient00965,study9,dataset/pilot_png/train/patient00965/study9/view1_frontal.png,Pleural Effusion,No pleural effusion is present.,Unsupported,train
+patient00965,study9,dataset/pilot_png/train/patient00965/study9/view1_frontal.png,Cardiomegaly,Cardiomegaly is present.,Supported,train
+patient00965,study9,dataset/pilot_png/train/patient00965/study9/view1_frontal.png,Cardiomegaly,No cardiomegaly is present.,Unsupported,train
+patient00965,study9,dataset/pilot_png/train/patient00965/study9/view1_frontal.png,Consolidation,Consolidation is present.,Unsupported,train
+patient00965,study9,dataset/pilot_png/train/patient00965/study9/view1_frontal.png,Consolidation,No consolidation is present.,Supported,train
+patient05068,study36,dataset/pilot_png/train/patient05068/study36/view1_frontal.png,Pleural Effusion,A pleural effusion is present.,Supported,validation
+patient05068,study36,dataset/pilot_png/train/patient05068/study36/view1_frontal.png,Pleural Effusion,No pleural effusion is present.,Unsupported,validation
+patient05068,study36,dataset/pilot_png/train/patient05068/study36/view1_frontal.png,Cardiomegaly,Cardiomegaly is present.,Supported,validation
+patient05068,study36,dataset/pilot_png/train/patient05068/study36/view1_frontal.png,Cardiomegaly,No cardiomegaly is present.,Unsupported,validation
+patient05068,study36,dataset/pilot_png/train/patient05068/study36/view1_frontal.png,Consolidation,Consolidation is present.,Unsupported,validation
+patient05068,study36,dataset/pilot_png/train/patient05068/study36/view1_frontal.png,Consolidation,No consolidation is present.,Supported,validation
+patient06339,study1,dataset/pilot_png/train/patient06339/study1/view1_frontal.png,Pleural Effusion,A pleural effusion is present.,Supported,train
+patient06339,study1,dataset/pilot_png/train/patient06339/study1/view1_frontal.png,Pleural Effusion,No pleural effusion is present.,Unsupported,train
+patient06339,study1,dataset/pilot_png/train/patient06339/study1/view1_frontal.png,Cardiomegaly,Cardiomegaly is present.,Supported,train
+patient06339,study1,dataset/pilot_png/train/patient06339/study1/view1_frontal.png,Cardiomegaly,No cardiomegaly is present.,Unsupported,train
+patient06339,study1,dataset/pilot_png/train/patient06339/study1/view1_frontal.png,Consolidation,Consolidation is present.,Unsupported,train
+patient06339,study1,dataset/pilot_png/train/patient06339/study1/view1_frontal.png,Consolidation,No consolidation is present.,Supported,train
+patient07366,study9,dataset/pilot_png/train/patient07366/study9/view1_frontal.png,Pleural Effusion,A pleural effusion is present.,Supported,validation
+patient07366,study9,dataset/pilot_png/train/patient07366/study9/view1_frontal.png,Pleural Effusion,No pleural effusion is present.,Unsupported,validation
+patient07366,study9,dataset/pilot_png/train/patient07366/study9/view1_frontal.png,Cardiomegaly,Cardiomegaly is present.,Supported,validation
+patient07366,study9,dataset/pilot_png/train/patient07366/study9/view1_frontal.png,Cardiomegaly,No cardiomegaly is present.,Unsupported,validation
+patient07366,study9,dataset/pilot_png/train/patient07366/study9/view1_frontal.png,Consolidation,Consolidation is present.,Unsupported,validation
+patient07366,study9,dataset/pilot_png/train/patient07366/study9/view1_frontal.png,Consolidation,No consolidation is present.,Supported,validation
+patient09723,study1,dataset/pilot_png/train/patient09723/study1/view1_frontal.png,Pleural Effusion,A pleural effusion is present.,Supported,train
+patient09723,study1,dataset/pilot_png/train/patient09723/study1/view1_frontal.png,Pleural Effusion,No pleural effusion is present.,Unsupported,train
+patient09723,study1,dataset/pilot_png/train/patient09723/study1/view1_frontal.png,Cardiomegaly,Cardiomegaly is present.,Supported,train
+patient09723,study1,dataset/pilot_png/train/patient09723/study1/view1_frontal.png,Cardiomegaly,No cardiomegaly is present.,Unsupported,train
+patient09723,study1,dataset/pilot_png/train/patient09723/study1/view1_frontal.png,Consolidation,Consolidation is present.,Unsupported,train
+patient09723,study1,dataset/pilot_png/train/patient09723/study1/view1_frontal.png,Consolidation,No consolidation is present.,Supported,train
+patient11198,study3,dataset/pilot_png/train/patient11198/study3/view1_frontal.png,Pleural Effusion,A pleural effusion is present.,Supported,train
+patient11198,study3,dataset/pilot_png/train/patient11198/study3/view1_frontal.png,Pleural Effusion,No pleural effusion is present.,Unsupported,train
+patient11198,study3,dataset/pilot_png/train/patient11198/study3/view1_frontal.png,Cardiomegaly,Cardiomegaly is present.,Supported,train
+patient11198,study3,dataset/pilot_png/train/patient11198/study3/view1_frontal.png,Cardiomegaly,No cardiomegaly is present.,Unsupported,train
+patient11198,study3,dataset/pilot_png/train/patient11198/study3/view1_frontal.png,Consolidation,Consolidation is present.,Unsupported,train
+patient11198,study3,dataset/pilot_png/train/patient11198/study3/view1_frontal.png,Consolidation,No consolidation is present.,Supported,train
+patient18021,study1,dataset/pilot_png/train/patient18021/study1/view1_frontal.png,Pleural Effusion,A pleural effusion is present.,Supported,train
+patient18021,study1,dataset/pilot_png/train/patient18021/study1/view1_frontal.png,Pleural Effusion,No pleural effusion is present.,Unsupported,train
+patient18021,study1,dataset/pilot_png/train/patient18021/study1/view1_frontal.png,Cardiomegaly,Cardiomegaly is present.,Supported,train
+patient18021,study1,dataset/pilot_png/train/patient18021/study1/view1_frontal.png,Cardiomegaly,No cardiomegaly is present.,Unsupported,train
+patient18021,study1,dataset/pilot_png/train/patient18021/study1/view1_frontal.png,Consolidation,Consolidation is present.,Unsupported,train
+patient18021,study1,dataset/pilot_png/train/patient18021/study1/view1_frontal.png,Consolidation,No consolidation is present.,Supported,train
+patient18357,study19,dataset/pilot_png/train/patient18357/study19/view1_frontal.png,Pleural Effusion,A pleural effusion is present.,Supported,test
+patient18357,study19,dataset/pilot_png/train/patient18357/study19/view1_frontal.png,Pleural Effusion,No pleural effusion is present.,Unsupported,test
+patient18357,study19,dataset/pilot_png/train/patient18357/study19/view1_frontal.png,Cardiomegaly,Cardiomegaly is present.,Supported,test
+patient18357,study19,dataset/pilot_png/train/patient18357/study19/view1_frontal.png,Cardiomegaly,No cardiomegaly is present.,Unsupported,test
+patient18357,study19,dataset/pilot_png/train/patient18357/study19/view1_frontal.png,Consolidation,Consolidation is present.,Unsupported,test
+patient18357,study19,dataset/pilot_png/train/patient18357/study19/view1_frontal.png,Consolidation,No consolidation is present.,Supported,test
+patient19844,study1,dataset/pilot_png/train/patient19844/study1/view1_frontal.png,Pleural Effusion,A pleural effusion is present.,Supported,validation
+patient19844,study1,dataset/pilot_png/train/patient19844/study1/view1_frontal.png,Pleural Effusion,No pleural effusion is present.,Unsupported,validation
+patient19844,study1,dataset/pilot_png/train/patient19844/study1/view1_frontal.png,Cardiomegaly,Cardiomegaly is present.,Supported,validation
+patient19844,study1,dataset/pilot_png/train/patient19844/study1/view1_frontal.png,Cardiomegaly,No cardiomegaly is present.,Unsupported,validation
+patient19844,study1,dataset/pilot_png/train/patient19844/study1/view1_frontal.png,Consolidation,Consolidation is present.,Unsupported,validation
+patient19844,study1,dataset/pilot_png/train/patient19844/study1/view1_frontal.png,Consolidation,No consolidation is present.,Supported,validation
+patient20827,study1,dataset/pilot_png/train/patient20827/study1/view1_frontal.png,Pleural Effusion,A pleural effusion is present.,Supported,test
+patient20827,study1,dataset/pilot_png/train/patient20827/study1/view1_frontal.png,Pleural Effusion,No pleural effusion is present.,Unsupported,test
+patient20827,study1,dataset/pilot_png/train/patient20827/study1/view1_frontal.png,Cardiomegaly,Cardiomegaly is present.,Supported,test
+patient20827,study1,dataset/pilot_png/train/patient20827/study1/view1_frontal.png,Cardiomegaly,No cardiomegaly is present.,Unsupported,test
+patient20827,study1,dataset/pilot_png/train/patient20827/study1/view1_frontal.png,Consolidation,Consolidation is present.,Unsupported,test
+patient20827,study1,dataset/pilot_png/train/patient20827/study1/view1_frontal.png,Consolidation,No consolidation is present.,Supported,test
+patient21082,study6,dataset/pilot_png/train/patient21082/study6/view1_frontal.png,Pleural Effusion,A pleural effusion is present.,Supported,validation
+patient21082,study6,dataset/pilot_png/train/patient21082/study6/view1_frontal.png,Pleural Effusion,No pleural effusion is present.,Unsupported,validation
+patient21082,study6,dataset/pilot_png/train/patient21082/study6/view1_frontal.png,Cardiomegaly,Cardiomegaly is present.,Supported,validation
+patient21082,study6,dataset/pilot_png/train/patient21082/study6/view1_frontal.png,Cardiomegaly,No cardiomegaly is present.,Unsupported,validation
+patient21082,study6,dataset/pilot_png/train/patient21082/study6/view1_frontal.png,Consolidation,Consolidation is present.,Unsupported,validation
+patient21082,study6,dataset/pilot_png/train/patient21082/study6/view1_frontal.png,Consolidation,No consolidation is present.,Supported,validation
+patient24362,study5,dataset/pilot_png/train/patient24362/study5/view1_frontal.png,Pleural Effusion,A pleural effusion is present.,Supported,train
+patient24362,study5,dataset/pilot_png/train/patient24362/study5/view1_frontal.png,Pleural Effusion,No pleural effusion is present.,Unsupported,train
+patient24362,study5,dataset/pilot_png/train/patient24362/study5/view1_frontal.png,Cardiomegaly,Cardiomegaly is present.,Supported,train
+patient24362,study5,dataset/pilot_png/train/patient24362/study5/view1_frontal.png,Cardiomegaly,No cardiomegaly is present.,Unsupported,train
+patient24362,study5,dataset/pilot_png/train/patient24362/study5/view1_frontal.png,Consolidation,Consolidation is present.,Unsupported,train
+patient24362,study5,dataset/pilot_png/train/patient24362/study5/view1_frontal.png,Consolidation,No consolidation is present.,Supported,train
+patient31980,study3,dataset/pilot_png/train/patient31980/study3/view1_frontal.png,Pleural Effusion,A pleural effusion is present.,Supported,train
+patient31980,study3,dataset/pilot_png/train/patient31980/study3/view1_frontal.png,Pleural Effusion,No pleural effusion is present.,Unsupported,train
+patient31980,study3,dataset/pilot_png/train/patient31980/study3/view1_frontal.png,Cardiomegaly,Cardiomegaly is present.,Supported,train
+patient31980,study3,dataset/pilot_png/train/patient31980/study3/view1_frontal.png,Cardiomegaly,No cardiomegaly is present.,Unsupported,train
+patient31980,study3,dataset/pilot_png/train/patient31980/study3/view1_frontal.png,Consolidation,Consolidation is present.,Unsupported,train
+patient31980,study3,dataset/pilot_png/train/patient31980/study3/view1_frontal.png,Consolidation,No consolidation is present.,Supported,train
+patient31986,study1,dataset/pilot_png/train/patient31986/study1/view1_frontal.png,Pleural Effusion,A pleural effusion is present.,Supported,validation
+patient31986,study1,dataset/pilot_png/train/patient31986/study1/view1_frontal.png,Pleural Effusion,No pleural effusion is present.,Unsupported,validation
+patient31986,study1,dataset/pilot_png/train/patient31986/study1/view1_frontal.png,Cardiomegaly,Cardiomegaly is present.,Supported,validation
+patient31986,study1,dataset/pilot_png/train/patient31986/study1/view1_frontal.png,Cardiomegaly,No cardiomegaly is present.,Unsupported,validation
+patient31986,study1,dataset/pilot_png/train/patient31986/study1/view1_frontal.png,Consolidation,Consolidation is present.,Unsupported,validation
+patient31986,study1,dataset/pilot_png/train/patient31986/study1/view1_frontal.png,Consolidation,No consolidation is present.,Supported,validation
+patient33252,study3,dataset/pilot_png/train/patient33252/study3/view1_frontal.png,Pleural Effusion,A pleural effusion is present.,Supported,train
+patient33252,study3,dataset/pilot_png/train/patient33252/study3/view1_frontal.png,Pleural Effusion,No pleural effusion is present.,Unsupported,train
+patient33252,study3,dataset/pilot_png/train/patient33252/study3/view1_frontal.png,Cardiomegaly,Cardiomegaly is present.,Supported,train
+patient33252,study3,dataset/pilot_png/train/patient33252/study3/view1_frontal.png,Cardiomegaly,No cardiomegaly is present.,Unsupported,train
+patient33252,study3,dataset/pilot_png/train/patient33252/study3/view1_frontal.png,Consolidation,Consolidation is present.,Unsupported,train
+patient33252,study3,dataset/pilot_png/train/patient33252/study3/view1_frontal.png,Consolidation,No consolidation is present.,Supported,train
+patient33755,study2,dataset/pilot_png/train/patient33755/study2/view1_frontal.png,Pleural Effusion,A pleural effusion is present.,Supported,train
+patient33755,study2,dataset/pilot_png/train/patient33755/study2/view1_frontal.png,Pleural Effusion,No pleural effusion is present.,Unsupported,train
+patient33755,study2,dataset/pilot_png/train/patient33755/study2/view1_frontal.png,Cardiomegaly,Cardiomegaly is present.,Supported,train
+patient33755,study2,dataset/pilot_png/train/patient33755/study2/view1_frontal.png,Cardiomegaly,No cardiomegaly is present.,Unsupported,train
+patient33755,study2,dataset/pilot_png/train/patient33755/study2/view1_frontal.png,Consolidation,Consolidation is present.,Unsupported,train
+patient33755,study2,dataset/pilot_png/train/patient33755/study2/view1_frontal.png,Consolidation,No consolidation is present.,Supported,train
+patient35418,study1,dataset/pilot_png/train/patient35418/study1/view1_frontal.png,Pleural Effusion,A pleural effusion is present.,Supported,train
+patient35418,study1,dataset/pilot_png/train/patient35418/study1/view1_frontal.png,Pleural Effusion,No pleural effusion is present.,Unsupported,train
+patient35418,study1,dataset/pilot_png/train/patient35418/study1/view1_frontal.png,Cardiomegaly,Cardiomegaly is present.,Supported,train
+patient35418,study1,dataset/pilot_png/train/patient35418/study1/view1_frontal.png,Cardiomegaly,No cardiomegaly is present.,Unsupported,train
+patient35418,study1,dataset/pilot_png/train/patient35418/study1/view1_frontal.png,Consolidation,Consolidation is present.,Unsupported,train
+patient35418,study1,dataset/pilot_png/train/patient35418/study1/view1_frontal.png,Consolidation,No consolidation is present.,Supported,train
+patient40287,study10,dataset/pilot_png/train/patient40287/study10/view1_frontal.png,Pleural Effusion,A pleural effusion is present.,Supported,validation
+patient40287,study10,dataset/pilot_png/train/patient40287/study10/view1_frontal.png,Pleural Effusion,No pleural effusion is present.,Unsupported,validation
+patient40287,study10,dataset/pilot_png/train/patient40287/study10/view1_frontal.png,Cardiomegaly,Cardiomegaly is present.,Supported,validation
+patient40287,study10,dataset/pilot_png/train/patient40287/study10/view1_frontal.png,Cardiomegaly,No cardiomegaly is present.,Unsupported,validation
+patient40287,study10,dataset/pilot_png/train/patient40287/study10/view1_frontal.png,Consolidation,Consolidation is present.,Unsupported,validation
+patient40287,study10,dataset/pilot_png/train/patient40287/study10/view1_frontal.png,Consolidation,No consolidation is present.,Supported,validation
+patient44486,study2,dataset/pilot_png/train/patient44486/study2/view1_frontal.png,Pleural Effusion,A pleural effusion is present.,Supported,train
+patient44486,study2,dataset/pilot_png/train/patient44486/study2/view1_frontal.png,Pleural Effusion,No pleural effusion is present.,Unsupported,train
+patient44486,study2,dataset/pilot_png/train/patient44486/study2/view1_frontal.png,Cardiomegaly,Cardiomegaly is present.,Supported,train
+patient44486,study2,dataset/pilot_png/train/patient44486/study2/view1_frontal.png,Cardiomegaly,No cardiomegaly is present.,Unsupported,train
+patient44486,study2,dataset/pilot_png/train/patient44486/study2/view1_frontal.png,Consolidation,Consolidation is present.,Unsupported,train
+patient44486,study2,dataset/pilot_png/train/patient44486/study2/view1_frontal.png,Consolidation,No consolidation is present.,Supported,train
+patient47572,study1,dataset/pilot_png/train/patient47572/study1/view1_frontal.png,Pleural Effusion,A pleural effusion is present.,Supported,test
+patient47572,study1,dataset/pilot_png/train/patient47572/study1/view1_frontal.png,Pleural Effusion,No pleural effusion is present.,Unsupported,test
+patient47572,study1,dataset/pilot_png/train/patient47572/study1/view1_frontal.png,Cardiomegaly,Cardiomegaly is present.,Supported,test
+patient47572,study1,dataset/pilot_png/train/patient47572/study1/view1_frontal.png,Cardiomegaly,No cardiomegaly is present.,Unsupported,test
+patient47572,study1,dataset/pilot_png/train/patient47572/study1/view1_frontal.png,Consolidation,Consolidation is present.,Unsupported,test
+patient47572,study1,dataset/pilot_png/train/patient47572/study1/view1_frontal.png,Consolidation,No consolidation is present.,Supported,test
+patient48465,study1,dataset/pilot_png/train/patient48465/study1/view1_frontal.png,Pleural Effusion,A pleural effusion is present.,Supported,train
+patient48465,study1,dataset/pilot_png/train/patient48465/study1/view1_frontal.png,Pleural Effusion,No pleural effusion is present.,Unsupported,train
+patient48465,study1,dataset/pilot_png/train/patient48465/study1/view1_frontal.png,Cardiomegaly,Cardiomegaly is present.,Supported,train
+patient48465,study1,dataset/pilot_png/train/patient48465/study1/view1_frontal.png,Cardiomegaly,No cardiomegaly is present.,Unsupported,train
+patient48465,study1,dataset/pilot_png/train/patient48465/study1/view1_frontal.png,Consolidation,Consolidation is present.,Unsupported,train
+patient48465,study1,dataset/pilot_png/train/patient48465/study1/view1_frontal.png,Consolidation,No consolidation is present.,Supported,train
+patient48508,study3,dataset/pilot_png/train/patient48508/study3/view1_frontal.png,Pleural Effusion,A pleural effusion is present.,Supported,train
+patient48508,study3,dataset/pilot_png/train/patient48508/study3/view1_frontal.png,Pleural Effusion,No pleural effusion is present.,Unsupported,train
+patient48508,study3,dataset/pilot_png/train/patient48508/study3/view1_frontal.png,Cardiomegaly,Cardiomegaly is present.,Supported,train
+patient48508,study3,dataset/pilot_png/train/patient48508/study3/view1_frontal.png,Cardiomegaly,No cardiomegaly is present.,Unsupported,train
+patient48508,study3,dataset/pilot_png/train/patient48508/study3/view1_frontal.png,Consolidation,Consolidation is present.,Unsupported,train
+patient48508,study3,dataset/pilot_png/train/patient48508/study3/view1_frontal.png,Consolidation,No consolidation is present.,Supported,train
+patient53750,study1,dataset/pilot_png/train/patient53750/study1/view1_frontal.png,Pleural Effusion,A pleural effusion is present.,Supported,train
+patient53750,study1,dataset/pilot_png/train/patient53750/study1/view1_frontal.png,Pleural Effusion,No pleural effusion is present.,Unsupported,train
+patient53750,study1,dataset/pilot_png/train/patient53750/study1/view1_frontal.png,Cardiomegaly,Cardiomegaly is present.,Supported,train
+patient53750,study1,dataset/pilot_png/train/patient53750/study1/view1_frontal.png,Cardiomegaly,No cardiomegaly is present.,Unsupported,train
+patient53750,study1,dataset/pilot_png/train/patient53750/study1/view1_frontal.png,Consolidation,Consolidation is present.,Unsupported,train
+patient53750,study1,dataset/pilot_png/train/patient53750/study1/view1_frontal.png,Consolidation,No consolidation is present.,Supported,train
+patient57494,study1,dataset/pilot_png/train/patient57494/study1/view1_frontal.png,Pleural Effusion,A pleural effusion is present.,Supported,train
+patient57494,study1,dataset/pilot_png/train/patient57494/study1/view1_frontal.png,Pleural Effusion,No pleural effusion is present.,Unsupported,train
+patient57494,study1,dataset/pilot_png/train/patient57494/study1/view1_frontal.png,Cardiomegaly,Cardiomegaly is present.,Supported,train
+patient57494,study1,dataset/pilot_png/train/patient57494/study1/view1_frontal.png,Cardiomegaly,No cardiomegaly is present.,Unsupported,train
+patient57494,study1,dataset/pilot_png/train/patient57494/study1/view1_frontal.png,Consolidation,Consolidation is present.,Unsupported,train
+patient57494,study1,dataset/pilot_png/train/patient57494/study1/view1_frontal.png,Consolidation,No consolidation is present.,Supported,train
+patient02080,study5,dataset/pilot_png/train/patient02080/study5/view1_frontal.png,Pleural Effusion,A pleural effusion is present.,Supported,train
+patient02080,study5,dataset/pilot_png/train/patient02080/study5/view1_frontal.png,Pleural Effusion,No pleural effusion is present.,Unsupported,train
+patient02080,study5,dataset/pilot_png/train/patient02080/study5/view1_frontal.png,Cardiomegaly,Cardiomegaly is present.,Supported,train
+patient02080,study5,dataset/pilot_png/train/patient02080/study5/view1_frontal.png,Cardiomegaly,No cardiomegaly is present.,Unsupported,train
+patient02080,study5,dataset/pilot_png/train/patient02080/study5/view1_frontal.png,Consolidation,Consolidation is present.,Supported,train
+patient02080,study5,dataset/pilot_png/train/patient02080/study5/view1_frontal.png,Consolidation,No consolidation is present.,Unsupported,train
+patient06273,study1,dataset/pilot_png/train/patient06273/study1/view1_frontal.png,Pleural Effusion,A pleural effusion is present.,Supported,train
+patient06273,study1,dataset/pilot_png/train/patient06273/study1/view1_frontal.png,Pleural Effusion,No pleural effusion is present.,Unsupported,train
+patient06273,study1,dataset/pilot_png/train/patient06273/study1/view1_frontal.png,Cardiomegaly,Cardiomegaly is present.,Supported,train
+patient06273,study1,dataset/pilot_png/train/patient06273/study1/view1_frontal.png,Cardiomegaly,No cardiomegaly is present.,Unsupported,train
+patient06273,study1,dataset/pilot_png/train/patient06273/study1/view1_frontal.png,Consolidation,Consolidation is present.,Supported,train
+patient06273,study1,dataset/pilot_png/train/patient06273/study1/view1_frontal.png,Consolidation,No consolidation is present.,Unsupported,train
+patient16477,study2,dataset/pilot_png/train/patient16477/study2/view1_frontal.png,Pleural Effusion,A pleural effusion is present.,Supported,train
+patient16477,study2,dataset/pilot_png/train/patient16477/study2/view1_frontal.png,Pleural Effusion,No pleural effusion is present.,Unsupported,train
+patient16477,study2,dataset/pilot_png/train/patient16477/study2/view1_frontal.png,Cardiomegaly,Cardiomegaly is present.,Supported,train
+patient16477,study2,dataset/pilot_png/train/patient16477/study2/view1_frontal.png,Cardiomegaly,No cardiomegaly is present.,Unsupported,train
+patient16477,study2,dataset/pilot_png/train/patient16477/study2/view1_frontal.png,Consolidation,Consolidation is present.,Supported,train
+patient16477,study2,dataset/pilot_png/train/patient16477/study2/view1_frontal.png,Consolidation,No consolidation is present.,Unsupported,train
+patient16787,study4,dataset/pilot_png/train/patient16787/study4/view1_frontal.png,Pleural Effusion,A pleural effusion is present.,Supported,train
+patient16787,study4,dataset/pilot_png/train/patient16787/study4/view1_frontal.png,Pleural Effusion,No pleural effusion is present.,Unsupported,train
+patient16787,study4,dataset/pilot_png/train/patient16787/study4/view1_frontal.png,Cardiomegaly,Cardiomegaly is present.,Supported,train
+patient16787,study4,dataset/pilot_png/train/patient16787/study4/view1_frontal.png,Cardiomegaly,No cardiomegaly is present.,Unsupported,train
+patient16787,study4,dataset/pilot_png/train/patient16787/study4/view1_frontal.png,Consolidation,Consolidation is present.,Supported,train
+patient16787,study4,dataset/pilot_png/train/patient16787/study4/view1_frontal.png,Consolidation,No consolidation is present.,Unsupported,train
+patient18478,study1,dataset/pilot_png/train/patient18478/study1/view1_frontal.png,Pleural Effusion,A pleural effusion is present.,Supported,train
+patient18478,study1,dataset/pilot_png/train/patient18478/study1/view1_frontal.png,Pleural Effusion,No pleural effusion is present.,Unsupported,train
+patient18478,study1,dataset/pilot_png/train/patient18478/study1/view1_frontal.png,Cardiomegaly,Cardiomegaly is present.,Supported,train
+patient18478,study1,dataset/pilot_png/train/patient18478/study1/view1_frontal.png,Cardiomegaly,No cardiomegaly is present.,Unsupported,train
+patient18478,study1,dataset/pilot_png/train/patient18478/study1/view1_frontal.png,Consolidation,Consolidation is present.,Supported,train
+patient18478,study1,dataset/pilot_png/train/patient18478/study1/view1_frontal.png,Consolidation,No consolidation is present.,Unsupported,train
+patient19231,study5,dataset/pilot_png/train/patient19231/study5/view1_frontal.png,Pleural Effusion,A pleural effusion is present.,Supported,train
+patient19231,study5,dataset/pilot_png/train/patient19231/study5/view1_frontal.png,Pleural Effusion,No pleural effusion is present.,Unsupported,train
+patient19231,study5,dataset/pilot_png/train/patient19231/study5/view1_frontal.png,Cardiomegaly,Cardiomegaly is present.,Supported,train
+patient19231,study5,dataset/pilot_png/train/patient19231/study5/view1_frontal.png,Cardiomegaly,No cardiomegaly is present.,Unsupported,train
+patient19231,study5,dataset/pilot_png/train/patient19231/study5/view1_frontal.png,Consolidation,Consolidation is present.,Supported,train
+patient19231,study5,dataset/pilot_png/train/patient19231/study5/view1_frontal.png,Consolidation,No consolidation is present.,Unsupported,train
+patient20552,study1,dataset/pilot_png/train/patient20552/study1/view1_frontal.png,Pleural Effusion,A pleural effusion is present.,Supported,train
+patient20552,study1,dataset/pilot_png/train/patient20552/study1/view1_frontal.png,Pleural Effusion,No pleural effusion is present.,Unsupported,train
+patient20552,study1,dataset/pilot_png/train/patient20552/study1/view1_frontal.png,Cardiomegaly,Cardiomegaly is present.,Supported,train
+patient20552,study1,dataset/pilot_png/train/patient20552/study1/view1_frontal.png,Cardiomegaly,No cardiomegaly is present.,Unsupported,train
+patient20552,study1,dataset/pilot_png/train/patient20552/study1/view1_frontal.png,Consolidation,Consolidation is present.,Supported,train
+patient20552,study1,dataset/pilot_png/train/patient20552/study1/view1_frontal.png,Consolidation,No consolidation is present.,Unsupported,train
+patient24355,study1,dataset/pilot_png/train/patient24355/study1/view1_frontal.png,Pleural Effusion,A pleural effusion is present.,Supported,train
+patient24355,study1,dataset/pilot_png/train/patient24355/study1/view1_frontal.png,Pleural Effusion,No pleural effusion is present.,Unsupported,train
+patient24355,study1,dataset/pilot_png/train/patient24355/study1/view1_frontal.png,Cardiomegaly,Cardiomegaly is present.,Supported,train
+patient24355,study1,dataset/pilot_png/train/patient24355/study1/view1_frontal.png,Cardiomegaly,No cardiomegaly is present.,Unsupported,train
+patient24355,study1,dataset/pilot_png/train/patient24355/study1/view1_frontal.png,Consolidation,Consolidation is present.,Supported,train
+patient24355,study1,dataset/pilot_png/train/patient24355/study1/view1_frontal.png,Consolidation,No consolidation is present.,Unsupported,train
+patient25134,study1,dataset/pilot_png/train/patient25134/study1/view1_frontal.png,Pleural Effusion,A pleural effusion is present.,Supported,validation
+patient25134,study1,dataset/pilot_png/train/patient25134/study1/view1_frontal.png,Pleural Effusion,No pleural effusion is present.,Unsupported,validation
+patient25134,study1,dataset/pilot_png/train/patient25134/study1/view1_frontal.png,Cardiomegaly,Cardiomegaly is present.,Supported,validation
+patient25134,study1,dataset/pilot_png/train/patient25134/study1/view1_frontal.png,Cardiomegaly,No cardiomegaly is present.,Unsupported,validation
+patient25134,study1,dataset/pilot_png/train/patient25134/study1/view1_frontal.png,Consolidation,Consolidation is present.,Supported,validation
+patient25134,study1,dataset/pilot_png/train/patient25134/study1/view1_frontal.png,Consolidation,No consolidation is present.,Unsupported,validation
+patient25914,study27,dataset/pilot_png/train/patient25914/study27/view1_frontal.png,Pleural Effusion,A pleural effusion is present.,Supported,train
+patient25914,study27,dataset/pilot_png/train/patient25914/study27/view1_frontal.png,Pleural Effusion,No pleural effusion is present.,Unsupported,train
+patient25914,study27,dataset/pilot_png/train/patient25914/study27/view1_frontal.png,Cardiomegaly,Cardiomegaly is present.,Supported,train
+patient25914,study27,dataset/pilot_png/train/patient25914/study27/view1_frontal.png,Cardiomegaly,No cardiomegaly is present.,Unsupported,train
+patient25914,study27,dataset/pilot_png/train/patient25914/study27/view1_frontal.png,Consolidation,Consolidation is present.,Supported,train
+patient25914,study27,dataset/pilot_png/train/patient25914/study27/view1_frontal.png,Consolidation,No consolidation is present.,Unsupported,train
+patient26375,study2,dataset/pilot_png/train/patient26375/study2/view1_frontal.png,Pleural Effusion,A pleural effusion is present.,Supported,test
+patient26375,study2,dataset/pilot_png/train/patient26375/study2/view1_frontal.png,Pleural Effusion,No pleural effusion is present.,Unsupported,test
+patient26375,study2,dataset/pilot_png/train/patient26375/study2/view1_frontal.png,Cardiomegaly,Cardiomegaly is present.,Supported,test
+patient26375,study2,dataset/pilot_png/train/patient26375/study2/view1_frontal.png,Cardiomegaly,No cardiomegaly is present.,Unsupported,test
+patient26375,study2,dataset/pilot_png/train/patient26375/study2/view1_frontal.png,Consolidation,Consolidation is present.,Supported,test
+patient26375,study2,dataset/pilot_png/train/patient26375/study2/view1_frontal.png,Consolidation,No consolidation is present.,Unsupported,test
+patient26766,study5,dataset/pilot_png/train/patient26766/study5/view1_frontal.png,Pleural Effusion,A pleural effusion is present.,Supported,train
+patient26766,study5,dataset/pilot_png/train/patient26766/study5/view1_frontal.png,Pleural Effusion,No pleural effusion is present.,Unsupported,train
+patient26766,study5,dataset/pilot_png/train/patient26766/study5/view1_frontal.png,Cardiomegaly,Cardiomegaly is present.,Supported,train
+patient26766,study5,dataset/pilot_png/train/patient26766/study5/view1_frontal.png,Cardiomegaly,No cardiomegaly is present.,Unsupported,train
+patient26766,study5,dataset/pilot_png/train/patient26766/study5/view1_frontal.png,Consolidation,Consolidation is present.,Supported,train
+patient26766,study5,dataset/pilot_png/train/patient26766/study5/view1_frontal.png,Consolidation,No consolidation is present.,Unsupported,train
+patient27769,study2,dataset/pilot_png/train/patient27769/study2/view1_frontal.png,Pleural Effusion,A pleural effusion is present.,Supported,validation
+patient27769,study2,dataset/pilot_png/train/patient27769/study2/view1_frontal.png,Pleural Effusion,No pleural effusion is present.,Unsupported,validation
+patient27769,study2,dataset/pilot_png/train/patient27769/study2/view1_frontal.png,Cardiomegaly,Cardiomegaly is present.,Supported,validation
+patient27769,study2,dataset/pilot_png/train/patient27769/study2/view1_frontal.png,Cardiomegaly,No cardiomegaly is present.,Unsupported,validation
+patient27769,study2,dataset/pilot_png/train/patient27769/study2/view1_frontal.png,Consolidation,Consolidation is present.,Supported,validation
+patient27769,study2,dataset/pilot_png/train/patient27769/study2/view1_frontal.png,Consolidation,No consolidation is present.,Unsupported,validation
+patient27900,study10,dataset/pilot_png/train/patient27900/study10/view1_frontal.png,Pleural Effusion,A pleural effusion is present.,Supported,train
+patient27900,study10,dataset/pilot_png/train/patient27900/study10/view1_frontal.png,Pleural Effusion,No pleural effusion is present.,Unsupported,train
+patient27900,study10,dataset/pilot_png/train/patient27900/study10/view1_frontal.png,Cardiomegaly,Cardiomegaly is present.,Supported,train
+patient27900,study10,dataset/pilot_png/train/patient27900/study10/view1_frontal.png,Cardiomegaly,No cardiomegaly is present.,Unsupported,train
+patient27900,study10,dataset/pilot_png/train/patient27900/study10/view1_frontal.png,Consolidation,Consolidation is present.,Supported,train
+patient27900,study10,dataset/pilot_png/train/patient27900/study10/view1_frontal.png,Consolidation,No consolidation is present.,Unsupported,train
+patient31559,study3,dataset/pilot_png/train/patient31559/study3/view1_frontal.png,Pleural Effusion,A pleural effusion is present.,Supported,train
+patient31559,study3,dataset/pilot_png/train/patient31559/study3/view1_frontal.png,Pleural Effusion,No pleural effusion is present.,Unsupported,train
+patient31559,study3,dataset/pilot_png/train/patient31559/study3/view1_frontal.png,Cardiomegaly,Cardiomegaly is present.,Supported,train
+patient31559,study3,dataset/pilot_png/train/patient31559/study3/view1_frontal.png,Cardiomegaly,No cardiomegaly is present.,Unsupported,train
+patient31559,study3,dataset/pilot_png/train/patient31559/study3/view1_frontal.png,Consolidation,Consolidation is present.,Supported,train
+patient31559,study3,dataset/pilot_png/train/patient31559/study3/view1_frontal.png,Consolidation,No consolidation is present.,Unsupported,train
+patient38128,study2,dataset/pilot_png/train/patient38128/study2/view1_frontal.png,Pleural Effusion,A pleural effusion is present.,Supported,test
+patient38128,study2,dataset/pilot_png/train/patient38128/study2/view1_frontal.png,Pleural Effusion,No pleural effusion is present.,Unsupported,test
+patient38128,study2,dataset/pilot_png/train/patient38128/study2/view1_frontal.png,Cardiomegaly,Cardiomegaly is present.,Supported,test
+patient38128,study2,dataset/pilot_png/train/patient38128/study2/view1_frontal.png,Cardiomegaly,No cardiomegaly is present.,Unsupported,test
+patient38128,study2,dataset/pilot_png/train/patient38128/study2/view1_frontal.png,Consolidation,Consolidation is present.,Supported,test
+patient38128,study2,dataset/pilot_png/train/patient38128/study2/view1_frontal.png,Consolidation,No consolidation is present.,Unsupported,test
+patient38385,study2,dataset/pilot_png/train/patient38385/study2/view1_frontal.png,Pleural Effusion,A pleural effusion is present.,Supported,train
+patient38385,study2,dataset/pilot_png/train/patient38385/study2/view1_frontal.png,Pleural Effusion,No pleural effusion is present.,Unsupported,train
+patient38385,study2,dataset/pilot_png/train/patient38385/study2/view1_frontal.png,Cardiomegaly,Cardiomegaly is present.,Supported,train
+patient38385,study2,dataset/pilot_png/train/patient38385/study2/view1_frontal.png,Cardiomegaly,No cardiomegaly is present.,Unsupported,train
+patient38385,study2,dataset/pilot_png/train/patient38385/study2/view1_frontal.png,Consolidation,Consolidation is present.,Supported,train
+patient38385,study2,dataset/pilot_png/train/patient38385/study2/view1_frontal.png,Consolidation,No consolidation is present.,Unsupported,train
+patient38423,study1,dataset/pilot_png/train/patient38423/study1/view1_frontal.png,Pleural Effusion,A pleural effusion is present.,Supported,train
+patient38423,study1,dataset/pilot_png/train/patient38423/study1/view1_frontal.png,Pleural Effusion,No pleural effusion is present.,Unsupported,train
+patient38423,study1,dataset/pilot_png/train/patient38423/study1/view1_frontal.png,Cardiomegaly,Cardiomegaly is present.,Supported,train
+patient38423,study1,dataset/pilot_png/train/patient38423/study1/view1_frontal.png,Cardiomegaly,No cardiomegaly is present.,Unsupported,train
+patient38423,study1,dataset/pilot_png/train/patient38423/study1/view1_frontal.png,Consolidation,Consolidation is present.,Supported,train
+patient38423,study1,dataset/pilot_png/train/patient38423/study1/view1_frontal.png,Consolidation,No consolidation is present.,Unsupported,train
+patient39133,study2,dataset/pilot_png/train/patient39133/study2/view1_frontal.png,Pleural Effusion,A pleural effusion is present.,Supported,train
+patient39133,study2,dataset/pilot_png/train/patient39133/study2/view1_frontal.png,Pleural Effusion,No pleural effusion is present.,Unsupported,train
+patient39133,study2,dataset/pilot_png/train/patient39133/study2/view1_frontal.png,Cardiomegaly,Cardiomegaly is present.,Supported,train
+patient39133,study2,dataset/pilot_png/train/patient39133/study2/view1_frontal.png,Cardiomegaly,No cardiomegaly is present.,Unsupported,train
+patient39133,study2,dataset/pilot_png/train/patient39133/study2/view1_frontal.png,Consolidation,Consolidation is present.,Supported,train
+patient39133,study2,dataset/pilot_png/train/patient39133/study2/view1_frontal.png,Consolidation,No consolidation is present.,Unsupported,train
+patient39878,study1,dataset/pilot_png/train/patient39878/study1/view1_frontal.png,Pleural Effusion,A pleural effusion is present.,Supported,train
+patient39878,study1,dataset/pilot_png/train/patient39878/study1/view1_frontal.png,Pleural Effusion,No pleural effusion is present.,Unsupported,train
+patient39878,study1,dataset/pilot_png/train/patient39878/study1/view1_frontal.png,Cardiomegaly,Cardiomegaly is present.,Supported,train
+patient39878,study1,dataset/pilot_png/train/patient39878/study1/view1_frontal.png,Cardiomegaly,No cardiomegaly is present.,Unsupported,train
+patient39878,study1,dataset/pilot_png/train/patient39878/study1/view1_frontal.png,Consolidation,Consolidation is present.,Supported,train
+patient39878,study1,dataset/pilot_png/train/patient39878/study1/view1_frontal.png,Consolidation,No consolidation is present.,Unsupported,train
+patient40292,study3,dataset/pilot_png/train/patient40292/study3/view1_frontal.png,Pleural Effusion,A pleural effusion is present.,Supported,train
+patient40292,study3,dataset/pilot_png/train/patient40292/study3/view1_frontal.png,Pleural Effusion,No pleural effusion is present.,Unsupported,train
+patient40292,study3,dataset/pilot_png/train/patient40292/study3/view1_frontal.png,Cardiomegaly,Cardiomegaly is present.,Supported,train
+patient40292,study3,dataset/pilot_png/train/patient40292/study3/view1_frontal.png,Cardiomegaly,No cardiomegaly is present.,Unsupported,train
+patient40292,study3,dataset/pilot_png/train/patient40292/study3/view1_frontal.png,Consolidation,Consolidation is present.,Supported,train
+patient40292,study3,dataset/pilot_png/train/patient40292/study3/view1_frontal.png,Consolidation,No consolidation is present.,Unsupported,train
+patient42409,study9,dataset/pilot_png/train/patient42409/study9/view1_frontal.png,Pleural Effusion,A pleural effusion is present.,Supported,train
+patient42409,study9,dataset/pilot_png/train/patient42409/study9/view1_frontal.png,Pleural Effusion,No pleural effusion is present.,Unsupported,train
+patient42409,study9,dataset/pilot_png/train/patient42409/study9/view1_frontal.png,Cardiomegaly,Cardiomegaly is present.,Supported,train
+patient42409,study9,dataset/pilot_png/train/patient42409/study9/view1_frontal.png,Cardiomegaly,No cardiomegaly is present.,Unsupported,train
+patient42409,study9,dataset/pilot_png/train/patient42409/study9/view1_frontal.png,Consolidation,Consolidation is present.,Supported,train
+patient42409,study9,dataset/pilot_png/train/patient42409/study9/view1_frontal.png,Consolidation,No consolidation is present.,Unsupported,train
+patient42453,study8,dataset/pilot_png/train/patient42453/study8/view1_frontal.png,Pleural Effusion,A pleural effusion is present.,Supported,test
+patient42453,study8,dataset/pilot_png/train/patient42453/study8/view1_frontal.png,Pleural Effusion,No pleural effusion is present.,Unsupported,test
+patient42453,study8,dataset/pilot_png/train/patient42453/study8/view1_frontal.png,Cardiomegaly,Cardiomegaly is present.,Supported,test
+patient42453,study8,dataset/pilot_png/train/patient42453/study8/view1_frontal.png,Cardiomegaly,No cardiomegaly is present.,Unsupported,test
+patient42453,study8,dataset/pilot_png/train/patient42453/study8/view1_frontal.png,Consolidation,Consolidation is present.,Supported,test
+patient42453,study8,dataset/pilot_png/train/patient42453/study8/view1_frontal.png,Consolidation,No consolidation is present.,Unsupported,test
+patient45735,study4,dataset/pilot_png/train/patient45735/study4/view1_frontal.png,Pleural Effusion,A pleural effusion is present.,Supported,validation
+patient45735,study4,dataset/pilot_png/train/patient45735/study4/view1_frontal.png,Pleural Effusion,No pleural effusion is present.,Unsupported,validation
+patient45735,study4,dataset/pilot_png/train/patient45735/study4/view1_frontal.png,Cardiomegaly,Cardiomegaly is present.,Supported,validation
+patient45735,study4,dataset/pilot_png/train/patient45735/study4/view1_frontal.png,Cardiomegaly,No cardiomegaly is present.,Unsupported,validation
+patient45735,study4,dataset/pilot_png/train/patient45735/study4/view1_frontal.png,Consolidation,Consolidation is present.,Supported,validation
+patient45735,study4,dataset/pilot_png/train/patient45735/study4/view1_frontal.png,Consolidation,No consolidation is present.,Unsupported,validation
+patient46756,study6,dataset/pilot_png/train/patient46756/study6/view1_frontal.png,Pleural Effusion,A pleural effusion is present.,Supported,test
+patient46756,study6,dataset/pilot_png/train/patient46756/study6/view1_frontal.png,Pleural Effusion,No pleural effusion is present.,Unsupported,test
+patient46756,study6,dataset/pilot_png/train/patient46756/study6/view1_frontal.png,Cardiomegaly,Cardiomegaly is present.,Supported,test
+patient46756,study6,dataset/pilot_png/train/patient46756/study6/view1_frontal.png,Cardiomegaly,No cardiomegaly is present.,Unsupported,test
+patient46756,study6,dataset/pilot_png/train/patient46756/study6/view1_frontal.png,Consolidation,Consolidation is present.,Supported,test
+patient46756,study6,dataset/pilot_png/train/patient46756/study6/view1_frontal.png,Consolidation,No consolidation is present.,Unsupported,test
+patient48926,study3,dataset/pilot_png/train/patient48926/study3/view1_frontal.png,Pleural Effusion,A pleural effusion is present.,Supported,test
+patient48926,study3,dataset/pilot_png/train/patient48926/study3/view1_frontal.png,Pleural Effusion,No pleural effusion is present.,Unsupported,test
+patient48926,study3,dataset/pilot_png/train/patient48926/study3/view1_frontal.png,Cardiomegaly,Cardiomegaly is present.,Supported,test
+patient48926,study3,dataset/pilot_png/train/patient48926/study3/view1_frontal.png,Cardiomegaly,No cardiomegaly is present.,Unsupported,test
+patient48926,study3,dataset/pilot_png/train/patient48926/study3/view1_frontal.png,Consolidation,Consolidation is present.,Supported,test
+patient48926,study3,dataset/pilot_png/train/patient48926/study3/view1_frontal.png,Consolidation,No consolidation is present.,Unsupported,test
+patient55419,study2,dataset/pilot_png/train/patient55419/study2/view1_frontal.png,Pleural Effusion,A pleural effusion is present.,Supported,train
+patient55419,study2,dataset/pilot_png/train/patient55419/study2/view1_frontal.png,Pleural Effusion,No pleural effusion is present.,Unsupported,train
+patient55419,study2,dataset/pilot_png/train/patient55419/study2/view1_frontal.png,Cardiomegaly,Cardiomegaly is present.,Supported,train
+patient55419,study2,dataset/pilot_png/train/patient55419/study2/view1_frontal.png,Cardiomegaly,No cardiomegaly is present.,Unsupported,train
+patient55419,study2,dataset/pilot_png/train/patient55419/study2/view1_frontal.png,Consolidation,Consolidation is present.,Supported,train
+patient55419,study2,dataset/pilot_png/train/patient55419/study2/view1_frontal.png,Consolidation,No consolidation is present.,Unsupported,train
+patient55986,study1,dataset/pilot_png/train/patient55986/study1/view1_frontal.png,Pleural Effusion,A pleural effusion is present.,Supported,train
+patient55986,study1,dataset/pilot_png/train/patient55986/study1/view1_frontal.png,Pleural Effusion,No pleural effusion is present.,Unsupported,train
+patient55986,study1,dataset/pilot_png/train/patient55986/study1/view1_frontal.png,Cardiomegaly,Cardiomegaly is present.,Supported,train
+patient55986,study1,dataset/pilot_png/train/patient55986/study1/view1_frontal.png,Cardiomegaly,No cardiomegaly is present.,Unsupported,train
+patient55986,study1,dataset/pilot_png/train/patient55986/study1/view1_frontal.png,Consolidation,Consolidation is present.,Supported,train
+patient55986,study1,dataset/pilot_png/train/patient55986/study1/view1_frontal.png,Consolidation,No consolidation is present.,Unsupported,train
+patient57016,study1,dataset/pilot_png/train/patient57016/study1/view1_frontal.png,Pleural Effusion,A pleural effusion is present.,Supported,train
+patient57016,study1,dataset/pilot_png/train/patient57016/study1/view1_frontal.png,Pleural Effusion,No pleural effusion is present.,Unsupported,train
+patient57016,study1,dataset/pilot_png/train/patient57016/study1/view1_frontal.png,Cardiomegaly,Cardiomegaly is present.,Supported,train
+patient57016,study1,dataset/pilot_png/train/patient57016/study1/view1_frontal.png,Cardiomegaly,No cardiomegaly is present.,Unsupported,train
+patient57016,study1,dataset/pilot_png/train/patient57016/study1/view1_frontal.png,Consolidation,Consolidation is present.,Supported,train
+patient57016,study1,dataset/pilot_png/train/patient57016/study1/view1_frontal.png,Consolidation,No consolidation is present.,Unsupported,train
+patient57764,study2,dataset/pilot_png/train/patient57764/study2/view1_frontal.png,Pleural Effusion,A pleural effusion is present.,Supported,train
+patient57764,study2,dataset/pilot_png/train/patient57764/study2/view1_frontal.png,Pleural Effusion,No pleural effusion is present.,Unsupported,train
+patient57764,study2,dataset/pilot_png/train/patient57764/study2/view1_frontal.png,Cardiomegaly,Cardiomegaly is present.,Supported,train
+patient57764,study2,dataset/pilot_png/train/patient57764/study2/view1_frontal.png,Cardiomegaly,No cardiomegaly is present.,Unsupported,train
+patient57764,study2,dataset/pilot_png/train/patient57764/study2/view1_frontal.png,Consolidation,Consolidation is present.,Supported,train
+patient57764,study2,dataset/pilot_png/train/patient57764/study2/view1_frontal.png,Consolidation,No consolidation is present.,Unsupported,train
+patient63897,study1,dataset/pilot_png/train/patient63897/study1/view1_frontal.png,Pleural Effusion,A pleural effusion is present.,Supported,test
+patient63897,study1,dataset/pilot_png/train/patient63897/study1/view1_frontal.png,Pleural Effusion,No pleural effusion is present.,Unsupported,test
+patient63897,study1,dataset/pilot_png/train/patient63897/study1/view1_frontal.png,Cardiomegaly,Cardiomegaly is present.,Supported,test
+patient63897,study1,dataset/pilot_png/train/patient63897/study1/view1_frontal.png,Cardiomegaly,No cardiomegaly is present.,Unsupported,test
+patient63897,study1,dataset/pilot_png/train/patient63897/study1/view1_frontal.png,Consolidation,Consolidation is present.,Supported,test
+patient63897,study1,dataset/pilot_png/train/patient63897/study1/view1_frontal.png,Consolidation,No consolidation is present.,Unsupported,test
