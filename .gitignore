@@ -1,0 +1,55 @@
+# Virtual environments
+.venv/
+venv/
+env/
+.conda/
+
+# Python bytecode and packaging
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+build/
+dist/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+*.nbconvert.ipynb
+
+# Datasets (CheXpert Plus images & large JSON labels)
+dataset/
+
+# Pretrained weights and model checkpoints
+pretrained/
+runs/
+*.pt
+*.pth
+*.bin
+*.safetensors
+*.ckpt
+*.onnx
+
+# Archives and partial downloads
+*.zip
+*.tar
+*.tar.gz
+*.tgz
+*.part
+
+# Environment variables and credentials
+.env
+.env.*
+
+# Editor and OS files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
